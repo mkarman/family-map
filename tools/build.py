@@ -319,6 +319,7 @@ for ph in photos:
             if cur and (cur['kind'] == 'grave' or k == 'cemetery'): continue  # a grave photo beats a gate/church photo
             e['photo'] = ph['id']
             if ph.get('ll') and e.get('prec') != 'exact': e['ll'] = ph['ll']; e['prec'] = 'exact'
+            if not e.get('place') and ph.get('place'): e['place'] = ph['place']
             if not ph.get('ll') and e.get('ll'): ph['ll'] = e['ll']; ph['place'] = e.get('place', '')
 
 for f in sorted(glob.glob(os.path.join(AUD, 'documents/photos/**/*.*'), recursive=True)):

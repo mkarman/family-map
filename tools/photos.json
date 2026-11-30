@@ -339,9 +339,10 @@
   },
   {
     "file": "family-tree-audit/documents/photos/coulson/coulson-cemetery.png",
-    "caption": "Coulson cemetery",
+    "caption": "The old Coulson burial ground, West Nottingham, Cecil County, Maryland, where Thomas Coulson and his son Samuel Wiley Coulson are buried",
     "people": [
-      "Samuel Allen Coulson"
+      "W@I500225@",
+      "W@I500242@"
     ],
     "place": [
       39.7,
@@ -349,7 +350,7 @@
       "West Nottingham, Cecil Co., Maryland"
     ],
     "story": "The McClenathans and the Vandykes of Amity, Pennsylvania",
-    "kind": "grave",
+    "kind": "cemetery",
     "crop": [
       0,
       35,
@@ -361,7 +362,7 @@
     "file": "family-tree-audit/documents/photos/coulson/thomas-coulson-tc-1763-stone.png",
     "caption": "\"T:C 1763\" fieldstone, probably Thomas Coulson, old Friends' burial ground, West Nottingham",
     "people": [
-      "Thomas Coulson"
+      "W@I500242@"
     ],
     "place": [
       39.7,

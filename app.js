@@ -296,7 +296,7 @@
   }
   // Burial pins without a photo of their own: search Find a Grave for this person (photos there belong to their contributors, so we link rather than copy).
   function graveLink(p, e) {
-    if (!/Buried/.test(e.t) || e.photo) return '';
+    if (!/Buried/.test(e.t) || e.photo || (p.events || []).some(x => /Buried/.test(x.t) && x.photo)) return '';
     const parts = (p.name || '').replace(/"[^"]*"/g, '').replace(/,?\s+(Jr|Sr|II|III|IV)\.?$/i, '').trim().split(/\s+/);
     if (parts.length < 2) return '';
     const yrs = (p.years || '').match(/\d{4}/g) || [];
