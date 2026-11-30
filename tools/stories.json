@@ -2159,8 +2159,15 @@
     ]
   },
   "Levin Ludlow Rollison (about 1819–1871), Kate's father": {
-    "people": [],
+    "people": [
+      "K@I500068@"
+    ],
     "places": [
+      [
+        "Chestertown, Kent Co., Maryland (buried 1871)",
+        39.209,
+        -76.0666
+      ],
       [
         "Caulk's Field, Kent Co., Maryland (1814)",
         39.175,

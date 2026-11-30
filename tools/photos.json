@@ -1912,5 +1912,55 @@
       76
     ],
     "story": "Albert Korpman and the Wempes"
+  },
+  {
+    "file": "family-tree-audit/karman-side/docs/carter-rollison-karmann-2026-11-21/06-Screenshot_20261120-164431.png",
+    "caption": "Levin Ludlow Rollison's headstone, Chestertown: died April 10, 1871, aged 52 years, 3 months and 2 days (Find a Grave, photo by MEdwords)",
+    "people": [
+      "K@I500068@"
+    ],
+    "kind": "grave",
+    "crop": [
+      11,
+      19,
+      89,
+      76
+    ],
+    "story": "Levin Ludlow Rollison (about 1819–1871), Kate's father"
+  },
+  {
+    "file": "family-tree-audit/karman-side/docs/carter-rollison-karmann-2026-11-21/04-Screenshot_20261120-164418.png",
+    "caption": "Levin Ludlow Rollison's obituary, written by his children, Kent News, 22 April 1871 (Find a Grave, added by Jim Fox)",
+    "people": [
+      "K@I500068@"
+    ],
+    "place": [
+      39.209,
+      -76.0666,
+      "Chestertown, Maryland"
+    ],
+    "kind": "record",
+    "crop": [
+      0,
+      21,
+      100,
+      74.5
+    ],
+    "story": "Levin Ludlow Rollison (about 1819–1871), Kate's father"
+  },
+  {
+    "file": "family-tree-audit/karman-side/docs/carter-rollison-karmann-2026-11-21/01-Screenshot_20261120-164307.png",
+    "caption": "Sarah C. \"Kate\" Carter's headstone, 1851–1941, Chester Cemetery, Chestertown (Find a Grave, photo by Corey & Douglas Marshall-Steele)",
+    "people": [
+      "K@I500067@"
+    ],
+    "kind": "grave",
+    "crop": [
+      0,
+      32.7,
+      100,
+      56.5
+    ],
+    "story": "George W. Carter Sr. (about 1852–1932) and Kate Rollison"
   }
 ]
