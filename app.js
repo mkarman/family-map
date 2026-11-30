@@ -297,12 +297,12 @@
   // Burial pins without a photo of their own: search Find a Grave for this person (photos there belong to their contributors, so we link rather than copy).
   function graveLink(p, e) {
     if (!/Buried/.test(e.t) || e.photo) return '';
-    const parts = (p.name || '').replace(/"[^"]*"/g, '').trim().split(/\s+/);
+    const parts = (p.name || '').replace(/"[^"]*"/g, '').replace(/,?\s+(Jr|Sr|II|III|IV)\.?$/i, '').trim().split(/\s+/);
     if (parts.length < 2) return '';
     const yrs = (p.years || '').match(/\d{4}/g) || [];
     // married women are usually listed under their last husband's surname
     const sp = p.sex === 'F' && (p.spouses || []).map(x => P[x]).filter(Boolean).pop();
-    const spLast = sp && (sp.name || '').trim().split(/\s+/).pop();
+    const spLast = sp && (sp.name || '').replace(/,?\s+(Jr|Sr|II|III|IV)\.?$/i, '').trim().split(/\s+/).pop();
     const q = new URLSearchParams({ firstname: parts[0], lastname: spLast && !/^Living$/i.test(sp.name) ? spLast : parts[parts.length - 1] });
     if (yrs[0] && !/^\?/.test(p.years)) { q.set('birthyear', yrs[0]); q.set('birthyearfilter', '2'); }
     const dy = (p.years || '').split('–')[1]; if (dy && /\d{4}/.test(dy)) { q.set('deathyear', dy.match(/\d{4}/)[0]); q.set('deathyearfilter', '2'); }
