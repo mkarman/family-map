@@ -1711,7 +1711,7 @@
     "file": "family-tree-audit/documents/deveney/grave-bridget-grogan-boffin-island.jpg",
     "caption": "\"Bridget, wife of Laurence Grogan, native of Boffin Island, Co. Galway, Ireland\", aged 75 (BillionGraves)",
     "people": [
-      "K@I500035@"
+      "K@I500043@"
     ],
     "place": [
       39.29,
@@ -1763,5 +1763,93 @@
     ],
     "story": "Bridget (Burke) Deveney (1856–1929): from Rochdale to Baltimore, and the Grogans of Lancashire",
     "kind": "portrait"
+  },
+  {
+    "file": "family-tree-audit/documents/buckingham/mary-bell-buckingham-headstone-franklin-cem.jpg",
+    "caption": "Headstone of Mary (Bell), wife of John Buckingham, Franklin Cemetery, Marianna, Pennsylvania",
+    "people": [
+      "W@I500240@"
+    ],
+    "story": "The Buckinghams: a colonel, a cloth factory, and a DAR line",
+    "kind": "grave"
+  },
+  {
+    "file": "family-tree-audit/documents/robertson-chitwood/martha-robertson-ellis-headstone-samaria-cemetery.png",
+    "caption": "Martha (Robertson) Ellis's headstone, Samaria Cemetery, Linton, Indiana (Find a Grave, photo by Deloris)",
+    "people": [
+      "W@I500257@"
+    ],
+    "story": "Robert Ellis: shot in the heel, wounded at Eutaw Springs, and still asking for his pension at 86",
+    "kind": "grave",
+    "crop": [
+      0,
+      31,
+      100,
+      64
+    ]
+  },
+  {
+    "file": "family-tree-audit/documents/robertson-chitwood/james-chitwood-headstone-setting.png",
+    "caption": "Marker for James Chitwood and his wife Martha White, Chitwood Cemetery, Winfield, Tennessee (Find a Grave, photo by Thunderbird)",
+    "people": [
+      "W@I500302@",
+      "W@I500303@"
+    ],
+    "story": "Robert Ellis: shot in the heel, wounded at Eutaw Springs, and still asking for his pension at 86",
+    "kind": "grave",
+    "crop": [
+      9,
+      33,
+      91,
+      63
+    ]
+  },
+  {
+    "file": "family-tree-audit/documents/stone/findagrave-lead-davis-sally-dulin-stone-1.png",
+    "caption": "Davis Stone's headstone, Stone Cemetery, Bloomfield, Kentucky (Find a Grave, photo by RhondaPattonWathen, Luke and Amy)",
+    "people": [
+      "W@I500174@"
+    ],
+    "story": "Where the Stones, Bodines and Everharts lie",
+    "kind": "grave",
+    "crop": [
+      36,
+      18.5,
+      64,
+      37
+    ]
+  },
+  {
+    "file": "family-tree-audit/documents/stone/findagrave-lead-davis-sally-dulin-stone-2.png",
+    "caption": "Sarah \"Sally\" (Dulin) Stone's headstone, Stone Cemetery, Bloomfield, Kentucky (Find a Grave, photo by RhondaPattonWathen, Luke and Amy)",
+    "people": [
+      "W@I500175@"
+    ],
+    "story": "Where the Stones, Bodines and Everharts lie",
+    "kind": "grave",
+    "crop": [
+      14,
+      17.8,
+      86,
+      74.8
+    ]
+  },
+  {
+    "file": "family-tree-audit/documents/bowen-moon/fallsington-old-friends-burial-ground.jpg",
+    "caption": "The old Friends burial ground at Fallsington, Pennsylvania, where James Moon is believed to lie in an unmarked grave",
+    "people": [
+      "W@I500393@"
+    ],
+    "story": "The Bowens and the Moons: from Penn's colony to the Virginia frontier",
+    "kind": "cemetery"
+  },
+  {
+    "file": "family-tree-audit/hoover-research/isaac-ritchie-headstone-ritchie-family-cemetery-fulks-run.jpg",
+    "caption": "A weathered stone in the Ritchie Family Cemetery, Fulks Run, Virginia, where Phillip Ritchie (1779–1841) is buried",
+    "people": [
+      "W@I500704@"
+    ],
+    "story": "The Ritchies and Fulks of Brock's Gap, Virginia",
+    "kind": "cemetery"
   }
 ]
