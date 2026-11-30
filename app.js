@@ -294,6 +294,20 @@
     const q = encodeURIComponent(place.replace(/,\s*(USA|United States)\s*$/i, ''));
     return `<br><a class="sv-link" href="https://www.google.com/maps/search/?api=1&query=${q}" target="_blank" rel="noopener">📷 See this spot today (Google Maps)</a><br><small>House numbers sometimes changed, and the building may be newer.</small>`;
   }
+  // Burial pins without a photo of their own: search Find a Grave for this person (photos there belong to their contributors, so we link rather than copy).
+  function graveLink(p, e) {
+    if (!/Buried/.test(e.t) || e.photo) return '';
+    const parts = (p.name || '').replace(/"[^"]*"/g, '').trim().split(/\s+/);
+    if (parts.length < 2) return '';
+    const yrs = (p.years || '').match(/\d{4}/g) || [];
+    // married women are usually listed under their last husband's surname
+    const sp = p.sex === 'F' && (p.spouses || []).map(x => P[x]).filter(Boolean).pop();
+    const spLast = sp && (sp.name || '').trim().split(/\s+/).pop();
+    const q = new URLSearchParams({ firstname: parts[0], lastname: spLast && !/^Living$/i.test(sp.name) ? spLast : parts[parts.length - 1] });
+    if (yrs[0] && !/^\?/.test(p.years)) { q.set('birthyear', yrs[0]); q.set('birthyearfilter', '2'); }
+    const dy = (p.years || '').split('–')[1]; if (dy && /\d{4}/.test(dy)) { q.set('deathyear', dy.match(/\d{4}/)[0]); q.set('deathyearfilter', '2'); }
+    return `<br><a class="sv-link" href="https://www.findagrave.com/memorial/search?${q}" target="_blank" rel="noopener">🪦 Look for this grave on Find a Grave</a>`;
+  }
   function eventMarker(p, e, num) {
     const approx = PREC[e.prec];
     const sz = num ? 22 : 12;
@@ -305,7 +319,7 @@
       icon,
       title: `${p.name}: ${evLabel(e)}`
     });
-    m.bindPopup(`<h4><a data-person="${p.id}">${esc(p.name)}</a></h4>${esc(evLabel(e))}<br>${esc(e.place)}${e.note ? '<br><i>' + esc(e.note) + '</i>' : ''}${approx ? `<br><small>(${approx})</small>` : ''}${streetLink(e.place)}${ph ? `<div class="pop-thumbs"><img src="${ph.thumb}" data-photo="${ph.id}" alt="" style="width:120px;height:120px"></div><small>${esc(ph.caption)}</small>` : ''}`);
+    m.bindPopup(`<h4><a data-person="${p.id}">${esc(p.name)}</a></h4>${esc(evLabel(e))}<br>${esc(e.place)}${e.note ? '<br><i>' + esc(e.note) + '</i>' : ''}${approx ? `<br><small>(${approx})</small>` : ''}${streetLink(e.place)}${graveLink(p, e)}${ph ? `<div class="pop-thumbs"><img src="${ph.thumb}" data-photo="${ph.id}" alt="" style="width:120px;height:120px"></div><small>${esc(ph.caption)}</small>` : ''}`);
     return m;
   }
 
