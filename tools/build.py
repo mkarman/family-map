@@ -285,6 +285,8 @@ for n, c in enumerate(PHOTO_CFG):
         ImageOps.fit(im, (160, 160), centering=(0.5, 0.3)).save(os.path.join(OUT, tp), quality=80)
     import hashlib
     ver = hashlib.md5(open(os.path.join(OUT, fp), 'rb').read()).hexdigest()[:8]
+    for x in c['people']:
+        if not resolve(x) and not (x in raw and raw[x]['living']): note(f'  photo person not in tree: {x} ({c["file"].split("/")[-1]})')
     ph = {'id': 'p%02d' % n, 'src': fp + '?v=' + ver, 'thumb': tp + '?v=' + ver, 'caption': c['caption'], 'people': [r for r in (resolve(x) for x in c['people']) if r], 'kind': c['kind']}
     if c.get('place'): ph['ll'] = c['place'][:2]; ph['place'] = c['place'][2]
     st = next((s for s in stories if s['title'] == c.get('story')), None)

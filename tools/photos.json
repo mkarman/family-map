@@ -700,7 +700,7 @@
     "file": "family-tree-audit/karman-side/docs/1875-05-18-baltimore-american-francis-hb-boyd-death-notice-full.png",
     "caption": "Baltimore American, 18 May 1875: death notice of Francis H. B. Boyd",
     "people": [
-      "Frank H B Boyd"
+      "K@I500039@"
     ],
     "place": [
       39.29,
@@ -720,7 +720,7 @@
     "file": "family-tree-audit/karman-side/docs/1865-04-13-baltimore-wecker-francis-hb-boyd-draft-substitute.png",
     "caption": "1865: Francis H. B. Boyd furnishes a draft substitute (Baltimore Wecker)",
     "people": [
-      "Frank H B Boyd"
+      "K@I500039@"
     ],
     "place": [
       39.29,
@@ -861,7 +861,7 @@
     "file": "family-tree-audit/documents/photos/carter/george-w-carter-sr-1852-1932-grave-chester-cem.png",
     "caption": "George W. Carter Sr. (1852–1932), Chester Cemetery, Chestertown",
     "people": [
-      "George Washington Carter Sr"
+      "K@I500066@"
     ],
     "place": [
       39.214,
@@ -921,8 +921,7 @@
     "file": "family-tree-audit/karman-side/docs/1921-james-e-passwaters-death-certificate.png",
     "caption": "James E. Passwaters's 1921 death certificate",
     "people": [
-      "James Edward Passwaters",
-      "James E Passwaters",
+      "K@I500061@",
       "William Passwater"
     ],
     "place": [
@@ -1083,7 +1082,7 @@
     "file": "family-tree-audit/karman-side/docs/screenshots-2026-11-24/Screenshot_20261122-213755.png",
     "caption": "Thomas Rooney's government headstone: Co. A, 8th Kansas Infantry, died 25 Sept 1887 (Find a Grave)",
     "people": [
-      "Frances Ruby Rooney"
+      "K@I500104@"
     ],
     "place": [
       39.28,
@@ -1123,7 +1122,7 @@
     "file": "family-tree-audit/karman-side/docs/screenshots-2026-11-24/Screenshot_20261122-213100.png",
     "caption": "Frances Callahan's stone: born 7 July 1852, died 5 Feb 1931 (Find a Grave)",
     "people": [
-      "Frances Ruby Rooney"
+      "K@I500032@"
     ],
     "place": [
       39.2905,
@@ -1534,10 +1533,16 @@
     "caption": "The Fulk family memorial stone, Fawley-Fulk Cemetery, Fulks Run, Virginia",
     "people": [
       "W@I500715@",
-      "W@I500716@"
+      "W@I500716@",
+      "W@I500782@"
     ],
     "story": "The Ritchies and Fulks of Brock's Gap, Virginia",
-    "kind": "grave"
+    "kind": "grave",
+    "place": [
+      38.655,
+      -78.905,
+      "Fawley-Fulk Family Cemetery, Fulks Run, Virginia"
+    ]
   },
   {
     "file": "family-tree-audit/pope-research/jacob-pope-headstone-front-1.jpg",
@@ -1798,7 +1803,7 @@
     "story": "Robert Ellis: shot in the heel, wounded at Eutaw Springs, and still asking for his pension at 86",
     "kind": "grave",
     "crop": [
-      9,
+      13,
       33,
       91,
       63
@@ -1851,5 +1856,60 @@
     ],
     "story": "The Ritchies and Fulks of Brock's Gap, Virginia",
     "kind": "cemetery"
+  },
+  {
+    "file": "family-tree-audit/documents/photos/graves-2026-11-30/e-louise-callahan-gordon-headstone-1904.png",
+    "caption": "\"E. Louise Gordon, April 8, 1904\", Emma Louise (Callahan) Gordon's marker, Lorraine Park Cemetery (Find a Grave, photo by cristi)",
+    "people": [
+      "K@I500013@"
+    ],
+    "kind": "grave",
+    "crop": [
+      2,
+      19,
+      97,
+      76
+    ],
+    "story": "William Charles Gordon (1900–1989), two-war veteran"
+  },
+  {
+    "file": "family-tree-audit/documents/photos/graves-2026-11-30/lawrence-grogan-headstone-1878.png",
+    "caption": "Lawrence Grogan's headstone: native of Boffin Island, Co. Galway, died July 1878 aged 68, \"also his son Thomas Grogan\" (Find a Grave, photo by Mary Vincent)",
+    "people": [
+      "K@I500044@"
+    ],
+    "place": [
+      39.29,
+      -76.612,
+      "Baltimore (St. Vincent de Paul cemetery, location approximate)"
+    ],
+    "kind": "grave",
+    "crop": [
+      11,
+      19,
+      89,
+      76
+    ],
+    "story": "Bridget (Burke) Deveney (1856–1929): from Rochdale to Baltimore, and the Grogans of Lancashire"
+  },
+  {
+    "file": "family-tree-audit/documents/photos/graves-2026-11-30/henry-wempe-headstone-1882.png",
+    "caption": "Henry Wempe's headstone: born February 1814 in Oldenburg, Germany, died October 1882 (Find a Grave, photo by Jane Feldmann Cook)",
+    "people": [
+      "K@I500019@"
+    ],
+    "place": [
+      39.29,
+      -76.612,
+      "Baltimore (cemetery location approximate)"
+    ],
+    "kind": "grave",
+    "crop": [
+      19,
+      19,
+      81,
+      76
+    ],
+    "story": "Albert Korpman and the Wempes"
   }
 ]
