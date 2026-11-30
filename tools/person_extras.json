@@ -4,8 +4,40 @@
     "aka": "Carl York",
     "note": "Very likely the man known as \"Carl York\" (strongly supported by DNA and 1935 records, not yet proven by one document).",
     "events": [
-      {"t": "Lived", "date": "1933–1935", "place": "Denver, Colorado (as \"Carl York\")", "ll": [39.739, -104.990], "prec": "city"},
-      {"t": "Died", "date": "11 MAY 1935", "place": "General Hospital, Los Angeles, California (as \"Carl York\")", "ll": [34.052, -118.244], "prec": "city"}
+      {
+        "t": "Lived",
+        "date": "1933–1935",
+        "place": "Denver, Colorado (as \"Carl York\")",
+        "ll": [
+          39.739,
+          -104.99
+        ],
+        "prec": "city"
+      },
+      {
+        "t": "Died",
+        "date": "11 MAY 1935",
+        "place": "General Hospital, Los Angeles, California (as \"Carl York\")",
+        "ll": [
+          34.052,
+          -118.244
+        ],
+        "prec": "city"
+      }
+    ]
+  },
+  "Donald Richard White": {
+    "events": [
+      {
+        "t": "Buried",
+        "date": "",
+        "place": "Morrison Cemetery, Morrison, Jefferson, Colorado, United States",
+        "ll": [
+          39.651,
+          -105.188
+        ],
+        "prec": "exact"
+      }
     ]
   }
 }
