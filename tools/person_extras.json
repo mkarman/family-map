@@ -68,5 +68,114 @@
         "note": "Named on George Lehman's headstone, with her birth date but no death date. She is not buried here."
       }
     ]
+  },
+  "_add": {
+    "X@niemeier-caroline": {
+      "name": "Caroline Niemeier",
+      "surname": "Niemeier",
+      "sex": "F",
+      "years": "?–about 1909",
+      "rel": "Emma Blum's foster mother (raised Emma; not a blood relative)",
+      "spouses": [
+        "X@niemeier-henry"
+      ],
+      "fosterChildren": [
+        "W@I500070@"
+      ],
+      "note": "Foster (adoptive) mother of Emma Pauline Blum. Her will calls Emma \"my foster daughter\".",
+      "events": [
+        {
+          "t": "Census",
+          "date": "1880",
+          "place": "St. Louis, Missouri (household of Henry and Caroline Niemeier, with Emma, about 6, listed as a daughter)",
+          "ll": [
+            38.627,
+            -90.199
+          ],
+          "prec": "city"
+        },
+        {
+          "t": "Lived",
+          "date": "1908",
+          "place": "4015 North 22nd Street, St. Louis, Missouri",
+          "ll": [
+            38.6745,
+            -90.2062
+          ],
+          "prec": "city",
+          "note": "Her home, a three-room brick house, named in her will of 4 December 1908"
+        },
+        {
+          "t": "Will",
+          "date": "4 DEC 1908",
+          "place": "St. Louis, Missouri",
+          "ll": [
+            38.627,
+            -90.199
+          ],
+          "prec": "city",
+          "note": "Leaves Emma Koetter, \"my foster daughter\", $200 (raised to $300 in a codicil of 20 May 1909), and Emma's daughter Helen her red bed comfort"
+        },
+        {
+          "t": "Died",
+          "date": "about 1909",
+          "place": "St. Louis, Missouri",
+          "ll": [
+            38.627,
+            -90.199
+          ],
+          "prec": "city",
+          "note": "Her will was recorded by the St. Louis probate court about 1909; exact date not yet found"
+        },
+        {
+          "t": "Buried",
+          "date": "about 1909",
+          "place": "New Bethlehem Cemetery, Bellefontaine Road, north St. Louis County, Missouri",
+          "ll": [
+            38.7365,
+            -90.2216
+          ],
+          "prec": "city",
+          "note": "Where her 1909 codicil asked to be buried, with her husband moved there from the old Bethlehem cemetery. Burial not yet confirmed."
+        }
+      ]
+    },
+    "X@niemeier-henry": {
+      "name": "Henry Niemeier",
+      "surname": "Niemeier",
+      "sex": "M",
+      "years": "?–before 1908",
+      "rel": "Emma Blum's foster father (raised Emma; not a blood relative)",
+      "spouses": [
+        "X@niemeier-caroline"
+      ],
+      "fosterChildren": [
+        "W@I500070@"
+      ],
+      "note": "Foster father of Emma Pauline Blum.",
+      "events": [
+        {
+          "t": "Census",
+          "date": "1880",
+          "place": "St. Louis, Missouri (household of Henry and Caroline Niemeier, with Emma, about 6, listed as a daughter)",
+          "ll": [
+            38.627,
+            -90.199
+          ],
+          "prec": "city"
+        },
+        {
+          "t": "Buried",
+          "date": "before 1908",
+          "place": "Old Bethlehem cemetery, St. Louis, Missouri",
+          "ll": [
+            38.627,
+            -90.199
+          ],
+          "prec": "city",
+          "note": "Caroline's 1909 codicil says his remains were in the old Bethlehem cemetery and asks that they be moved to New Bethlehem Cemetery on Bellefontaine Road beside her."
+        }
+      ]
+    }
   }
 }

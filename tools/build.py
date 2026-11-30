@@ -189,12 +189,20 @@ for i, o in people.items():
         s0 = people[sib[0]]
         o['rel'] = side_rel(int(math.log2(s0['ahn'])), o['sex'], 'Kristin' if s0['side'] == 'W' else 'Michael')
         o['sibOf'] = sib[0]
+# people outside the tree file (e.g. foster parents), from person_extras.json "_add"
+for xid, x in EXTRA.get('_add', {}).items():
+    o = dict(x); o['id'] = xid; o.setdefault('living', False); o.setdefault('parents', []); o.setdefault('children', []); o.setdefault('spouses', [])
+    o.setdefault('side', 'W'); o['events'] = x.get('events', [])
+    people[xid] = o
+    for c in x.get('fosterChildren', []):
+        if c in people: people[c].setdefault('fosterParents', []).append(xid)
 living = [p for p in raw.values() if p['living']]
 note(f'People: {len(people)} ({len(living)} living, shown without details)')
 
 byname = {}
 for i, p in raw.items(): byname.setdefault(full(p), []).append(i)
 def resolve(n):
+    if n in people and n not in raw: return n   # someone added outside the tree file
     if n in raw: return None if raw[n]['living'] else n   # a tree id (for people who share a name)
     L = sorted(byname.get(n, []), key=lambda i: 0 if raw[i].get('ahn') else 1)
     return L[0] if L and not raw[L[0]]['living'] else None

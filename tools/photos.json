@@ -2028,5 +2028,21 @@
     ],
     "kind": "cemetery",
     "story": "Don White (1927–2000): a Denver boyhood and a life in the dental supply business"
+  },
+  {
+    "file": "family-tree-audit/documents/koetter/caroline-niemeier-will-familysearch-image.jpg",
+    "caption": "Caroline Niemeier's will, 4 December 1908, with a codicil of 20 May 1909: she leaves money to \"my foster daughter Emma Koetter\" and her red bed comfort to Emma's daughter Helen (St. Louis probate will book, FamilySearch)",
+    "people": [
+      "X@niemeier-caroline",
+      "W@I500070@"
+    ],
+    "kind": "record",
+    "crop": [
+      51,
+      0,
+      100,
+      100
+    ],
+    "story": "Henry Koetter: off the boat and into the Union army"
   }
 ]

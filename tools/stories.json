@@ -465,7 +465,9 @@
       "W@I500070@",
       "W@I500185@",
       "W@I500186@",
-      "W@I500368@"
+      "W@I500368@",
+      "X@niemeier-caroline",
+      "X@niemeier-henry"
     ],
     "places": [
       [
@@ -477,6 +479,11 @@
         "St. Louis, Missouri",
         38.627,
         -90.199
+      ],
+      [
+        "Caroline Niemeier's home, 4015 North 22nd Street, St. Louis (1908)",
+        38.6745,
+        -90.2062
       ]
     ]
   },

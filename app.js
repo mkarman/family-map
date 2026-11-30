@@ -232,6 +232,7 @@
     if (own) r = [own];
     else if (p.ahn) r = [];  // Kristin, Mike, or their parents: in both branches of their side
     else if (p.sibOf) r = branchesOf(p.sibOf, seen);
+    else if (p.fosterChildren) r = [...new Set(p.fosterChildren.flatMap(x => branchesOf(x, seen)))];
     if (!r.length && !p.ahn) for (const k of ['parents', 'children', 'spouses']) { r = [...new Set((p[k] || []).flatMap(x => branchesOf(x, seen)))]; if (r.length) break; }
     if (!r.length) r = [p.side + '0', p.side + '1'];
     return (BR[id] = r);
@@ -461,7 +462,7 @@
     const fq = D.stories.filter(s => s.quest && !(p.stories || []).includes(s.id) && s.people.some(id => P[id].sibOf === p.id || (P[id].parents || []).includes(p.id) || (P[id].sibOf && P[P[id].sibOf].parents.includes(p.id))));
     if (fq.length) h += `<h3>🧭 Side quests in the family</h3><div class="links">${fq.map(s => `<a data-story="${s.id}">${esc(s.title)}</a>`).join('')}</div>`;
     if ((p.photos || []).length) h += `<h3>Photos</h3><div class="thumbs">${p.photos.map(id => `<img src="${PH[id].thumb}" data-photo="${id}" alt="${esc(PH[id].caption)}" title="${esc(PH[id].caption)}">`).join('')}</div>`;
-    const fam = [['Parents', p.parents], ['Spouses', p.spouses], ['Children', p.children]].filter(([, l]) => l && l.length);
+    const fam = [['Parents', p.parents], ['Foster parents', p.fosterParents], ['Spouses', p.spouses], ['Children', p.children], ['Foster child', p.fosterChildren]].filter(([, l]) => l && l.length);
     fam.forEach(([k, l]) => { h += `<h3>${k}</h3><div class="links">${l.map(personLink).join('')}</div>`; });
     c.innerHTML = h; c.hidden = false; c.scrollTop = 0;
     $('#card-close').onclick = () => select(null);
