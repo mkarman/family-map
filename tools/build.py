@@ -289,6 +289,7 @@ for n, c in enumerate(PHOTO_CFG):
         if not resolve(x) and not (x in raw and raw[x]['living']): note(f'  photo person not in tree: {x} ({c["file"].split("/")[-1]})')
     ph = {'id': 'p%02d' % n, 'src': fp + '?v=' + ver, 'thumb': tp + '?v=' + ver, 'caption': c['caption'], 'people': [r for r in (resolve(x) for x in c['people']) if r], 'kind': c['kind']}
     if c.get('place'): ph['ll'] = c['place'][:2]; ph['place'] = c['place'][2]
+    if c.get('symbols'): ph['symbols'] = c['symbols']
     st = next((s for s in stories if s['title'] == c.get('story')), None)
     if st: ph['story'] = st['id']; st['photos'].append(ph['id'])
     photos.append(ph)

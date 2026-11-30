@@ -94,7 +94,8 @@
       "Riverside Cemetery, Denver"
     ],
     "story": "Libor Alois Schlesinger (1806–1893): the barricades of Prague",
-    "kind": "grave"
+    "kind": "grave",
+    "symbols": "At the top is a round carved medallion, now too weathered to make out. The tall, narrow tablet with rounded shoulders, cut in rough granite, was a common Victorian form."
   },
   {
     "file": "family-tree-audit/documents/1893-libor-schlesinger-headstone-setting.jpg",
@@ -376,7 +377,8 @@
       31,
       100,
       63
-    ]
+    ],
+    "symbols": "Just initials and a year, \"T:C 1763\", on a fieldstone. Quakers (Friends) long avoided carved names, symbols and epitaphs as worldly vanity, so plain initial stones like this are typical of early Friends' burial grounds."
   },
   {
     "file": "family-tree-audit/documents/photos/coulson/john-coulson-1669-1708-headstone.png",
@@ -531,7 +533,8 @@
       "Friedens Cemetery, St. Louis"
     ],
     "story": "Henry Koetter: off the boat and into the Union army",
-    "kind": "grave"
+    "kind": "grave",
+    "symbols": "A double-heart \"companion\" stone, one heart for each spouse, joined on a single base. Heart-shaped twin stones were popular around 1900 for married couples and stood for a love that outlasts death. Small carved sprays decorate the tops and bottoms of the hearts. The base appears to read \"Mother\" and \"Father\". Under Lisette's name is a German line, probably \"Zum Andenken\" (\"in remembrance\")."
   },
   {
     "file": "family-tree-audit/documents/koetter/1864-henry-koetter-sergeant-13th-emm-service-card.png",
@@ -599,7 +602,8 @@
       "Jefferson Barracks National Cemetery"
     ],
     "story": "Uncle Robert: the brother who didn't come home",
-    "kind": "grave"
+    "kind": "grave",
+    "symbols": "The circled Latin cross is the \"emblem of belief\" the family chose for his government headstone. Since the 1940s the VA has let families pick a religious emblem for the top of the stone."
   },
   {
     "file": "family-tree-audit/documents/photos/elsa-g-dittrich-headstone.jpg",
@@ -613,7 +617,8 @@
       "St. Louis, Missouri"
     ],
     "story": "The Schoepflins of Bahlingen, in Baden's wine country",
-    "kind": "grave"
+    "kind": "grave",
+    "symbols": "Carved flowers, probably roses, sit in two corners, and the word \"Mother\" heads the stone. Roses usually stood for love; at mid-century they were also simply the standard decoration for a mother's marker."
   },
   {
     "file": "family-tree-audit/documents/photos/matilda-h-schepflin-kleb-headstone.jpg",
@@ -627,7 +632,8 @@
       "St. Louis, Missouri"
     ],
     "story": "The Ultzens and Kropps: from Herford to the Meramec",
-    "kind": "grave"
+    "kind": "grave",
+    "symbols": "\"In Loving Memory of\" and \"Wife and Mother\" are cut in Gothic blackletter, a style many German-American families favoured. Carved columns frame the inscription. One is topped by a round sunburst or wheel and the other by a cross in a circle with a flower at its foot, though the exact meaning of each is uncertain. The dark oval in the centre probably once held a porcelain photograph of her."
   },
   {
     "file": "family-tree-audit/documents/photos/diederich-ulsen-headstone-st-martins-dittmer.jpg",
@@ -641,7 +647,8 @@
       "St. Martin's, Dittmer, Jefferson Co., Missouri"
     ],
     "story": "The Ultzens and Kropps: from Herford to the Meramec",
-    "kind": "grave"
+    "kind": "grave",
+    "symbols": "A plain upright stone of the kind the government supplied for Union soldiers. It records only his name and unit: Co. G, 80th Enrolled Missouri Militia, a Union home-guard regiment of the Civil War."
   },
   {
     "file": "family-tree-audit/documents/photos/diederich-ulsen-veterans-memorial-jefferson-co.jpg",
@@ -796,7 +803,8 @@
       32,
       100,
       70
-    ]
+    ],
+    "symbols": "A flat bronze marker of the kind modern \"memorial park\" cemeteries required, framed with roses and reading \"In Loving Memory\". The roses here are mostly decorative; roses on a stone traditionally stood for love."
   },
   {
     "file": "family-tree-audit/documents/photos/eck/christopher-eck-headstone.png",
@@ -816,7 +824,8 @@
       22,
       100,
       74
-    ]
+    ],
+    "symbols": "Clasped hands under the arch. This is one of the most common Victorian symbols, meaning a farewell on earth and a hoped-for reunion in heaven; on a married man's stone it often stands for the marriage bond as well. Several lines of verse below the age are too worn to read in this photo."
   },
   {
     "file": "family-tree-audit/documents/photos/eck/elizabeth-eck-headstone.png",
@@ -836,7 +845,8 @@
       17,
       100,
       76
-    ]
+    ],
+    "symbols": "A round carved emblem at the top, now too worn to identify for certain. Christopher's stone beside it has clasped hands, and it may have been a matching design."
   },
   {
     "file": "family-tree-audit/karman-side/docs/1896-04-10-elizabeth-eck-obituary-aegis.png",
@@ -896,7 +906,8 @@
       34,
       100,
       69
-    ]
+    ],
+    "symbols": "A flat bronze veterans' marker with a Latin cross, the emblem of belief the family chose. The metal stake beside it is a flag holder of the kind placed on veterans' graves."
   },
   {
     "file": "family-tree-audit/documents/photos/passwater/nettie-m-passwater-carter-1877-1944-grave.png",
@@ -1097,7 +1108,8 @@
       19,
       93.3,
       76
-    ]
+    ],
+    "symbols": "The sunken shield is the mark of the government headstone for Union Civil War soldiers. The design was adopted in 1873, and this shield-on-marble form is how you can spot a Union veteran's grave at a glance."
   },
   {
     "file": "family-tree-audit/karman-side/docs/screenshots-2026-11-24/callahan-william-o-1840-1892-monument-find-a-grave.png",
@@ -1117,7 +1129,8 @@
       19,
       97,
       76
-    ]
+    ],
+    "symbols": "A tall obelisk on a pedestal. The obelisk, borrowed from ancient Egypt, stood for eternity and was hugely popular in American cemeteries after the Washington Monument. The base has a cross in an arch over the family name, and the inscription ends \"Rest in Peace\". Both fit a Catholic cemetery like New Cathedral."
   },
   {
     "file": "family-tree-audit/karman-side/docs/screenshots-2026-11-24/callahan-frances-1852-1931-headstone-find-a-grave.png",
@@ -1198,7 +1211,8 @@
       30.7,
       100,
       64.5
-    ]
+    ],
+    "symbols": "A flat granite veterans' marker with a Latin cross, the emblem of belief the family chose. Serving in both the Marine Corps and the Army in two world wars is unusual enough to be spelled out on the stone."
   },
   {
     "file": "family-tree-audit/karman-side/docs/screenshots-2026-11-24/gordon-william-1941-obituary-baltimore.png",
@@ -1259,7 +1273,8 @@
       19,
       98,
       76
-    ]
+    ],
+    "symbols": "\"Sacred to the memory of\" was a set opening for formal Victorian stones. \"Rest in Peace\" translates the Catholic prayer Requiescat in pace."
   },
   {
     "file": "family-tree-audit/documents/bowen-moon/moon-house-fallsington-photo.jpg",
@@ -1302,7 +1317,8 @@
       16,
       96,
       71
-    ]
+    ],
+    "symbols": "A Federal-period tablet with rounded shoulders and a carved fan or rising-sun motif at the top. These were the usual decoration in the 1790s, replacing the colonial winged heads and suggesting the soul's rise or resurrection. Small scrolls flank \"of\". The worn epitaph begins \"The deceased was one of the first settlers\" and mentions his children. The bronze medallion and flag in front are modern markers placed for Revolutionary War veterans."
   },
   {
     "file": "family-tree-audit/documents/buckingham/1833-isaac-buckingham-headstone-findagrave-15029091.jpg",
@@ -1311,7 +1327,8 @@
       "W@I500230@"
     ],
     "story": "The Buckinghams: a colonel, a cloth factory, and a DAR line",
-    "kind": "grave"
+    "kind": "grave",
+    "symbols": "A classical urn under a scalloped arch, with rounded shoulders on each side. The urn was the favourite American grave symbol from about 1800 to 1840. Borrowed from Greek and Roman funerals, it stood for the body as the vessel the soul had left. Note the elegant mix of capitals and flowing script, with \"IN\" and \"OF\" set in little ovals."
   },
   {
     "file": "family-tree-audit/documents/buckingham/1850-hannah-heaton-buckingham-headstone-shaled-franklin-cem.jpg",
@@ -1329,7 +1346,8 @@
       "W@I500227@"
     ],
     "story": "The Buckinghams: a colonel, a cloth factory, and a DAR line",
-    "kind": "grave"
+    "kind": "grave",
+    "symbols": "Her name is cut in an arch over the dates, and the stone ends with the short epitaph \"We miss thee\". Short, tender phrases like this replaced long verses on many stones after the Civil War."
   },
   {
     "file": "family-tree-audit/documents/mcclenathan/myheritage-tree-photos/john-buckingham-headstone-1882.png",
@@ -1359,7 +1377,8 @@
       15,
       88,
       69
-    ]
+    ],
+    "symbols": "At the top is a winged head, or \"soul effigy\": a round face with feathered wings spreading to each side. This was the classic New Jersey and New England gravestone image of the 1700s, showing the soul flying to heaven. The inscription opens with the old colonial formula \"Here lies the Body of\"."
   },
   {
     "file": "family-tree-audit/documents/ellis/robert-ellis-headstone-original-masonic.jpg",
@@ -1368,7 +1387,8 @@
       "W@I500278@"
     ],
     "story": "Robert Ellis: shot in the heel, wounded at Eutaw Springs, and still asking for his pension at 86",
-    "kind": "grave"
+    "kind": "grave",
+    "symbols": "The Masonic square and compass, cut in a circle at the top, show that Robert Ellis was a Freemason. The square stood for virtue and the compass for keeping one's desires within bounds."
   },
   {
     "file": "family-tree-audit/documents/ellis/robert-ellis-headstone-va-sc-mil.jpg",
@@ -1377,7 +1397,8 @@
       "W@I500278@"
     ],
     "story": "Robert Ellis: shot in the heel, wounded at Eutaw Springs, and still asking for his pension at 86",
-    "kind": "grave"
+    "kind": "grave",
+    "symbols": "A modern government marker with a Latin cross, set for a Revolutionary War soldier. The cross is the emblem of belief chosen for it."
   },
   {
     "file": "family-tree-audit/documents/mcclenathan/william-mcclenathan-headstone-amity-1850.png",
@@ -1436,7 +1457,8 @@
       "W@I500079@"
     ],
     "story": "The Muellers and Schulers: a quarryman's son born in Alabama",
-    "kind": "grave"
+    "kind": "grave",
+    "symbols": "The circled Latin cross is the emblem of belief chosen for his government headstone."
   },
   {
     "file": "family-tree-audit/documents/screenshots-2026-11-16/smith/george-sophronia-lehman-headstone.png",
@@ -1452,7 +1474,8 @@
       32,
       98,
       65
-    ]
+    ],
+    "symbols": "At the top is a five-pointed star in a circle, which looks like the badge of the Grand Army of the Republic, the Union veterans' society. That would fit his service in Co. H, 148th New York Volunteers. The two ornate scrolled letters on either side may be the couple's initials, though that is uncertain."
   },
   {
     "file": "family-tree-audit/documents/screenshots-2026-11-16/smith/jefferson-nancy-smith-headstone.png",
@@ -1483,7 +1506,8 @@
       41,
       94,
       66
-    ]
+    ],
+    "symbols": "A single carved flower in the corner and the word \"Mother\". A flower on a woman's stone usually meant love or a life cut like a bloom; here it is probably simple affection."
   },
   {
     "file": "family-tree-audit/documents/screenshots-2026-11-16/woermann/woermann-headstone.png",
@@ -1499,7 +1523,8 @@
       21,
       98,
       75
-    ]
+    ],
+    "symbols": "A rock-faced base and a polished name panel, a popular style around 1900. The stone lists four children who died as infants between 1867 and 1873, one recorded only as \"Baby\". Families often added children who had small or no markers of their own to the parents' stone."
   },
   {
     "file": "family-tree-audit/hoover-research/1902-eva-ritchie-hoover-headstone-singers-glen.jpg",
@@ -1508,7 +1533,8 @@
       "W@I500662@"
     ],
     "story": "The Ritchies and Fulks of Brock's Gap, Virginia",
-    "kind": "grave"
+    "kind": "grave",
+    "symbols": "Her name sits in a panel flanked by small carved flourishes, and she is identified as \"Wife of Hirom Hoover\", the usual way of naming a married woman on a 19th-century stone. The lettering mixes plain capitals with fancy italic script."
   },
   {
     "file": "family-tree-audit/hoover-research/hiram-and-lydia-hoover-headstone-salem-mennonite.jpg",
@@ -1517,7 +1543,8 @@
       "W@I500661@"
     ],
     "story": "Arthur Hoover: a bear hunt, a worn-out safety, and a man who took ten years off his age",
-    "kind": "grave"
+    "kind": "grave",
+    "symbols": "The only decoration is a pair of carved rosettes beside the family name. That kind of restraint is typical of Mennonite families, who kept grave markers modest."
   },
   {
     "file": "family-tree-audit/hoover-research/philip-and-eve-ritchie-headstone-mountain-grove.jpg",
@@ -1571,7 +1598,8 @@
       39.03,
       -87.17,
       "Olive Branch Cemetery, Stockton Township, Greene County, Indiana"
-    ]
+    ],
+    "symbols": "A rustic \"tree-stone\" style: bark-textured sides, a log across the top, carved vines, and a planter of leaves at the base. Rustic stones like this were fashionable from the 1880s to about 1910 and suggested a life cut down. No Woodmen of the World emblem is visible, so this seems to be a design choice, not a lodge marker."
   },
   {
     "file": "family-tree-audit/documents/robards/thornwood-otho-robards-house-history.png",
@@ -1697,7 +1725,8 @@
       "Lorraine Park Cemetery, Woodlawn"
     ],
     "story": "Col. Charles W. Raphun (1842–1903)",
-    "kind": "grave"
+    "kind": "grave",
+    "symbols": "\"Beloved Wife of\" with a carved scroll, the gentle wording of late-Victorian stones for married women."
   },
   {
     "file": "family-tree-audit/documents/blakely/1903-kate-henderson-death-certificate-crop.jpg",
@@ -1725,7 +1754,8 @@
       "Baltimore (St. Vincent de Paul cemetery, location approximate)"
     ],
     "story": "Bridget (Burke) Deveney (1856–1929): from Rochdale to Baltimore, and the Grogans of Lancashire",
-    "kind": "grave"
+    "kind": "grave",
+    "symbols": "\"Sacred to the memory of\" and \"native of Boffin Island, Co. Galway, Ireland\". Irish immigrants very often carved their home place on the stone so it would not be forgotten, and the stone closes with the Catholic prayer \"May she rest in peace\"."
   },
   {
     "file": "family-tree-audit/documents/bodine/grave-charles-bodine-cb-1819-mcmakin.jpg",
@@ -1739,7 +1769,8 @@
       "McMakin Cemetery, near Chaplin, Kentucky"
     ],
     "story": "Where the Stones, Bodines and Everharts lie",
-    "kind": "grave"
+    "kind": "grave",
+    "symbols": "Just initials and a year, \"C B 1819\", cut into a fieldstone. Simple markers like this were common on the frontier, where there was no stonecutter; often a family member carved it."
   },
   {
     "file": "family-tree-audit/documents/everhart/grave-eliza-everhart-big-spring.jpg",
@@ -1753,7 +1784,8 @@
       "Big Spring Cemetery, Bloomfield, Kentucky"
     ],
     "story": "Where the Stones, Bodines and Everharts lie",
-    "kind": "grave"
+    "kind": "grave",
+    "symbols": "An open book rests on top of the stone, above the word \"Mother\". The open book usually stood for the Bible, or for the \"book of life\" in which the faithful are written. The rounded scrolls on each side were a common late-Victorian ornament."
   },
   {
     "file": "family-tree-audit/documents/deveney/photo-bridget-burke-deveney-with-anna-deveney-gordon-final.jpg",
@@ -1891,7 +1923,8 @@
       89,
       76
     ],
-    "story": "Bridget (Burke) Deveney (1856–1929): from Rochdale to Baltimore, and the Grogans of Lancashire"
+    "story": "Bridget (Burke) Deveney (1856–1929): from Rochdale to Baltimore, and the Grogans of Lancashire",
+    "symbols": "An arched panel with \"Native of Boffin Island, Co. Galway, Ireland\", the Irish habit of carving the home place. His son Thomas was added below with \"Also his son\", and the stone closes with the Catholic prayer \"May they rest in peace\"."
   },
   {
     "file": "family-tree-audit/documents/photos/graves-2026-11-30/henry-wempe-headstone-1882.png",
@@ -1911,7 +1944,8 @@
       81,
       76
     ],
-    "story": "Albert Korpman and the Wempes"
+    "story": "Albert Korpman and the Wempes",
+    "symbols": "A carved bouquet in a round frame, with a rose and other flowers tied together. A bouquet often stood for a life gathered in like flowers. The letters \"R.I.P.\" follow the dates, and a four-line verse at the bottom is too worn to read here. His birthplace, Oldenburg, Germany, is cut proudly on the stone."
   },
   {
     "file": "family-tree-audit/karman-side/docs/carter-rollison-karmann-2026-11-21/06-Screenshot_20261120-164431.png",
@@ -1926,7 +1960,8 @@
       89,
       76
     ],
-    "story": "Levin Ludlow Rollison (about 1819–1871), Kate's father"
+    "story": "Levin Ludlow Rollison (about 1819–1871), Kate's father",
+    "symbols": "A plain round-topped marble tablet. A weathered line at the top seems to end in \"SACRIFICE\", and a five-line verse below the age is now too worn to read in the photograph."
   },
   {
     "file": "family-tree-audit/karman-side/docs/carter-rollison-karmann-2026-11-21/04-Screenshot_20261120-164418.png",

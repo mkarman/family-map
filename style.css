@@ -157,3 +157,7 @@ ul.tree.root{padding-left:4px}
 
 .photo-pin.ev-photo{position:relative;border-width:3px}
 .ev-num{position:absolute;right:-6px;bottom:-6px;background:#7a4b2a;color:#fff;border-radius:9px;padding:0 5px;font-size:11px;line-height:16px}
+
+.symbols{font-size:.8rem;line-height:1.35;margin:6px 0 0;max-width:320px}
+#drawer .symbols{max-width:none;color:var(--muted);margin:-4px 0 10px}
+#lb-cap .symbols{max-width:640px;margin:6px auto 0}

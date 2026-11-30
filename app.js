@@ -319,7 +319,7 @@
       icon,
       title: `${p.name}: ${evLabel(e)}`
     });
-    m.bindPopup(`<h4><a data-person="${p.id}">${esc(p.name)}</a></h4>${esc(evLabel(e))}<br>${esc(e.place)}${e.note ? '<br><i>' + esc(e.note) + '</i>' : ''}${approx ? `<br><small>(${approx})</small>` : ''}${streetLink(e.place)}${graveLink(p, e)}${ph ? `<div class="pop-thumbs"><img src="${ph.thumb}" data-photo="${ph.id}" alt="" style="width:120px;height:120px"></div><small>${esc(ph.caption)}</small>` : ''}`);
+    m.bindPopup(`<h4><a data-person="${p.id}">${esc(p.name)}</a></h4>${esc(evLabel(e))}<br>${esc(e.place)}${e.note ? '<br><i>' + esc(e.note) + '</i>' : ''}${approx ? `<br><small>(${approx})</small>` : ''}${streetLink(e.place)}${graveLink(p, e)}${ph ? `<div class="pop-thumbs"><img src="${ph.thumb}" data-photo="${ph.id}" alt="" style="width:120px;height:120px"></div><small>${esc(ph.caption)}</small>${ph.symbols ? `<p class="symbols">🔍 <b>On the stone:</b> ${esc(ph.symbols)}</p>` : ''}` : ''}`);
     return m;
   }
 
@@ -504,7 +504,7 @@
     const tourBar = tour ? `<div class="tourbar"><button class="tour-nav" data-tour="-1" ${tour.i ? '' : 'disabled'}>‹ Previous</button><span>Tour · ${tour.i + 1} of ${tour.list.length}</span><button class="tour-nav" data-tour="1" ${tour.i < tour.list.length - 1 ? '' : 'disabled'}>Next story ›</button></div>` : '';
     h += tourBar;
     h += `<p class="grp">${esc(s.group || '')}</p>${s.quest ? `<p class="quest-tag">🧭 Side quest: ${esc(s.quest)}</p>` : ''}<h2>${esc(s.title)}</h2>`;
-    if (hero) h += `<img class="hero" src="${hero.src}" data-photo="${hero.id}" alt="${esc(hero.caption)}"><p class="herocap">${esc(hero.caption)}</p>`;
+    if (hero) h += `<img class="hero" src="${hero.src}" data-photo="${hero.id}" alt="${esc(hero.caption)}"><p class="herocap">${esc(hero.caption)}</p>${hero.symbols ? `<p class="symbols">🔍 <b>On the stone:</b> ${esc(hero.symbols)}</p>` : ''}`;
     if (others.length) h += `<div class="thumbs">${others.map(id => `<img src="${PH[id].thumb}" data-photo="${id}" alt="${esc(PH[id].caption)}" title="${esc(PH[id].caption)}">`).join('')}</div>`;
     if (s.people.length) h += `<div class="people">${s.people.map(id => `<button class="chip" data-person="${id}" title="${esc(P[id].rel || '')}">${esc(P[id].name)}${!P[id].ahn && P[id].rel ? ` <small>(${esc(P[id].rel.replace(/^\w+'s /, ''))})</small>` : ''}</button>`).join('')}</div>`;
     if (s.places.length) h += `<div class="places">📍 ${s.places.map((pl, i) => `<a data-goto="${pl.ll}">${i + 1}. ${esc(pl.label)}</a>`).join(' · ')}</div>`;
@@ -544,7 +544,7 @@
     if (fromMap && ph.story) { openStory(ph.story, id); return; }
     $('#lb-img').src = ph.src; $('#lb-img').alt = ph.caption;
     const ppl = ph.people.map(x => `<a data-person="${x}">${esc(P[x].name)}</a>`).join(', ');
-    $('#lb-cap').innerHTML = `${esc(ph.caption)}${ph.place ? ' · ' + esc(ph.place) : ''}${ppl ? '<br>' + ppl : ''}${ph.story && $('#drawer').hidden ? `<br><a data-story="${ph.story}">Read the story →</a>` : ''}`;
+    $('#lb-cap').innerHTML = `${esc(ph.caption)}${ph.place ? ' · ' + esc(ph.place) : ''}${ppl ? '<br>' + ppl : ''}${ph.story && $('#drawer').hidden ? `<br><a data-story="${ph.story}">Read the story →</a>` : ''}${ph.symbols ? `<p class="symbols">🔍 <b>On the stone:</b> ${esc(ph.symbols)}</p>` : ''}`;
     $('#lightbox').hidden = false;
   }
   const closeLb = () => { $('#lightbox').hidden = true; };
