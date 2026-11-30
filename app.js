@@ -399,7 +399,18 @@
     const r = D.roots;
     if (BRANCHES[side]) {
       const a = side[0], b = +side[1], base = 4 + 2 * b;
-      const top = [base, base + 1].map(n => Object.values(P).find(p => p.side === a && p.ahn === n)).filter(Boolean);
+      // walk from the root by ahnentafel bits, so a living (hidden) parent still links the line above
+      const atAhn = n => Object.values(P).find(p => p.side === a && p.ahn === n) || (() => {
+        let id = r[a];
+        for (const bit of n.toString(2).slice(1)) {
+          const ps = (P[id]?.parents || []).map(x => P[x]).filter(Boolean);
+          const want = bit === '0' ? 'M' : 'F';
+          const q = ps.find(x => x.sex === want) || (ps.length === 1 && !ps[0].sex ? ps[0] : null);
+          if (!q) return null; id = q.id;
+        }
+        return P[id];
+      })();
+      const top = [base, base + 1].map(atAhn).filter(Boolean);
       $('#tree').innerHTML = `<div class="branch-title"><span class="dot" style="background:var(--${a.toLowerCase()})"></span>${BRANCHES[side]} branch</div>` +
         top.map(p => `<ul class="tree root">${nodeHTML(p.id, 0)}</ul>`).join('');
       return;

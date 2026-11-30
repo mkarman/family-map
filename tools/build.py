@@ -170,7 +170,8 @@ for nmx, ex in EXTRA.items():
             o = people[i]
             if ex.get('aka'): o['aka'] = ex['aka']
             if ex.get('note'): o['note'] = ex['note']
-            o['events'] = o.get('events', []) + ex.get('events', [])
+            drop = set(ex.get('drop', []))
+            o['events'] = [e for e in o.get('events', []) if e['t'] not in drop] + ex.get('events', [])
             if any(e['t'] == 'Died' for e in ex.get('events', [])):
                 dy = next(yr(e['date']) for e in ex['events'] if e['t'] == 'Died')
                 o['years'] = o['years'].split('–')[0] + '–' + str(dy)

@@ -39,5 +39,34 @@
         "prec": "exact"
       }
     ]
+  },
+  "Sophronia Smith": {
+    "drop": [
+      "Buried"
+    ],
+    "events": [
+      {
+        "t": "Buried",
+        "date": "1926",
+        "place": "Evans, Weld County, Colorado (cemetery not yet confirmed)",
+        "ll": [
+          40.3764,
+          -104.6922
+        ],
+        "prec": "city",
+        "note": "She is also named on her husband George's headstone at Sligo Cemetery, Keysville, Missouri, but that is a memorial only: she was buried in Weld County."
+      },
+      {
+        "t": "Memorial",
+        "date": "",
+        "place": "Sligo Cemetery, Keysville, Crawford, Missouri, United States",
+        "ll": [
+          37.8,
+          -91.27
+        ],
+        "prec": "exact",
+        "note": "Named on George Lehman's headstone, with her birth date but no death date. She is not buried here."
+      }
+    ]
   }
 }
