@@ -2060,5 +2060,57 @@
     ],
     "story": "Where the Stones, Bodines and Everharts lie",
     "symbols": "A plain upright tablet with only her initial and surname, \"E. Bodine\", and her dates. Short, plain inscriptions like this were usual for rural Kentucky family graveyards before the 1850s."
+  },
+  {
+    "file": "family-tree-audit/documents/white/white-donald-richard-c1944-1946-navy-uniform-portrait.jpg",
+    "caption": "Don White in his Navy dress blues, about 1944–1946",
+    "people": [
+      "W@I500006@"
+    ],
+    "place": [
+      39.739,
+      -104.99,
+      "Denver, Colorado (enlisted here, 1944)"
+    ],
+    "story": "Don White (1927–2000): a Denver boyhood and a life in the dental supply business",
+    "kind": "portrait"
+  },
+  {
+    "file": "family-tree-audit/documents/koetter/koetter-vernon-marion-childhood-photo-knickers-and-cap.jpg",
+    "caption": "Vernon Koetter as a boy, in knickers with his cap in hand",
+    "people": [
+      "W@I500021@"
+    ],
+    "place": [
+      38.627,
+      -90.199,
+      "St. Louis, Missouri"
+    ],
+    "story": "Vernon Koetter (1927–2018): the Navy, a season in Alaska, and McDonnell Douglas",
+    "kind": "portrait"
+  },
+  {
+    "file": "family-tree-audit/documents/koetter/koetter-vernon-marion-older-in-recliner-with-dachshund.jpg",
+    "caption": "Vernon Koetter in later years, napping in his recliner with the family dachshund",
+    "people": [
+      "W@I500021@"
+    ],
+    "story": "Vernon Koetter (1927–2018): the Navy, a season in Alaska, and McDonnell Douglas",
+    "kind": "portrait"
+  },
+  {
+    "file": "family-tree-audit/documents/koetter/koetter-jean-dittrich-c2017-90th-birthday-cake.jpg",
+    "caption": "Jean Koetter with her birthday cake, about 2017",
+    "people": [
+      "W@I500022@"
+    ],
+    "story": "Jean Mueller Koetter (1928–?): close to both her fathers",
+    "kind": "portrait",
+    "crop": [
+      0,
+      0,
+      92,
+      100
+    ]
   }
 ]
