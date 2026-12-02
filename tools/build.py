@@ -99,6 +99,22 @@ for F, pre in ((WF, 'W'), (KF, 'K')):
         for e in gets(v, 'MARR'):
             for p in par: raw[p]['events'].append({'t': 'Married', 'tag': 'MARR', 'date': val(e, 'DATE'), 'place': val(e, 'PLAC'), 'note': '', 'with': [q for q in par if q != p]})
 
+# working-thesis changes to the tree: people not in the file, and birth parents replacing parents who were foster parents
+_X = cfg('person_extras.json')
+for xid, x in _X.get('_raw_add', {}).items():
+    raw[xid] = {'given': x.get('given', ''), 'surname': x.get('surname', ''), 'sex': x.get('sex', ''), 'parents': [], 'spouses': list(x.get('spouses', [])), 'children': [],
+                'events': [{'t': EV[e['tag']], 'tag': e['tag'], 'date': e.get('date', ''), 'place': e.get('place', ''), 'note': e.get('note', '')} for e in x.get('events', [])],
+                'rel_note': x.get('rel_note', '')}
+for xid, x in _X.get('_raw_add', {}).items():
+    for par in x.get('parents', []):
+        raw[xid]['parents'].append(par); raw[par]['children'].append(xid)
+for r in _X.get('_reparent', []):
+    c = r['child']; old = raw[c]['parents']
+    for p in old:
+        raw[p]['children'] = [x for x in raw[p]['children'] if x != c]; raw[p].setdefault('fosterChildren', []).append(c)
+    raw[c]['fosterParents'] = old; raw[c]['parents'] = list(r['birth'])
+    for p in r['birth']: raw[p]['children'].append(c)
+    raw[c]['parent_note'] = r.get('note', '')
 def yr(d):
     m = re.findall(r'\b(\d{4})\b', d or ''); return int(m[0]) if m else None
 est = {}
@@ -135,6 +151,8 @@ PREC_OK = {'city', 'manual', 'county', 'state', 'country'}
 people = {}
 for i, p in raw.items():
     o = {'id': i, 'sex': p['sex'], 'parents': p['parents'], 'children': p['children'], 'spouses': p['spouses'], 'living': p['living'], 'surname': p['surname']}
+    for k in ('fosterParents', 'fosterChildren'):
+        if p.get(k): o[k] = list(p[k])
     if p['living']:
         o['name'] = 'Living ' + (p['surname'] or 'relative').split(' Or ')[0].split(' or ')[0]
     else:
@@ -145,6 +163,11 @@ for i, p in raw.items():
         a = p.get('ahn', {})
         if 'K' in a: o.update(rel=rel(a['K'], p['sex'], 'Kristin'), ahn=a['K'], side='W')
         elif 'M' in a: o.update(rel=rel(a['M'], p['sex'], 'Michael'), ahn=a['M'], side='K')
+        if p.get('fosterChildren') and not a:
+            fc = raw[p['fosterChildren'][0]]
+            o['rel'] = f"{full(fc)}'s foster {'father' if p['sex'] == 'M' else 'mother'} (raised her; not a blood relative)"
+        if p.get('rel_note'): o['note'] = p['rel_note']
+        if p.get('parent_note'): o['note'] = p['parent_note']
         evs, seen = [], set()
         for e in p['events']:
             if not e['date'] and not e['place']: continue

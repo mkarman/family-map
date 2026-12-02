@@ -452,6 +452,7 @@
     } else {
       h += `<p class="rel">${esc(p.years || '')}${p.rel ? ' · ' + esc(p.rel) : ''}</p>`;
       if (p.aka) h += `<p class="aka-line">Also known as <b>"${esc(p.aka)}"</b>${p.note ? '. ' + esc(p.note) : ''}</p>`;
+      else if (p.note) h += `<p class="aka-line">${esc(p.note)}</p>`;
       const evs = sortedEvents(p); let n = 0;
       if (evs.length) h += `<h3>Life events</h3><ul class="evlist">${evs.map(e => {
         const num = e.ll ? ++n : '';

@@ -177,5 +177,95 @@
         }
       ]
     }
-  }
+  },
+  "_raw_add": {
+    "X@bartle-father": {
+      "given": "(first name unknown)",
+      "surname": "Bartle",
+      "sex": "M",
+      "spouses": [
+        "X@lock-mary"
+      ],
+      "rel_note": "Working thesis: Mary Catherine's birth father, a Bartle. No record names him yet.",
+      "events": []
+    },
+    "X@lock-mary": {
+      "given": "Mary (Lock)",
+      "surname": "Bartle",
+      "sex": "F",
+      "spouses": [
+        "X@bartle-father"
+      ],
+      "parents": [
+        "X@lock-peter-jacob",
+        "X@lock-anna-mary"
+      ],
+      "rel_note": "Working thesis: Mary Catherine's birth mother (from another researcher's Ancestry tree and the family's indenture naming the baby Mary Bartle). Not yet proven.",
+      "events": [
+        {
+          "tag": "BIRT",
+          "date": "ABT 1840",
+          "place": "Switzerland"
+        },
+        {
+          "tag": "CENS",
+          "date": "1880",
+          "place": "Waterloo, Seneca, New York, United States",
+          "note": "widowed farmer, with a baby daughter, Addelena, born that February"
+        }
+      ]
+    },
+    "X@lock-peter-jacob": {
+      "given": "Peter Jacob",
+      "surname": "Lock",
+      "sex": "M",
+      "spouses": [
+        "X@lock-anna-mary"
+      ],
+      "rel_note": "Working thesis: father of Mary (Lock) Bartle. From another researcher's Ancestry tree; not yet checked.",
+      "events": [
+        {
+          "tag": "BIRT",
+          "date": "1810",
+          "place": "Switzerland"
+        },
+        {
+          "tag": "DEAT",
+          "date": "1891",
+          "place": "Waterloo, Seneca, New York, United States"
+        }
+      ]
+    },
+    "X@lock-anna-mary": {
+      "given": "Anna Mary",
+      "surname": "Lock",
+      "sex": "F",
+      "spouses": [
+        "X@lock-peter-jacob"
+      ],
+      "rel_note": "Working thesis: mother of Mary (Lock) Bartle. From another researcher's Ancestry tree; not yet checked.",
+      "events": [
+        {
+          "tag": "BIRT",
+          "date": "1813",
+          "place": "Switzerland"
+        },
+        {
+          "tag": "DEAT",
+          "date": "1880",
+          "place": "Waterloo, Seneca, New York, United States"
+        }
+      ]
+    }
+  },
+  "_reparent": [
+    {
+      "child": "W@I500180@",
+      "birth": [
+        "X@bartle-father",
+        "X@lock-mary"
+      ],
+      "note": "Working thesis (Dec 2026): born Mary Bartle, daughter of Mary (Lock) Bartle; bound out as a baby to George and Sophronia Lehman, who raised her as their own."
+    }
+  ]
 }
