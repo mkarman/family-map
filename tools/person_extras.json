@@ -176,6 +176,73 @@
           "note": "Caroline's 1909 codicil says his remains were in the old Bethlehem cemetery and asks that they be moved to New Bethlehem Cemetery on Bellefontaine Road beside her."
         }
       ]
+    },
+    "X@hoover-russell": {
+      "name": "Russell Hiram Hoover",
+      "surname": "Hoover",
+      "sex": "M",
+      "years": "1918–1990",
+      "rel": "Kristin's great-grandmother Mildred's younger brother",
+      "parents": [
+        "W@I500082@",
+        "W@I500052@"
+      ],
+      "note": "Navy submariner for more than twenty years (service no. 372 03 75), 1937–1959.",
+      "events": [
+        {
+          "t": "Born",
+          "date": "29 OCT 1918",
+          "place": "Thatcher, Arizona",
+          "ll": [
+            32.849,
+            -109.759
+          ],
+          "prec": "city"
+        },
+        {
+          "t": "Lived",
+          "date": "1920s–1930s",
+          "place": "La Salle, Colorado",
+          "ll": [
+            40.349,
+            -104.702
+          ],
+          "prec": "city",
+          "note": "Grew up here with his mother"
+        },
+        {
+          "t": "Military",
+          "date": "8 OCT 1937",
+          "place": "Denver, Colorado",
+          "ll": [
+            39.739,
+            -104.99
+          ],
+          "prec": "city",
+          "note": "Enlisted in the U.S. Navy at eighteen (service no. 372 03 75)"
+        },
+        {
+          "t": "Military",
+          "date": "1939–1959",
+          "place": "U.S. Navy submarines",
+          "note": "Muster rolls place him on the Salmon (1939), Tautog (1942), Marlin (1944), Flounder (1945), Greenling (1946) and Sea Poacher (1948). Retired 1959."
+        },
+        {
+          "t": "Lived",
+          "date": "after 1959",
+          "place": "Colorado Springs, Colorado",
+          "ll": [
+            38.834,
+            -104.821
+          ],
+          "prec": "city"
+        },
+        {
+          "t": "Died",
+          "date": "11 SEP 1990",
+          "place": ""
+        }
+      ]
     }
   },
   "_raw_add": {
@@ -267,5 +334,47 @@
       ],
       "note": "Working thesis (Dec 2026): born Mary Bartle, daughter of Mary (Lock) Bartle; bound out as a baby to George and Sophronia Lehman, who raised her as their own."
     }
-  ]
+  ],
+  "George Washington Carter": {
+    "events": [
+      {
+        "t": "Military",
+        "date": "9 SEP 1941",
+        "place": "Aberdeen Proving Ground, Maryland",
+        "ll": [
+          39.466,
+          -76.13
+        ],
+        "note": "Enlisted in the U.S. Army; served as a staff sergeant in Army Ordnance (Young American Patriots, 1946)"
+      },
+      {
+        "t": "Military",
+        "date": "1941–1943",
+        "place": "Panama Canal Zone",
+        "ll": [
+          9.0,
+          -79.6
+        ],
+        "prec": "state",
+        "note": "Army Ordnance service in Panama"
+      },
+      {
+        "t": "Military",
+        "date": "about 1943–1945",
+        "place": "Africa, India and Burma",
+        "ll": [
+          24.8,
+          95.0
+        ],
+        "prec": "country",
+        "note": "Overseas service in Africa and the China-Burma-India theater. Awarded two Bronze Stars, plus the Good Conduct, American Defense, American Campaign, EAME Campaign and Victory medals"
+      },
+      {
+        "t": "Military",
+        "date": "28 DEC 1945",
+        "place": "",
+        "note": "Discharged. His grave marker gives his rank as captain, so he may have been commissioned later"
+      }
+    ]
+  }
 }

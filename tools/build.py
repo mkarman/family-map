@@ -217,6 +217,8 @@ for xid, x in EXTRA.get('_add', {}).items():
     o = dict(x); o['id'] = xid; o.setdefault('living', False); o.setdefault('parents', []); o.setdefault('children', []); o.setdefault('spouses', [])
     o.setdefault('side', 'W'); o['events'] = x.get('events', [])
     people[xid] = o
+    for par in x.get('parents', []):
+        if par in people: people[par].setdefault('children', []).append(xid)
     for c in x.get('fosterChildren', []):
         if c in people: people[c].setdefault('fosterParents', []).append(xid)
 living = [p for p in raw.values() if p['living']]
