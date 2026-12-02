@@ -2130,5 +2130,23 @@
       "W@I500045@"
     ],
     "kind": "portrait"
+  },
+  {
+    "file": "family-tree-audit/documents/collateral-lehner/lehner-helen-hoho-holding-baby-kristin-c1980.jpg",
+    "caption": "Aunt Helen \"Hoho\" Lehner with baby Kristin, about 1980",
+    "people": [
+      "X@koetter-helen"
+    ],
+    "story": "Henry Koetter: off the boat and into the Union army",
+    "kind": "portrait"
+  },
+  {
+    "file": "family-tree-audit/documents/koetter/koetter-jean-holding-newborn-kristin-c1980.jpg",
+    "caption": "Jean Koetter holding newborn Kristin, about 1980",
+    "people": [
+      "W@I500022@"
+    ],
+    "story": "Jean Mueller Koetter (1928–?): close to both her fathers",
+    "kind": "portrait"
   }
 ]

@@ -243,6 +243,52 @@
           "place": ""
         }
       ]
+    },
+    "X@koetter-helen": {
+      "name": "Helen (Koetter) Lehner",
+      "surname": "Koetter",
+      "sex": "F",
+      "years": "1902–1990",
+      "rel": "Donna's great-aunt (Fred and Emma Koetter's daughter)",
+      "aka": "\"Hoho\"",
+      "parents": [
+        "W@I500069@",
+        "W@I500070@"
+      ],
+      "note": "Called \"Hoho\" because one of the little ones couldn't say \"Helen\". Married Paul Lehner (died 1939).",
+      "events": [
+        {
+          "t": "Born",
+          "date": "1902",
+          "place": "St. Louis, Missouri",
+          "ll": [
+            38.627,
+            -90.199
+          ],
+          "prec": "city"
+        },
+        {
+          "t": "Census",
+          "date": "1940",
+          "place": "2564 Palm Street, St. Louis, Missouri",
+          "ll": [
+            38.627,
+            -90.199
+          ],
+          "prec": "city",
+          "note": "A widow"
+        },
+        {
+          "t": "Died",
+          "date": "2 JAN 1990",
+          "place": "Florissant, Missouri",
+          "ll": [
+            38.789,
+            -90.322
+          ],
+          "prec": "city"
+        }
+      ]
     }
   },
   "_raw_add": {
