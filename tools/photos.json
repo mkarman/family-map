@@ -2148,5 +2148,62 @@
     ],
     "story": "Jean Mueller Koetter (1928–?): close to both her fathers",
     "kind": "portrait"
+  },
+  {
+    "file": "family-tree-audit/documents/buckingham/1870s-jane-dalrymple-buckingham-cdv-young-rogers-washington-pa-front.jpg",
+    "caption": "Jane Dalrymple Buckingham in her seventies, Young & Rogers studio, Washington, Pa., 1870s",
+    "people": [
+      "Jane Dalrymple"
+    ],
+    "place": [
+      40.174,
+      -80.2462,
+      "Washington, Pennsylvania"
+    ],
+    "story": "The Buckinghams: a colonel, a cloth factory, and a DAR line",
+    "kind": "portrait"
+  },
+  {
+    "file": "family-tree-audit/documents/robards/eleanor-robards-childhood-portrait-painting-family-copy.png",
+    "caption": "Eleanor Robards as a child, a painted portrait kept in the family",
+    "people": [
+      "Eleanor W. Robards"
+    ],
+    "place": [
+      38.627,
+      -90.1994,
+      "St. Louis, Missouri"
+    ],
+    "story": "George Caldwell Robards (1869–1933): a dry goods salesman in St. Louis",
+    "kind": "portrait"
+  },
+  {
+    "file": "family-tree-audit/documents/robards/1890s-couple-portrait-george-c-and-minnie-robards-PROBABLE.png",
+    "caption": "Probably George and Minnie Robards, Eleanor's parents, 1890s (unlabelled family portrait)",
+    "people": [
+      "George Caldwell Robards",
+      "\"Minnie\" Marion W Woermann"
+    ],
+    "place": [
+      38.627,
+      -90.1994,
+      "St. Louis, Missouri"
+    ],
+    "story": "George Caldwell Robards (1869–1933): a dry goods salesman in St. Louis",
+    "kind": "portrait"
+  },
+  {
+    "file": "family-tree-audit/documents/schepflin/c1920-elsa-g-schepflin-dittrich-studio-portrait-pearls.png",
+    "caption": "Elsa Schepflin, studio portrait, about 1920",
+    "people": [
+      "Elsa G Schepflin"
+    ],
+    "place": [
+      38.592,
+      -90.223,
+      "South St. Louis, Missouri"
+    ],
+    "story": "The Schoepflins of Bahlingen, in Baden's wine country",
+    "kind": "portrait"
   }
 ]

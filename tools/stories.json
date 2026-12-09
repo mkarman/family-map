@@ -1349,44 +1349,6 @@
       ]
     ]
   },
-  "Johannes Theodorus Polhemus: from the Palatinate and Dutch Brazil to Flatbush": {
-    "people": [
-      "W@I500379@",
-      "W@I500325@"
-    ],
-    "places": [
-      [
-        "Heidelberg University: Polhemus enrolls, 1620",
-        49.4106,
-        8.7062
-      ],
-      [
-        "Meppel, Drenthe: minister and Latin-school head from 1627",
-        52.6958,
-        6.1944
-      ],
-      [
-        "Itamaracá, Dutch Brazil: Adrianna born about 1644",
-        -7.7476,
-        -34.8322
-      ],
-      [
-        "Recife: the Dutch surrender, January 1654",
-        -8.0631,
-        -34.8711
-      ],
-      [
-        "New Amsterdam: Polhemus arrives, September 1654",
-        40.7033,
-        -74.017
-      ],
-      [
-        "Flatbush Reformed Dutch Church, Brooklyn",
-        40.6505,
-        -73.9583
-      ]
-    ]
-  },
   "Robards cousins in the history books: a congressman on both sides of the war, and a portrait painter": {
     "quest": "Otho Robards's nephew sat in both the U.S. and Confederate Congresses; his cousin painted Henry Clay and Lafayette",
     "people": [
@@ -2244,6 +2206,79 @@
         "Chestertown, Kent Co., Maryland",
         39.209,
         -76.067
+      ]
+    ]
+  },
+  "Johannes Theodorus Polhemus: Dutch Brazil, pirates, and the first church in Flatbush": {
+    "people": [
+      "W@I500379@",
+      "W@I500325@"
+    ],
+    "places": [
+      [
+        "Heidelberg University: Polhemus enrolls, 1620",
+        49.4106,
+        8.7062
+      ],
+      [
+        "Meppel, Drenthe: minister and Latin-school head from 1627",
+        52.6958,
+        6.1944
+      ],
+      [
+        "Itamaracá, Dutch Brazil: Adrianna born about 1644",
+        -7.7476,
+        -34.8322
+      ],
+      [
+        "Recife: the Dutch surrender, January 1654",
+        -8.0631,
+        -34.8711
+      ],
+      [
+        "New Amsterdam: Polhemus arrives, September 1654",
+        40.7033,
+        -74.017
+      ],
+      [
+        "Flatbush Reformed Dutch Church, Brooklyn",
+        40.6505,
+        -73.9583
+      ],
+      [
+        "Jamaica, then Spanish: the refugee ships are seized or held, 1654",
+        18.0,
+        -76.8
+      ],
+      [
+        "New Amsterdam: Polhemus lands with the 23 Jewish refugees, Sept 1654",
+        40.7033,
+        -74.017
+      ],
+      [
+        "Flatbush Reformed Church: his church, ordered Dec 1654; buried before the pulpit 1676",
+        40.6506,
+        -73.9585
+      ],
+      [
+        "Zwiggelte, Beilen (Drenthe): Jan Roelofsen Sebring born about 1631",
+        52.865,
+        6.533
+      ],
+      [
+        "Bergen, New Jersey: the Sebrings move here, 1681",
+        40.728,
+        -74.075
+      ],
+      [
+        "Béthune, French Flanders: Jean Bodin's probable home",
+        50.5303,
+        2.6408
+      ],
+      [
+        "Lille: Maria Crocheron born about 1652",
+        50.6292,
+        3.0573
       ]
     ]
   }
