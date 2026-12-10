@@ -2281,5 +2281,71 @@
         3.0573
       ]
     ]
+  },
+  "Henry Wempe: from a tenant's cottage to the county convention": {
+    "people": [
+      "K@I500019@",
+      "K@I500110@"
+    ],
+    "places": [
+      [
+        "Calveslage, Langförden parish: Henry Wempe born 1811/14",
+        52.7903,
+        8.2183
+      ],
+      [
+        "Langförden, St. Laurentius church",
+        52.7756,
+        8.2317
+      ],
+      [
+        "Baltimore: Henry Wempe's home and business",
+        39.2904,
+        -76.6122
+      ]
+    ]
+  },
+  "Before Henry: the Wempes of Spreda, back to the 1630s": {
+    "people": [
+      "K@I500138@",
+      "K@I500144@",
+      "K@I500146@",
+      "K@I500145@"
+    ],
+    "places": [
+      [
+        "Spreda, Langförden parish: the Wempe farm",
+        52.766,
+        8.256
+      ],
+      [
+        "Langförden, St. Laurentius church",
+        52.7756,
+        8.2317
+      ],
+      [
+        "Lohne: the Zerhusen family's parish",
+        52.666,
+        8.238
+      ]
+    ]
+  },
+  "Life and death in Langförden: what else the church books recorded": {
+    "people": [
+      "K@I500144@",
+      "K@I500145@"
+    ],
+    "places": [
+      [
+        "Langförden, St. Laurentius church",
+        52.7756,
+        8.2317
+      ],
+      [
+        "Deindrup: the 1763 grain-wagon accident",
+        52.793,
+        8.2
+      ]
+    ]
   }
 }
