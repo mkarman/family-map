@@ -2347,5 +2347,79 @@
         8.2
       ]
     ]
+  },
+  "Henry Bowen: a Quaker-born slaveholder": {
+    "people": [
+      "W@I500262@",
+      "W@I500263@",
+      "W@I500383@"
+    ],
+    "places": [
+      [
+        "Hopewell Friends Meeting House, Clear Brook, Va.",
+        39.257,
+        -78.096
+      ],
+      [
+        "Washington County, Pa. (Henry's 1784 will)",
+        40.17,
+        -80.25
+      ]
+    ]
+  },
+  "Uncle Eddie Hoover (1916–1987): from La Salle to flying boats over the Indian Ocean": {
+    "people": [
+      "W@I500052@",
+      "W@I500082@"
+    ],
+    "places": [
+      [
+        "La Salle, Colorado (born 1916)",
+        40.349,
+        -104.702
+      ],
+      [
+        "Naval Air Station Pensacola (1941)",
+        30.352,
+        -87.318
+      ],
+      [
+        "Perth, Western Australia: VP-101 (1942-43)",
+        -31.953,
+        115.857
+      ],
+      [
+        "Mountain View, California (retired 1958)",
+        37.386,
+        -122.084
+      ]
+    ]
+  },
+  "Cousin John Dulin: from Germantown to the Warrenton jail": {
+    "people": [
+      "W@I500174@",
+      "W@I500175@",
+      "W@I500316@",
+      "W@I500326@",
+      "W@I500473@",
+      "W@I500589@"
+    ],
+    "places": [
+      [
+        "Fauquier Court House (Warrenton), Va.: enlisted 1776, jailed for debt 1827",
+        38.7135,
+        -77.7953
+      ],
+      [
+        "Germantown, Pa.: battle, Oct 1777",
+        40.0437,
+        -75.1803
+      ],
+      [
+        "Valley Forge, Pa.: discharged",
+        40.097,
+        -75.47
+      ]
+    ]
   }
 }
