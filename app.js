@@ -36,7 +36,16 @@
     path: L.layerGroup(),
     lines: L.layerGroup()
   };
-  const show = { photos: true, stories: true, events: true, lines: true, quests: true };
+  if (isMobile()) {  // phones: one combined cluster per area, grouped more widely
+    const combo = L.markerClusterGroup(Object.assign({}, clusterOpts, { maxClusterRadius: 70,
+      iconCreateFunction: c => {
+        const ms = c.getAllChildMarkers(), t = (ms.find(m => m.options.thumb) || {}).options;
+        if (t) return L.divIcon({ className: '', html: `<div class="photo-pin" style="width:48px;height:48px;position:relative"><img src="${t.thumb}" alt=""><b style="position:absolute;right:2px;bottom:2px;background:#7a4b2a;color:#fff;border-radius:9px;padding:0 6px;font-size:11px">${c.getChildCount()}</b></div>`, iconSize: [48, 48], iconAnchor: [24, 24] });
+        return L.divIcon({ className: 'marker-cluster marker-cluster-medium combo', html: `<div><span>${c.getChildCount()}</span></div>`, iconSize: [40, 40] });
+      } }));
+    layers.photos = layers.stories = layers.events = combo;
+  }
+  const show = { photos: true, stories: true, events: true, lines: !isMobile(), quests: true };
 
   // legend / layer toggles
   const Legend = L.Control.extend({
@@ -45,9 +54,11 @@
       d.innerHTML = `<label><input type="checkbox" data-l="photos" checked> 🖼 Photos</label>
         <label><input type="checkbox" data-l="stories" checked> 📖 Stories</label>
         <label><input type="checkbox" data-l="events" checked> ● Life events</label>
-        <label><input type="checkbox" data-l="lines" checked> ➝ Migrations</label>
+        <label><input type="checkbox" data-l="lines"${show.lines ? ' checked' : ''}> ➝ Migrations</label>
         <label><input type="checkbox" data-l="quests" checked> 🧭 Side quests</label>
         <div class="cb">Color by <select id="cb-sel"><option value="side">Side</option><option value="line">Family line</option><option value="gen">Generation</option></select><div id="cb-key"></div></div>
+        <div class="bm">Map style <select id="bm-sel">${Object.keys(bases).map(k => `<option>${k}</option>`).join('')}</select></div>
+        <div class="jump">Jump to <button data-jump="us">America</button><button data-jump="eu">Europe</button></div>
         <label class="om"><input type="checkbox" id="om-on"> 📜 Old maps</label>
         <div id="om-box" hidden><select id="om-sel"></select><input type="range" id="om-op" min="20" max="100" value="75" title="Old map opacity"><div id="om-list"></div></div>`;
       L.DomEvent.disableClickPropagation(d); L.DomEvent.disableScrollPropagation(d);
@@ -56,11 +67,20 @@
     }
   });
   new Legend({ position: 'topleft' }).addTo(map);
+  let curBase = bases[saved] ? saved : 'Topographic (Esri)';
+  $('#bm-sel').value = curBase;
+  $('#bm-sel').onchange = e => { map.removeLayer(bases[curBase]); curBase = e.target.value; bases[curBase].addTo(map); try { localStorage.setItem('basemap', curBase); } catch (_) {} };
+  map.on('baselayerchange', e => { curBase = e.name; $('#bm-sel').value = e.name; });
+  const US = [[29.5, -97], [45.5, -71]], EU = [[44, -3], [55, 22]];
+  document.querySelectorAll('[data-jump]').forEach(b => b.onclick = () => { map.fitBounds(b.dataset.jump === 'us' ? US : EU); document.body.classList.remove('layers-open'); });
 
   // ---------- colors by side / family line / generation ----------
   let colorBy = localStorage.getItem('colorby') || 'side';
   const bits = n => Math.floor(Math.log2(n));
-  const SIDECOL = { W: '#b5562b', K: '#2f6f8f' };
+  const SIDECOL = { W: '#b5562b', K: '#2f6f8f', B: '#3d8b3d', G: '#7b4fa8' };
+  const FAMNAME = { W: 'White family', K: 'Karman family', B: 'Bradford family (in-law)', G: 'Gondak family (in-law)' };
+  const FAMS = Object.keys(D.roots);
+  const inlaw = p => p && (p.side === 'B' || p.side === 'G');
   const LINECOL = { W4: '#b5562b', W5: '#d19a1c', W6: '#8a4fa3', W7: '#c2477a', K4: '#2f6f8f', K5: '#3c9a6b', K6: '#4b63c4', K7: '#7b8a2e' };
   function personAt(side, n) {
     let id = D.roots[side];
@@ -90,7 +110,7 @@
     $('#cb-sel').value = colorBy;
     const sw = (c, t) => `<span><i style="background:${c}"></i>${esc(t)}</span>`;
     let h = '';
-    if (colorBy === 'side') h = sw(SIDECOL.W, 'White side') + sw(SIDECOL.K, 'Karman side');
+    if (colorBy === 'side') h = FAMS.filter(f => side === 'all' || side[0] === f).map(f => sw(SIDECOL[f], FAMNAME[f])).join('');
     else if (colorBy === 'line') h = Object.keys(LINECOL).filter(k => side === 'all' || k[0] === side[0] && (side.length === 1 || brOfAhn(k[0], +k[1]) === side)).map(k => sw(LINECOL[k], LINENAME[k] + ' line')).join('');
     else h = [1, 2, 3, 4, 5, 6, 8].filter(g => g <= GMAX).map(g => sw(genCol(g), GNAME(g))).concat(GMAX > 8 ? [sw(genCol(10), 'Older')] : []).join('');
     $('#cb-key').innerHTML = h;
@@ -188,7 +208,8 @@
   const TL = L.Control.extend({
     onAdd() {
       const d = L.DomUtil.create('div', 'timeline');
-      d.innerHTML = `<button id="tl-play" title="Play through the years">▶</button>
+      if (isMobile()) d.classList.add('mini');
+      d.innerHTML = `<button class="tl-open" id="tl-open" title="Timeline">🕰</button><button id="tl-play" title="Play through the years">▶</button>
         <input id="tl-range" type="range" min="${Y0}" max="${Y1}" step="5" value="${Y0}" aria-label="Year">
         <span id="tl-year">All years</span>
         <button id="tl-all" title="Show all years" hidden>✕</button>`;
@@ -197,6 +218,7 @@
     }
   });
   new TL({ position: 'bottomright' }).addTo(map);
+  $('#tl-open').onclick = () => $('.timeline').classList.toggle('mini');
   function setYear(y) {
     tl = y; $('#tl-year').textContent = y == null ? 'All years' : y; $('#tl-all').hidden = y == null;
     if (y != null) $('#tl-range').value = y;
@@ -215,12 +237,16 @@
 
   // ---------- state ----------
   let selected = null;
-  let side = 'all';
+  const FAMCODE = { W: 'white', W0: 'white-white', W1: 'white-koetter', K: 'karman', K0: 'karman-karman', K1: 'karman-carter', B: 'bradford', B0: 'bradford-bradford', B1: 'bradford-vejvoda', G: 'gondak', G0: 'gondak-gondak', G1: 'gondak-boyer', all: 'everyone' };
+  const CODEFAM = Object.fromEntries(Object.entries(FAMCODE).map(([k, v]) => [v, k]));
+  let side = CODEFAM[new URLSearchParams(location.hash.slice(1)).get('family')] || (FAMCODE[localStorage.getItem('family')] && localStorage.getItem('family')) || 'W';
+  if (!D.roots[side[0]] && side !== 'all') side = 'W';
+  $('#family').value = side;
   colorKey();
   const photoSide = ph => (ph.people[0] && P[ph.people[0]] && P[ph.people[0]].side) || (ph.story && S[ph.story].side) || 'W';
   // side is 'all', a side ('W' White side, 'K' Karman side) or one main branch:
   // 'W0' White, 'W1' Koetter, 'K0' Karman, 'K1' Carter (the four grandparent couples' lines).
-  const BRANCHES = { W0: 'White', W1: 'Koetter', K0: 'Karman', K1: 'Carter' };
+  const BRANCHES = { W0: 'White', W1: 'Koetter', K0: 'Karman', K1: 'Carter', B0: 'Bradford', B1: 'Vejvoda', G0: 'Gondak', G1: 'Boyer' };
   const brOfAhn = (sd, a) => a >= 4 ? sd + ((a >> (bits(a) - 1)) & 1) : null;
   const BR = {};
   function branchesOf(id, seen) {
@@ -241,7 +267,7 @@
   const pOn = p => onSide(p.side, branchesOf(p.id));
   const listOn = ids => { const b = [...new Set(ids.filter(id => P[id]).flatMap(id => branchesOf(id)))]; return b; };
   const storyBr = s => s._br || (s._br = (() => { const b = listOn(s.people || []); return b.length ? b : [s.side + '0', s.side + '1']; })());
-  const sOn = s => onSide(s.side, storyBr(s));
+  const sOn = s => onSide(s.side, storyBr(s)) || (s.also || []).some(f => side === f || side[0] === f);
   const phOn = ph => { const b = listOn(ph.people || []); return onSide(photoSide(ph), b.length ? b : ph.story && S[ph.story] ? storyBr(S[ph.story]) : []); };
 
   function photoMarker(ph) {
@@ -315,7 +341,7 @@
     const ph = e.photo && PH[e.photo];
     const icon = ph
       ? L.divIcon({ className: '', html: `<div class="photo-pin ev-photo" style="width:40px;height:40px;border-color:${colorOf(p)}"><img src="${ph.thumb}" alt="" loading="lazy">${num ? `<b class="ev-num">${num}</b>` : ''}</div>`, iconSize: [40, 40], iconAnchor: [20, 20], popupAnchor: [0, -18] })
-      : L.divIcon({ className: '', html: `<div class="ev-pin${approx ? ' approx' : ''}" style="width:${sz}px;height:${sz}px${num ? '' : ';background:' + colorOf(p) + (approx ? ';opacity:.6' : '')}">${num || ''}</div>`, iconSize: [sz, sz], iconAnchor: [sz / 2, sz / 2], popupAnchor: [0, -6] });
+      : L.divIcon({ className: '', html: `<div class="ev-pin${approx ? ' approx' : ''}" style="width:${sz}px;height:${sz}px${num ? '' : inlaw(p) ? ';background:#fff;border:3px solid ' + colorOf(p) + (approx ? ';opacity:.6' : '') : ';background:' + colorOf(p) + (approx ? ';opacity:.6' : '')}">${num || ''}</div>`, iconSize: [sz, sz], iconAnchor: [sz / 2, sz / 2], popupAnchor: [0, -6] });
     const m = L.marker(e.ll, {
       icon,
       title: `${p.name}: ${evLabel(e)}`
@@ -412,15 +438,13 @@
         return P[id];
       })();
       const top = [base, base + 1].map(atAhn).filter(Boolean);
-      $('#tree').innerHTML = `<div class="branch-title"><span class="dot" style="background:var(--${a.toLowerCase()})"></span>${BRANCHES[side]} branch</div>` +
+      $('#tree').innerHTML = `<div class="branch-title"><span class="dot" style="background:${SIDECOL[a]}"></span>${BRANCHES[side]} line</div>` +
         top.map(p => `<ul class="tree root">${nodeHTML(p.id, 0)}</ul>`).join('');
       return;
     }
-    $('#tree').innerHTML = (onSide('W') ? `
-      <div class="branch-title"><span class="dot" style="background:var(--w)"></span>White side</div>
-      <ul class="tree root">${nodeHTML(r.W, 0)}</ul>` : '') + (onSide('K') ? `
-      <div class="branch-title"><span class="dot" style="background:var(--k)"></span>Karman side</div>
-      <ul class="tree root">${nodeHTML(r.K, 0)}</ul>` : '');
+    $('#tree').innerHTML = FAMS.filter(f => onSide(f)).map(f => `
+      <div class="branch-title"><span class="dot" style="background:${SIDECOL[f]}"></span>${FAMNAME[f]}</div>
+      <ul class="tree root">${nodeHTML(r[f], 0)}</ul>`).join('');
   }
   $('#tree').addEventListener('click', e => {
     const t = e.target.closest('[data-toggle]');
@@ -476,6 +500,7 @@
   function select(id, opts = {}) {
     selected = id;
     if (id && tl != null) { stopPlay(); tl = null; $('#tl-year').textContent = 'All years'; $('#tl-all').hidden = true; }
+    if (id && P[id] && !pOn(P[id])) setFamily(P[id].side, true);
     if (id) reveal(id);
     renderTree(); renderCard(); render();
     if (!opts.noHash) setHash(id ? 'person=' + encodeURIComponent(id) : '');
@@ -536,7 +561,7 @@
     const p = !q && pid && P[pid];
     const items = q ? D.stories.filter(s => s.quest && sOn(s)) : p ? (p.stories || []).map(id => S[id]) : D.stories.filter(s => sOn(s));
     listFor = p ? pid : q ? 'quests' : null; listMode = q ? 'quests' : 'all';
-    let h = `<h2>${q ? '🧭 Side quests' : p ? 'Stories about ' + esc(p.name) : side === 'all' ? 'All stories' : BRANCHES[side] ? BRANCHES[side] + ' branch stories' : (side === 'W' ? 'White' : 'Karman') + ' side stories'}</h2>`;
+    let h = `<h2>${q ? '🧭 Side quests' : p ? 'Stories about ' + esc(p.name) : side === 'all' ? 'All stories' : BRANCHES[side] ? BRANCHES[side] + ' line stories' : FAMNAME[side] + ' stories'}</h2>`;
     if (q) h += `<p class="grp">Stories about brothers, aunts, uncles and cousins off the direct line, and family legends. <a class="backlink" data-list="all">See all stories</a></p>`;
     else if (p) h += `<p class="grp"><a class="backlink" data-list="all">See all stories</a></p>`;
     if (items.length > 1) h += `<button class="tour-start" data-tourstart="${q ? 'quests' : p ? pid : ''}">▶ Take the ${q ? 'side-quest' : 'guided'} tour (${items.length} stories)</button>`;
@@ -579,13 +604,17 @@
     const all = [...D.photos.filter(p => p.ll && phOn(p)).map(p => p.ll), ...D.stories.filter(s => sOn(s)).flatMap(s => s.places.map(p => p.ll))].filter(ll => ll[0] > 20);
     if (all.length) map.fitBounds(L.latLngBounds(all).pad(0.05), { animate: false });
   }
-  document.querySelectorAll('[data-side]').forEach(b => b.onclick = () => {
-    side = b.dataset.side; colorKey();
-    document.querySelectorAll('[data-side]').forEach(x => x.classList.toggle('on', x === b));
+  function setFamily(v, quiet) {
+    side = v; $('#family').value = v; colorKey();
+    try { localStorage.setItem('family', v); } catch (_) {}
+    FAMS.forEach(f => { if (onSide(f)) expandDepth(D.roots[f], 4); });
+    if (quiet) return;
     if (selected && !pOn(P[selected])) select(null); else { renderTree(); render(); }
     if (!selected) fitAll();
     if (!$('#drawer').hidden && $('#drawer-body .storylist') && !listFor) storyList();
-  });
+    setHash(location.hash.replace(/^#/, '').split('&').filter(x => x && !x.startsWith('family=')).join('&'));
+  }
+  $('#family').onchange = e => setFamily(e.target.value);
   $('#btn-stories').onclick = () => storyList();
   $('#btn-quests').onclick = () => storyList('quests');
   $('#drawer').addEventListener('click', e => {
@@ -600,7 +629,14 @@
     if (keep) $('#drawer').scrollTop = listScroll;
   });
   $('#toggle-sidebar').onclick = () => $('#sidebar').classList.toggle('open');
-  map.on('click', () => { if (isMobile()) $('#sidebar').classList.remove('open'); });
+  document.querySelectorAll('[data-bb]').forEach(b => b.onclick = () => {
+    const k = b.dataset.bb, body = document.body;
+    if (k !== 'layers') body.classList.remove('layers-open');
+    if (k === 'people') { $('#drawer').hidden = true; $('#sidebar').classList.toggle('open'); }
+    else if (k === 'stories' || k === 'quests') { $('#sidebar').classList.remove('open'); storyList(k === 'quests' ? 'quests' : undefined); }
+    else { $('#sidebar').classList.remove('open'); body.classList.toggle('layers-open'); }
+  });
+  map.on('click', () => { if (isMobile()) { $('#sidebar').classList.remove('open'); document.body.classList.remove('layers-open'); } });
 
   // ---------- search ----------
   const idx = Object.values(P).map(p => ({ id: p.id, n: (p.name + ' ' + (p.aka || '')).toLowerCase(), p }));
@@ -626,7 +662,7 @@
   document.addEventListener('click', e => { if (!e.target.closest('.search')) $('#search-results').hidden = true; });
 
   // ---------- hash routing ----------
-  function setHash(h) { history.replaceState(null, '', h ? '#' + h : location.pathname + location.search); }
+  function setHash(h) { const f = side === 'W' ? '' : 'family=' + FAMCODE[side]; const all = [h, f].filter(Boolean).join('&'); history.replaceState(null, '', all ? '#' + all : location.pathname + location.search); }
   function fromHash() {
     const h = new URLSearchParams(location.hash.slice(1));
     if (h.get('person') && P[h.get('person')]) select(h.get('person'), { noHash: true });
@@ -634,9 +670,8 @@
   }
 
   // init
-  expandDepth(D.roots.W, 4); expandDepth(D.roots.K, 4);
+  FAMS.forEach(f => expandDepth(D.roots[f], 4));
   renderTree(); render();
-  const all = [...D.photos.filter(p => p.ll).map(p => p.ll), ...D.stories.flatMap(s => s.places.map(p => p.ll))].filter(ll => ll[0] > 20);
-  if (all.length && !/person=/.test(location.hash)) map.fitBounds(L.latLngBounds(all).pad(0.05), { animate: false });
+  if (!/person=/.test(location.hash)) { if (isMobile()) map.fitBounds(US, { animate: false }); else fitAll(); }
   fromHash();
 })();

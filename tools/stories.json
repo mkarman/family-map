@@ -2421,5 +2421,198 @@
         -75.47
       ]
     ]
+  },
+  "James Allen Bradford: from County Down to the Pennsylvania frontier": {
+    "people": [],
+    "places": [
+      [
+        "Whiteley Township, Greene County, Pennsylvania",
+        39.76,
+        -80.12
+      ],
+      [
+        "County Down, Ireland",
+        54.35,
+        -5.9
+      ]
+    ],
+    "also": [
+      "W"
+    ]
+  },
+  "The Yoho puzzle": {
+    "people": [],
+    "places": [
+      [
+        "Washington County, Pennsylvania",
+        40.17,
+        -80.25
+      ],
+      [
+        "Lembach, Alsace",
+        49.004,
+        7.79
+      ]
+    ]
+  },
+  "Morris Bradford moves to Ritchie County": {
+    "people": [
+      "Morris Bradford",
+      "Mary Jane Thomas",
+      "Whetzel Bradford",
+      "Charlotte Mae Collins"
+    ],
+    "places": [
+      [
+        "Pennsboro, Ritchie County, West Virginia",
+        39.285,
+        -80.968
+      ],
+      [
+        "Tyler County, West Virginia",
+        39.47,
+        -80.88
+      ]
+    ]
+  },
+  "The Stazels from Saxony": {
+    "people": [
+      "Ester Stazel",
+      "Lafayette Britton Collins"
+    ],
+    "places": [
+      [
+        "Weston, Lewis County, West Virginia",
+        39.038,
+        -80.467
+      ],
+      [
+        "Clay District, Ritchie County, West Virginia",
+        39.2,
+        -81.0
+      ]
+    ]
+  },
+  "The Haymonds and the doctor's daughter": {
+    "people": [
+      "Jennings Collins Bradford",
+      "Elinor Florence Haymond",
+      "Isaac Lester Haymond",
+      "Florence Ottie Jones",
+      "Rives Tarleton Haymond",
+      "Manerva Ann Lantz"
+    ],
+    "places": [
+      [
+        "Centerville, Tyler County, West Virginia",
+        39.386,
+        -80.828
+      ]
+    ]
+  },
+  "The Vejvodas: a mother and three small children from Bohemia": {
+    "people": [
+      "Karel \"Charles\" Vejvoda",
+      "Julia Seifert"
+    ],
+    "places": [
+      [
+        "Bellaire, Ohio",
+        40.016,
+        -80.742
+      ],
+      [
+        "Antwerp, Belgium (port of departure)",
+        51.22,
+        4.4
+      ]
+    ]
+  },
+  "The Collins name: two hundred years of carrying it forward": {
+    "people": [
+      "Lafayette Britton Collins",
+      "Ester Stazel",
+      "Charlotte Mae Collins",
+      "Whetzel Bradford",
+      "Jennings Collins Bradford"
+    ],
+    "places": [
+      [
+        "Pennsboro, Ritchie County, West Virginia",
+        39.285,
+        -80.968
+      ],
+      [
+        "Uniontown, Fayette County, Pennsylvania",
+        39.9,
+        -79.72
+      ],
+      [
+        "Shenandoah Valley, Virginia",
+        38.7,
+        -78.6
+      ]
+    ]
+  },
+  "John Gondek: from a Galician village to the tin mill": {
+    "people": [
+      "John Gondek",
+      "Helen Dudek"
+    ],
+    "places": [
+      [
+        "Farrell, Mercer County, Pennsylvania",
+        41.212,
+        -80.497
+      ],
+      [
+        "Hurko, near Przemyśl, Poland",
+        49.78,
+        22.77
+      ]
+    ]
+  },
+  "The Salandrias and Agrestis: two Italian families in Farrell": {
+    "people": [
+      "Joseph John Gondak",
+      "Ermenia Veronica Salandria",
+      "Carmine Salandria",
+      "Congetta Agresti",
+      "Saverio \"Sam\" Agresti",
+      "Josephine Maria Volpe"
+    ],
+    "places": [
+      [
+        "Farrell, Mercer County, Pennsylvania",
+        41.212,
+        -80.497
+      ],
+      [
+        "Pignona, province of La Spezia, Italy",
+        44.24,
+        9.73
+      ]
+    ]
+  },
+  "The Boyers, Chascos and Jardells of Philadelphia": {
+    "people": [
+      "Edward D Boyer",
+      "Anna J Jardell",
+      "Jacob Chasco (Ciacko)",
+      "Wanda Ann Chasco",
+      "Edward Charles Boyer"
+    ],
+    "places": [
+      [
+        "Philadelphia, Pennsylvania",
+        39.95,
+        -75.16
+      ],
+      [
+        "Blain, Perry County, Pennsylvania",
+        40.34,
+        -77.51
+      ]
+    ]
   }
 }

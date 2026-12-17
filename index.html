@@ -3,30 +3,40 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Family Map: White and Karman ancestors</title>
+<title>Family Map: White, Karman, Bradford and Gondak families</title>
 <meta name="description" content="An interactive map of the places, photos and stories of the White and Karman family ancestors.">
 <meta name="robots" content="noindex">
 <link rel="stylesheet" href="vendor/leaflet.css">
 <link rel="stylesheet" href="vendor/MarkerCluster.css">
 <link rel="stylesheet" href="vendor/MarkerCluster.Default.css">
-<link rel="stylesheet" href="style.css?v=13">
+<link rel="stylesheet" href="style.css?v=14">
 </head>
 <body>
 <div id="app">
   <aside id="sidebar" aria-label="Family tree">
     <header class="sb-head">
       <h1>Family Map</h1>
-      <p class="sub">White and Karman ancestors: where they lived, their photos and their stories</p>
+      <p class="sub">Where our families lived, their photos and their stories</p>
       <div class="search">
         <input id="search" type="search" placeholder="Find a person…" autocomplete="off" aria-label="Find a person">
         <ul id="search-results" hidden></ul>
       </div>
-      <div class="sides" role="group" aria-label="Family side">
-        <button class="seg on" data-side="all">Both sides</button><button class="seg" data-side="W"><span class="dot" style="background:var(--w)"></span>White side</button><button class="seg" data-side="K"><span class="dot" style="background:var(--k)"></span>Karman side</button>
-      </div>
-      <div class="sides branches" role="group" aria-label="One family branch">
-        <span class="lbl">Only:</span><button class="seg" data-side="W0">White</button><button class="seg" data-side="W1">Koetter</button><button class="seg" data-side="K0">Karman</button><button class="seg" data-side="K1">Carter</button>
-      </div>
+      <label class="fam-pick"><span>Family</span>
+        <select id="family" aria-label="Which family to show">
+          <option value="W">White family (Kristin's side)</option>
+          <option value="W0">&nbsp;&nbsp;· White line only</option>
+          <option value="W1">&nbsp;&nbsp;· Koetter line only</option>
+          <option value="K">Karman family (Michael's side)</option>
+          <option value="K0">&nbsp;&nbsp;· Karman line only</option>
+          <option value="K1">&nbsp;&nbsp;· Carter line only</option>
+          <option value="B">Bradford family (in-law)</option>
+          <option value="B0">&nbsp;&nbsp;· Bradford line only</option>
+          <option value="B1">&nbsp;&nbsp;· Vejvoda line only</option>
+          <option value="G">Gondak family (in-law)</option>
+          <option value="G0">&nbsp;&nbsp;· Gondak line only</option>
+          <option value="G1">&nbsp;&nbsp;· Boyer line only</option>
+          <option value="all">Everyone (all four families)</option>
+        </select></label>
       <div class="sb-actions">
         <button id="btn-all" class="chip">Show everyone</button>
         <button id="btn-stories" class="chip">All stories</button>
@@ -40,6 +50,12 @@
   <main id="mapwrap">
     <div id="map"></div>
     <button id="toggle-sidebar" aria-label="Show family tree">☰ Tree</button>
+    <nav id="bottombar" aria-label="Map menu">
+      <button data-bb="people">👪<span>People</span></button>
+      <button data-bb="stories">📖<span>Stories</span></button>
+      <button data-bb="quests">🧭<span>Side quests</span></button>
+      <button data-bb="layers">🗺<span>Layers</span></button>
+    </nav>
     <div id="filter-banner" hidden></div>
     <section id="drawer" hidden aria-live="polite">
       <button class="close" id="drawer-close" aria-label="Close">×</button>
@@ -53,6 +69,6 @@
 </div>
 <script src="vendor/leaflet.js"></script>
 <script src="vendor/leaflet.markercluster.js"></script>
-<script src="app.js?v=18"></script>
+<script src="app.js?v=19"></script>
 </body>
 </html>

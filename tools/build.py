@@ -39,6 +39,10 @@ def newest(pattern):
 WG, KG = newest('working-tree/white-family-tree-*.ged'), newest('karman-side/karman-family-tree-*.ged')
 note(f'Trees: {os.path.relpath(WG, PROJ)}, {os.path.relpath(KG, PROJ)}')
 W, K = parse(WG), parse(KG)
+# in-law families (own MyHeritage trees): side letter, file pattern, home person's given name, label
+INLAW = [('B', 'in-law-trees/bradford-family-tree-*.ged', 'Jeremy', 'Bradford'), ('G', 'in-law-trees/gondak-family-tree-*.ged', 'James', 'Gondak')]
+INLAW = [(x, newest(pat), home, lab) for x, pat, home, lab in INLAW if glob.glob(os.path.join(AUD, pat))]
+for x, f, home, lab in INLAW: note(f'In-law tree {lab}: {os.path.relpath(f, PROJ)}')
 
 # ---------- people ----------
 def load(R, pre):
@@ -48,6 +52,7 @@ def load(R, pre):
         elif v['tag'] == 'FAM': F[pre + v['id']] = v
     return P, F
 WP, WF = load(W, 'W'); KP, KF = load(K, 'K')
+IL = {x: load(parse(f), x) for x, f, home, lab in INLAW}
 nm = lambda v: (get(v, 'NAME') or {'val': ''})['val']
 def find(P, prefix):
     return [k for k, v in P.items() if nm(v).startswith(prefix)]
@@ -76,7 +81,7 @@ EV = {'BIRT': 'Born', 'CHR': 'Christened', 'BAPM': 'Baptized', 'DEAT': 'Died', '
       'IMMI': 'Immigrated', 'EMIG': 'Emigrated', 'NATU': 'Naturalized', 'EVEN': 'Event', 'OCCU': 'Occupation', 'PROB': 'Probate', 'DIV': 'Divorce', 'MILI': 'Military'}
 val = lambda n, t: (get(n, t) or {'val': ''})['val'].strip()
 raw = {}
-for P, pre in ((WP, 'W'), (KP, 'K')):
+for P, pre in ((WP, 'W'), (KP, 'K')) + tuple((IL[x][0], x) for x in IL):
     for i, v in P.items():
         if i in drop or i in MAP: continue
         n = nm(v); given = n.split('/')[0].strip(); sur = (n.split('/') + ['', ''])[1].strip()
@@ -84,7 +89,7 @@ for P, pre in ((WP, 'W'), (KP, 'K')):
                for c in v['ch'] if c['tag'] in EV]
         raw[i] = {'given': given, 'surname': sur, 'sex': val(v, 'SEX') if get(v, 'SEX') else '', 'events': evs, 'parents': [], 'spouses': [], 'children': []}
 fix = lambda x: MAP.get(x, x)
-for F, pre in ((WF, 'W'), (KF, 'K')):
+for F, pre in ((WF, 'W'), (KF, 'K')) + tuple((IL[x][1], x) for x in IL):
     for f, v in F.items():
         hw = [fix(pre + c['val']) for c in v['ch'] if c['tag'] in ('HUSB', 'WIFE')]
         ch = [fix(pre + c['val']) for c in v['ch'] if c['tag'] == 'CHIL']
@@ -138,6 +143,15 @@ def ahn(root, tag):
         raw[x].setdefault('ahn', {})[tag] = n
         q += [(par, 2 * n + (1 if raw[par]['sex'] == 'F' else 0)) for par in raw[x]['parents']]
 ahn(KRISTIN, 'K'); ahn(MICHAEL, 'M')
+INROOT, INLAB = {}, {}
+for x, f, home, lab in INLAW:
+    INROOT[x] = find(IL[x][0], home)[0]; INLAB[x] = lab; ahn(INROOT[x], x)
+def inlaw_rel(n, sex, lab):
+    g = int(math.log2(n))
+    if g == 0: return None
+    base = {'M': 'father', 'F': 'mother'}.get(sex, 'parent') if g == 1 else {'M': 'grandfather', 'F': 'grandmother'}.get(sex, 'grandparent')
+    if g > 2: k = g - 2; base = ('great-' if k == 1 else str(k) + ('nd' if k == 2 else 'rd' if k == 3 else 'th') + ' great-') + base
+    return f'{base[0].upper() + base[1:]}, {lab} family'
 
 full = lambda p: (p['given'] + ' ' + p['surname']).strip()
 def rel(n, sex, who):
@@ -163,6 +177,9 @@ for i, p in raw.items():
         a = p.get('ahn', {})
         if 'K' in a: o.update(rel=rel(a['K'], p['sex'], 'Kristin'), ahn=a['K'], side='W')
         elif 'M' in a: o.update(rel=rel(a['M'], p['sex'], 'Michael'), ahn=a['M'], side='K')
+        else:
+            for x in INROOT:
+                if x in a: o.update(rel=inlaw_rel(a[x], p['sex'], INLAB[x]), ahn=a[x], side=x); break
         if p.get('fosterChildren') and not a:
             fc = raw[p['fosterChildren'][0]]
             o['rel'] = f"{full(fc)}'s foster {'father' if p['sex'] == 'M' else 'mother'} (raised her; not a blood relative)"
@@ -183,7 +200,7 @@ for i, p in raw.items():
             elif e['place']: report.append(f'  unmapped place: {e["place"][:80]}')
             evs.append(ev)
         o['events'] = evs
-    o.setdefault('side', 'K' if i.startswith('K') else 'W')
+    o.setdefault('side', i[0] if i[0] in 'KBG' else 'W')
     people[i] = o
 EXTRA = cfg('person_extras.json')
 for nmx, ex in EXTRA.items():
@@ -210,6 +227,7 @@ for i, o in people.items():
     sib = [c for par in o['parents'] if par in people and people[par].get('ahn') for c in people[par]['children'] if c != i and c in people and people[c].get('ahn')]
     if sib:
         s0 = people[sib[0]]
+        if s0['side'] not in 'WK': continue
         o['rel'] = side_rel(int(math.log2(s0['ahn'])), o['sex'], 'Kristin' if s0['side'] == 'W' else 'Michael')
         o['sibOf'] = sib[0]
 # people outside the tree file (e.g. foster parents), from person_extras.json "_add"
@@ -239,8 +257,15 @@ def md(t):
     for a, b in PRIV['scrub']: t = re.sub(a, b, t)
     return markdown.markdown(t)
 S = split(os.path.join(SRC, 'white-stories-family-copy.md'), 'W') + split(os.path.join(SRC, 'karman-stories.md'), 'K')
+for x, f, home, lab in INLAW:
+    sp = os.path.join(SRC, lab.lower() + '-stories.md')
+    if os.path.exists(sp):
+        for s in split(sp, x):
+            if s['group'] == 'Stories': s['group'] = lab + ' family (in-law)'
+            S.append(s)
 anc = [i for i, p in raw.items() if p.get('ahn') and not p['living']]
 stories, problems = [], []
+DEADNAMES = sorted({full(p) for p in raw.values() if not p['living'] and len(full(p).split()) >= 3}, key=len, reverse=True)
 # side quests excerpted from a longer story: stories.json entry with "from" (source title), "start" and optional "end" (paragraph openings)
 _slug = lambda t: 's' + re.sub(r'[^a-z0-9]+', '-', t.lower())[:40].strip('-')
 for qt, qc in STORY_CFG.items():
@@ -276,11 +301,16 @@ for n, s in enumerate(S):
     plain = re.sub('<.*?>', '', html)
     for t in PRIV['forbidden_terms']:
         if re.search(re.escape(t), plain, re.I): problems.append(f'forbidden term "{t}" in story "{s["title"]}"')
+    # names of people who have died (e.g. "Jennings Collins Bradford") are taken out first, so a living person whose
+    # given name is part of a dead relative's full name is not matched by mistake
+    for dn in DEADNAMES: plain = plain.replace(dn, ' ')
     for p in living:
         if p['given'] and p['surname'] and len(p['given'].split()[0]) > 2 and re.search(re.escape(p['given'].split()[0]) + r'\W+(\w+\W+)?' + re.escape(p['surname'].split()[0]) + r'\b', plain):
             problems.append(f'living person "{full(p)}" named in story "{s["title"]}"')
     st = {'id': sid, 'title': s['title'], 'group': s['group'], 'side': s['side'], 'html': html, 'people': ids, 'places': places, 'photos': []}
     if c and c.get('quest'): st['quest'] = c['quest']
+    also = sorted(set(c.get('also', []) if c else []) | {people[i]['side'] for i in ids} - {s['side']})
+    if also: st['also'] = also
     stories.append(st)
 for t in STORY_CFG:
     if not any(s['title'] == t for s in stories) and t not in PRIV['excluded_story_titles']:
@@ -367,7 +397,7 @@ for o in people.values():
 if problems:
     for p in problems: note('PRIVACY STOP: ' + p)
     sys.exit('Build stopped: fix the privacy problems above (privacy.json scrub/exclude), then run again.')
-data = {'people': people, 'stories': stories, 'photos': photos, 'roots': {'W': KRISTIN, 'K': MICHAEL}}
+data = {'people': people, 'stories': stories, 'photos': photos, 'roots': dict({'W': KRISTIN, 'K': MICHAEL}, **INROOT), 'families': {x: INLAB[x] for x in INROOT}}
 os.makedirs(os.path.join(OUT, 'data'), exist_ok=True)
 json.dump(data, open(os.path.join(OUT, 'data/family.json'), 'w'), ensure_ascii=False, separators=(',', ':'))
 unm = [r for r in report if r.startswith('  unmapped')]
