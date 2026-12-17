@@ -170,6 +170,8 @@ ul.tree.root{padding-left:4px}
 .story-pin.side-G{border-color:var(--g)}
 .story-place.side-B{background:var(--b)}.story-place.side-G{background:var(--g)}
 .legend .bm,.legend .jump{display:none}
+.legend .rst{margin-top:6px}
+.legend .rst button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:3px 12px;font-size:.85rem;cursor:pointer}
 #bottombar{display:none}
 .tl-open{display:none}
 @media (max-width:760px){

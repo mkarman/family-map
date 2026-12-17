@@ -59,6 +59,7 @@
         <div class="cb">Color by <select id="cb-sel"><option value="side">Side</option><option value="line">Family line</option><option value="gen">Generation</option></select><div id="cb-key"></div></div>
         <div class="bm">Map style <select id="bm-sel">${Object.keys(bases).map(k => `<option>${k}</option>`).join('')}</select></div>
         <div class="jump">Jump to <button data-jump="us">America</button><button data-jump="eu">Europe</button></div>
+        <div class="rst"><button id="reset-map">Reset the map</button></div>
         <label class="om"><input type="checkbox" id="om-on"> 📜 Old maps</label>
         <div id="om-box" hidden><select id="om-sel"></select><input type="range" id="om-op" min="20" max="100" value="75" title="Old map opacity"><div id="om-list"></div></div>`;
       L.DomEvent.disableClickPropagation(d); L.DomEvent.disableScrollPropagation(d);
@@ -72,6 +73,7 @@
   $('#bm-sel').onchange = e => { map.removeLayer(bases[curBase]); curBase = e.target.value; bases[curBase].addTo(map); try { localStorage.setItem('basemap', curBase); } catch (_) {} };
   map.on('baselayerchange', e => { curBase = e.name; $('#bm-sel').value = e.name; });
   const US = [[29.5, -97], [45.5, -71]], EU = [[44, -3], [55, 22]];
+  $('#reset-map').onclick = () => resetMap();
   document.querySelectorAll('[data-jump]').forEach(b => b.onclick = () => { map.fitBounds(b.dataset.jump === 'us' ? US : EU); document.body.classList.remove('layers-open'); });
 
   // ---------- colors by side / family line / generation ----------
@@ -225,6 +227,7 @@
     if (selected && y != null) { selected = null; renderTree(); renderCard(); setHash(''); }
     render();
   }
+  function setYearQuiet() { tl = null; $('#tl-year').textContent = 'All years'; $('#tl-all').hidden = true; }
   function stopPlay() { clearInterval(playTimer); playTimer = null; $('#tl-play').textContent = '▶'; }
   $('#tl-range').addEventListener('input', e => { stopPlay(); setYear(+e.target.value); });
   $('#tl-all').onclick = () => { stopPlay(); setYear(null); };
@@ -401,7 +404,14 @@
       $('#filter-banner').hidden = false;
       $('#clear-sel').onclick = () => select(null);
     }
-    Object.entries(layers).forEach(([k, l]) => { if (l.getLayers().length) l.addTo(map); });
+    const seen = new Set();
+    let shown = 0;
+    Object.values(layers).forEach(l => { if (seen.has(l)) return; seen.add(l); if (l.getLayers().length) { shown += l.getLayers().length; l.addTo(map); } });
+    if (!shown && !selected) {
+      $('#filter-banner').innerHTML = '<span>Nothing to show with the current choices.</span><button id="clear-sel">Reset the map</button>';
+      $('#filter-banner').hidden = false;
+      $('#clear-sel').onclick = resetMap;
+    }
     if (selected && pts.length) fitTo(pts);
   }
 
@@ -604,6 +614,20 @@
     const all = [...D.photos.filter(p => p.ll && phOn(p)).map(p => p.ll), ...D.stories.filter(s => sOn(s)).flatMap(s => s.places.map(p => p.ll))].filter(ll => ll[0] > 20);
     if (all.length) map.fitBounds(L.latLngBounds(all).pad(0.05), { animate: false });
   }
+  function resetMap() {
+    Object.keys(show).forEach(k => { show[k] = k !== 'lines' || !isMobile(); });
+    document.querySelectorAll('.legend [data-l]').forEach(cb => { cb.checked = !!show[cb.dataset.l]; });
+    stopPlay(); setYearQuiet();
+    document.body.classList.remove('layers-open');
+    $('#sidebar').classList.remove('open');
+    selected = null;
+    try { localStorage.removeItem('family'); } catch (_) {}
+    $('#filter-banner').hidden = true;
+    setFamily('W');
+    renderTree(); render(); fitAll();
+  }
+  window.resetMap = resetMap;
+
   function setFamily(v, quiet) {
     side = v; $('#family').value = v; colorKey();
     try { localStorage.setItem('family', v); } catch (_) {}
