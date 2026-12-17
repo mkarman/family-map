@@ -67,8 +67,23 @@
   <button class="close" id="lb-close" aria-label="Close">×</button>
   <figure><img id="lb-img" alt=""><figcaption id="lb-cap"></figcaption></figure>
 </div>
+<script>
+// Safety net: if the page throws while starting (usually a stale saved setting),
+// wipe what we saved and reload once, so the map is never left blank.
+(function () {
+  var tried = function () { try { return sessionStorage.getItem('maprecover'); } catch (_) { return '1'; } };
+  var recover = function (what) {
+    if (tried()) { var b = document.getElementById('filter-banner'); if (b) { b.innerHTML = '<span>The map could not start (' + what + '). Please tell Claude what this says.</span>'; b.hidden = false; } return; }
+    try { sessionStorage.setItem('maprecover', '1'); localStorage.clear(); } catch (_) {}
+    location.reload();
+  };
+  window.addEventListener('error', function (e) { recover(e.message || 'script error'); });
+  window.addEventListener('unhandledrejection', function (e) { recover((e.reason && e.reason.message) || 'load error'); });
+  window.addEventListener('load', function () { setTimeout(function () { try { sessionStorage.removeItem('maprecover'); } catch (_) {} }, 8000); });
+})();
+</script>
 <script src="vendor/leaflet.js"></script>
 <script src="vendor/leaflet.markercluster.js"></script>
-<script src="app.js?v=22"></script>
+<script src="app.js?v=23"></script>
 </body>
 </html>
