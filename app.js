@@ -60,7 +60,7 @@
         <div class="cb">Color by <select id="cb-sel"><option value="side">Side</option><option value="line">Family line</option><option value="gen">Generation</option></select><div id="cb-key"></div></div>
         <div class="bm">Map style <select id="bm-sel">${Object.keys(bases).map(k => `<option>${k}</option>`).join('')}</select></div>
         <div class="jump">Jump to <button data-jump="us">America</button><button data-jump="eu">Europe</button></div>
-        <div class="rst"><button id="reset-map">Reset the map</button></div>
+        <div class="rst"><button id="reset-map">Reset the map</button> <small style="color:#8a7a6a">build 22</small></div>
         <label class="om"><input type="checkbox" id="om-on"> 📜 Old maps</label>
         <div id="om-box" hidden><select id="om-sel"></select><input type="range" id="om-op" min="20" max="100" value="75" title="Old map opacity"><div id="om-list"></div></div>`;
       L.DomEvent.disableClickPropagation(d); L.DomEvent.disableScrollPropagation(d);
