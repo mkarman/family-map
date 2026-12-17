@@ -6,6 +6,7 @@
   const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const year = d => { const m = String(d || '').match(/\b(\d{4})\b/); return m ? +m[1] : null; };
   const isMobile = () => matchMedia('(max-width: 760px)').matches;
+  let healed = false;  // an empty map view repairs itself once
 
   // ---------- map ----------
   const map = L.map('map', { zoomControl: true, worldCopyJump: true }).setView([42, -40], 3);
@@ -407,6 +408,11 @@
     const seen = new Set();
     let shown = 0;
     Object.values(layers).forEach(l => { if (seen.has(l)) return; seen.add(l); if (l.getLayers().length) { shown += l.getLayers().length; l.addTo(map); } });
+    if (!shown && !selected && !healed) {  // empty view: put it right by itself, once
+      healed = true;
+      resetMap();
+      return;
+    }
     if (!shown && !selected) {
       $('#filter-banner').innerHTML = '<span>Nothing to show with the current choices.</span><button id="clear-sel">Reset the map</button>';
       $('#filter-banner').hidden = false;
