@@ -73,7 +73,17 @@
 (function () {
   var tried = function () { try { return sessionStorage.getItem('maprecover'); } catch (_) { return '1'; } };
   var recover = function (what) {
-    if (tried()) { var b = document.getElementById('filter-banner'); if (b) { b.innerHTML = '<span>The map could not start (' + what + '). Please tell Claude what this says.</span>'; b.hidden = false; } return; }
+    if (tried()) {
+      var box = document.getElementById('startup-error');
+      if (!box) {
+        box = document.createElement('div');
+        box.id = 'startup-error';
+        box.style.cssText = 'position:fixed;left:0;right:0;top:0;z-index:99999;background:#8c2f2f;color:#fff;font:13px/1.4 system-ui,sans-serif;padding:10px 12px';
+        document.body.appendChild(box);
+      }
+      box.textContent = 'The map could not start: ' + what;
+      return;
+    }
     try { sessionStorage.setItem('maprecover', '1'); localStorage.clear(); } catch (_) {}
     location.reload();
   };
@@ -84,6 +94,6 @@
 </script>
 <script src="vendor/leaflet.js"></script>
 <script src="vendor/leaflet.markercluster.js"></script>
-<script src="app.js?v=23"></script>
+<script src="app.js?v=24"></script>
 </body>
 </html>
