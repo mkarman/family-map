@@ -9,7 +9,7 @@
 <link rel="stylesheet" href="vendor/leaflet.css">
 <link rel="stylesheet" href="vendor/MarkerCluster.css">
 <link rel="stylesheet" href="vendor/MarkerCluster.Default.css">
-<link rel="stylesheet" href="style.css?v=15">
+<link rel="stylesheet" href="style.css?v=16">
 </head>
 <body>
 <div id="app">
@@ -24,28 +24,38 @@
       <label class="fam-pick"><span>Family</span>
         <select id="family" aria-label="Which family to show">
           <option value="W">White family (Kristin's side)</option>
-          <option value="W0">&nbsp;&nbsp;· White line only</option>
-          <option value="W1">&nbsp;&nbsp;· Koetter line only</option>
+          <optgroup label="White branches">
+            <option value="W0">White line only</option>
+            <option value="W1">Koetter line only</option>
+          </optgroup>
           <option value="K">Karman family (Michael's side)</option>
-          <option value="K0">&nbsp;&nbsp;· Karman line only</option>
-          <option value="K1">&nbsp;&nbsp;· Carter line only</option>
+          <optgroup label="Karman branches">
+            <option value="K0">Karman line only</option>
+            <option value="K1">Carter line only</option>
+          </optgroup>
           <option value="B">Bradford family (in-law)</option>
-          <option value="B0">&nbsp;&nbsp;· Bradford line only</option>
-          <option value="B1">&nbsp;&nbsp;· Vejvoda line only</option>
+          <optgroup label="Bradford branches">
+            <option value="B0">Bradford line only</option>
+            <option value="B1">Vejvoda line only</option>
+          </optgroup>
           <option value="G">Gondak family (in-law)</option>
-          <option value="G0">&nbsp;&nbsp;· Gondak line only</option>
-          <option value="G1">&nbsp;&nbsp;· Boyer line only</option>
+          <optgroup label="Gondak branches">
+            <option value="G0">Gondak line only</option>
+            <option value="G1">Boyer line only</option>
+          </optgroup>
           <option value="all">Everyone (all four families)</option>
         </select></label>
       <div class="sb-actions">
-        <button id="btn-all" class="chip">Show everyone</button>
-        <button id="btn-stories" class="chip">All stories</button>
+        <button id="btn-start" class="chip">Start here</button>
+        <button id="btn-all" class="chip">Family overview</button>
+        <button id="btn-stories" class="chip">Stories</button>
+        <button id="btn-photos" class="chip">Photos</button>
         <button id="btn-quests" class="chip">🧭 Side quests</button>
       </div>
     </header>
     <div id="person-card" hidden></div>
     <nav id="tree"></nav>
-    <footer class="sb-foot">Living people are shown without names or details. Pins marked "approximate" are placed at the center of a county, state or country.</footer>
+    <footer class="sb-foot">Living people are shown without names or details. Dashed pins indicate a town, city, county, state or country rather than an exact address.</footer>
   </aside>
   <main id="mapwrap">
     <div id="map"></div>
@@ -53,10 +63,23 @@
     <nav id="bottombar" aria-label="Map menu">
       <button data-bb="people">👪<span>People</span></button>
       <button data-bb="stories">📖<span>Stories</span></button>
+      <button data-bb="photos">🖼<span>Photos</span></button>
       <button data-bb="quests">🧭<span>Side quests</span></button>
       <button data-bb="layers">🗺<span>Layers</span></button>
     </nav>
     <div id="filter-banner" hidden></div>
+    <section id="welcome" hidden aria-labelledby="welcome-title">
+      <button class="close" id="welcome-close" aria-label="Close introduction">×</button>
+      <p class="eyebrow">Start here</p>
+      <h2 id="welcome-title">Explore our family’s journeys</h2>
+      <p>Follow the places, photographs and stories that connect our ancestors. Choose a starting point, or dismiss this card and explore the map.</p>
+      <div class="welcome-actions">
+        <button id="welcome-tour" class="welcome-primary">▶ Take a short story tour</button>
+        <button id="welcome-people">Find an ancestor</button>
+        <button id="welcome-photos">Browse the photo gallery</button>
+      </div>
+      <small>You can reopen this introduction from “Start here” in the family panel.</small>
+    </section>
     <section id="drawer" hidden aria-live="polite">
       <button class="close" id="drawer-close" aria-label="Close">×</button>
       <div id="drawer-body"></div>
@@ -94,6 +117,6 @@
 </script>
 <script src="vendor/leaflet.js"></script>
 <script src="vendor/leaflet.markercluster.js"></script>
-<script src="app.js?v=24"></script>
+<script src="app.js?v=25"></script>
 </body>
 </html>

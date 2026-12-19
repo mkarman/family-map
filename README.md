@@ -2,9 +2,12 @@
 
 An interactive map of the places, photos and stories of the White and Karman family ancestors.
 
-- **Map:** photo thumbnails, story pins (📖) and life-event dots. Click a photo or story pin to open its story.
-- **Sidebar:** the family tree for both sides. Pick a person to filter the map to their life events (numbered in order, joined by a dashed line), photos and stories.
-- **Links:** `#person=<id>` and `#story=<id>` in the URL open a person or story directly.
+- **Start here:** a dismissible introduction with a short story tour and links into the tree and photo gallery.
+- **Map:** combined photo, story and life-event clusters prevent different kinds of pins from competing at one place. Click a photo or story pin to open its story.
+- **Sidebar:** the family tree for both sides. Pick a person to filter the map to their life events (numbered in order, joined by a dashed line), photos and stories. People with spouses can also open a two-person couple view with distinct life paths and merged shared events.
+- **Photo gallery:** search and filter the photo collection by caption, person, place, story and photo type, including photos without map coordinates.
+- **Controls:** core layers stay visible; base maps, coloring, region jumps and reset live under Map & display options. The timeline labels its full 25-year window.
+- **Links:** `#person=<id>`, `#couple=<id>,<id>`, `#story=<id>` and `#gallery=1` in the URL open a person, couple, story or gallery directly.
 
 ## Privacy
 Living people appear only as "Living [Surname]", with no dates, places or photos. Stories come from the *family copy* of the stories documents, with living people's birth dates removed.
