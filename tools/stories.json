@@ -2614,5 +2614,122 @@
         -77.51
       ]
     ]
+  },
+  "What the town plan adds": {
+    "people": [
+      "Augustin Rypka",
+      "Anna Rypka",
+      "Liborius Schlesinger",
+      "Barbora Andres",
+      "Franz Andres"
+    ],
+    "places": [
+      [
+        "Ústí nad Orlicí (Wildenschwert), Bohemia",
+        49.974,
+        16.394
+      ]
+    ]
+  },
+  "The little sister who gave away a grandfather": {
+    "people": [
+      "W@I500751@",
+      "W@I500752@",
+      "W@I500753@",
+      "W@I500755@",
+      "W@I500816@"
+    ],
+    "places": [
+      [
+        "Kutná Hora, Bohemia",
+        49.948,
+        15.268
+      ],
+      [
+        "Pátek, near Poděbrady, Bohemia",
+        50.157,
+        15.17
+      ],
+      [
+        "Velké Opolany, Bohemia",
+        50.13,
+        15.217
+      ],
+      [
+        "Poděbrady, Bohemia",
+        50.142,
+        15.119
+      ]
+    ]
+  },
+  "Marie Valentová: born a Kočí, made a Valentová by her parents’ wedding": {
+    "people": [
+      "Marie Valentová",
+      "Josef Valenta",
+      "Antonia Kocova (Koci)",
+      "Julia Seifert"
+    ],
+    "places": [
+      [
+        "Krušovice, Bohemia",
+        50.173,
+        13.773
+      ],
+      [
+        "Klobuky, Bohemia",
+        50.293,
+        13.987
+      ],
+      [
+        "Třebichovice, Bohemia",
+        50.188,
+        14.07
+      ]
+    ]
+  },
+  "Julia Seifert: born at Klobuky 29": {
+    "people": [
+      "Julia Seifert",
+      "František Seifert",
+      "Marie Valentová",
+      "Antonin Seifert",
+      "Marie Krupickova"
+    ],
+    "places": [
+      [
+        "Klobuky, Bohemia",
+        50.293,
+        13.987
+      ],
+      [
+        "Benátecká Vrutice, Bohemia",
+        50.215,
+        14.81
+      ]
+    ]
+  },
+  "The Koteras: a father goes first, the family follows": {
+    "people": [
+      "Joseph Kotera",
+      "Bess Kotera",
+      "Josephine Hoffman"
+    ],
+    "places": [
+      [
+        "Pultney Township, Belmont County, Ohio",
+        40.02,
+        -80.76
+      ],
+      [
+        "Neffs, Ohio",
+        40.007,
+        -80.818
+      ],
+      [
+        "Belmont Memorial Park, St. Clairsville, Ohio",
+        40.08,
+        -80.9
+      ]
+    ]
   }
 }
