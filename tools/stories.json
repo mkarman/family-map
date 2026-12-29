@@ -2731,5 +2731,392 @@
         -80.9
       ]
     ]
+  },
+  "Five houses in Wildenschwert: the Rypkas, Pecháčeks, Schlesingers and Andreses in their own town": {
+    "h2": true,
+    "people": [
+      "W@I500143@",
+      "W@I500144@",
+      "W@I500140@",
+      "W@I500756@",
+      "W@I500757@",
+      "W@I500151@",
+      "W@I500170@"
+    ],
+    "places": [
+      [
+        "Ústí nad Orlicí (Wildenschwert), Bohemia",
+        49.974,
+        16.394
+      ]
+    ]
+  },
+  "The towns they came from": {
+    "h2": true,
+    "people": [
+      "W@I500099@",
+      "W@I500751@",
+      "W@I500752@",
+      "W@I500753@",
+      "W@I500140@",
+      "W@I500143@"
+    ],
+    "places": [
+      [
+        "Ústí nad Orlicí (Wildenschwert), Bohemia",
+        49.974,
+        16.394
+      ],
+      [
+        "Kutná Hora, Bohemia",
+        49.948,
+        15.268
+      ],
+      [
+        "Záměl, below Potštejn castle",
+        50.106,
+        16.235
+      ],
+      [
+        "Pátek, near Poděbrady",
+        50.157,
+        15.17
+      ],
+      [
+        "Velké Opolany (Opolany)",
+        50.13,
+        15.217
+      ],
+      [
+        "Libice nad Cidlinou",
+        50.128,
+        15.178
+      ],
+      [
+        "Poděbrady",
+        50.142,
+        15.119
+      ]
+    ]
+  },
+  "Three houses and three brothers": {
+    "h2": true,
+    "people": [
+      "W@I500751@",
+      "W@I500755@",
+      "W@I500099@",
+      "W@I500752@",
+      "W@I500816@",
+      "W@I500819@"
+    ],
+    "places": [
+      [
+        "Kutná Hora, Bohemia (houses 227, 182 and 202)",
+        49.948,
+        15.268
+      ]
+    ]
+  },
+  "The towns behind these stories (Warren's father's side, part 2)": {
+    "people": [
+      "W@I500187@",
+      "W@I500191@",
+      "W@I500190@",
+      "W@I500192@",
+      "W@I500200@",
+      "W@I500235@",
+      "W@I500228@",
+      "W@I500263@"
+    ],
+    "places": [
+      [
+        "Amity and Ten Mile, Washington Co., Pennsylvania",
+        40.032,
+        -80.204
+      ],
+      [
+        "Aynho, Northamptonshire",
+        51.996,
+        -1.24
+      ],
+      [
+        "Painswick, Gloucestershire",
+        51.787,
+        -2.194
+      ],
+      [
+        "Fallsington, Bucks Co., Pennsylvania",
+        40.191,
+        -74.821
+      ],
+      [
+        "West Nottingham, Chester Co., Pennsylvania",
+        39.75,
+        -76.06
+      ],
+      [
+        "Switz City, Indiana",
+        39.034,
+        -87.054
+      ]
+    ]
+  },
+  "The towns behind these stories (Warren's mother's side)": {
+    "people": [
+      "W@I500052@",
+      "W@I500146@",
+      "W@I500082@",
+      "W@I500180@",
+      "W@I500662@",
+      "W@I500622@"
+    ],
+    "places": [
+      [
+        "Varick, New York",
+        42.78,
+        -76.85
+      ],
+      [
+        "Waterloo, New York",
+        42.904,
+        -76.863
+      ],
+      [
+        "Hampton, Nebraska",
+        40.884,
+        -97.886
+      ],
+      [
+        "La Salle, Colorado",
+        40.349,
+        -104.702
+      ],
+      [
+        "Brock's Gap, Virginia",
+        38.63,
+        -78.88
+      ],
+      [
+        "Auraria, Georgia",
+        34.405,
+        -84.007
+      ],
+      [
+        "Canton, Georgia",
+        34.237,
+        -84.491
+      ]
+    ]
+  },
+  "The towns behind these stories (Donna's father's side)": {
+    "people": [
+      "W@I500309@",
+      "W@I500185@",
+      "W@I500807@",
+      "W@I500808@",
+      "W@I500128@",
+      "W@I500110@"
+    ],
+    "places": [
+      [
+        "Bramsche and Sögeln, Lower Saxony",
+        52.408,
+        7.973
+      ],
+      [
+        "Dinklage, Oldenburg",
+        52.662,
+        8.124
+      ],
+      [
+        "Bloomfield, Kentucky",
+        37.91,
+        -85.316
+      ]
+    ]
+  },
+  "The towns behind these stories (Donna's mother's side)": {
+    "people": [
+      "W@I500111@",
+      "W@I500066@",
+      "W@I500334@",
+      "W@I500333@",
+      "W@I500097@",
+      "W@I500098@"
+    ],
+    "places": [
+      [
+        "Bahlingen am Kaiserstuhl",
+        48.121,
+        7.739
+      ],
+      [
+        "Ulmet, Glan valley",
+        49.584,
+        7.457
+      ],
+      [
+        "Herford",
+        52.115,
+        8.673
+      ],
+      [
+        "Heepen and Milse, Bielefeld",
+        52.043,
+        8.598
+      ]
+    ]
+  },
+  "The towns behind these stories (Karman)": {
+    "h2": true,
+    "people": [
+      "K@I500042@",
+      "K@I500035@",
+      "K@I500017@",
+      "K@I500016@",
+      "K@I500019@",
+      "K@I500068@",
+      "K@I500058@",
+      "K@I500063@"
+    ],
+    "places": [
+      [
+        "Inishbofin, Co. Galway",
+        53.614,
+        -10.215
+      ],
+      [
+        "Rochdale and Castleton, Lancashire",
+        53.616,
+        -2.155
+      ],
+      [
+        "Ruhla, Thuringia",
+        50.892,
+        10.366
+      ],
+      [
+        "Bad Dürkheim, Palatinate",
+        49.461,
+        8.168
+      ],
+      [
+        "Langförden and Calveslage, Oldenburg",
+        52.776,
+        8.241
+      ],
+      [
+        "Chestertown, Maryland",
+        39.209,
+        -76.067
+      ],
+      [
+        "Ridgely, Maryland",
+        38.948,
+        -75.884
+      ],
+      [
+        "Nanticoke Hundred, Delaware",
+        38.66,
+        -75.52
+      ]
+    ]
+  },
+  "The Bohemian villages they came from": {
+    "people": [
+      "B@I500012@",
+      "B@I500013@",
+      "B@I500026@",
+      "B@I500027@",
+      "B@I500028@",
+      "B@I500041@"
+    ],
+    "places": [
+      [
+        "Klobuky, near Slaný",
+        50.293,
+        13.988
+      ],
+      [
+        "Krušovice",
+        50.172,
+        13.774
+      ],
+      [
+        "Třebichovice, near Slaný",
+        50.188,
+        14.07
+      ],
+      [
+        "Benátecká Vrutice",
+        50.299,
+        14.811
+      ],
+      [
+        "Cerhovice and Záluží",
+        49.849,
+        13.835
+      ],
+      [
+        "Přívětice, near Radnice",
+        49.857,
+        13.597
+      ]
+    ]
+  },
+  "The American towns they lived in": {
+    "people": [
+      "B@I500014@",
+      "B@I500016@",
+      "B@I500017@",
+      "B@I500022@",
+      "B@I500012@"
+    ],
+    "places": [
+      [
+        "Pennsboro, West Virginia",
+        39.285,
+        -80.968
+      ],
+      [
+        "Weston, West Virginia",
+        39.038,
+        -80.467
+      ],
+      [
+        "Wakenda, Missouri",
+        39.314,
+        -93.375
+      ],
+      [
+        "Bellaire, Ohio",
+        40.016,
+        -80.742
+      ]
+    ]
+  },
+  "The towns behind these stories (Gondak)": {
+    "people": [
+      "G@I500006@",
+      "G@I500009@",
+      "G@I500016@"
+    ],
+    "places": [
+      [
+        "Hurko and Przemyśl, Galicia",
+        49.784,
+        22.768
+      ],
+      [
+        "Pignone, Liguria",
+        44.177,
+        9.723
+      ],
+      [
+        "Farrell, Pennsylvania",
+        41.212,
+        -80.497
+      ]
+    ]
   }
 }

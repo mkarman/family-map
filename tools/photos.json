@@ -2205,5 +2205,78 @@
     ],
     "story": "The Schoepflins of Bahlingen, in Baden's wine country",
     "kind": "portrait"
+  },
+  {
+    "file": "family-tree-audit/documents/schlesinger/1839-usti-nad-orlici-family-houses-LABELLED.jpg",
+    "caption": "Ústí nad Orlicí (Wildenschwert) on the 1839 imperial cadastre map, with the family houses marked: 116 Pecháček, 137 Schlesinger, 146 and 177 Rypka, 220 Andres. Pink = masonry, yellow = timber. Map: ČÚZK",
+    "people": [
+      "W@I500143@",
+      "W@I500144@",
+      "W@I500140@",
+      "W@I500756@",
+      "W@I500757@"
+    ],
+    "place": [
+      49.974,
+      16.394,
+      "Ústí nad Orlicí (Wildenschwert), Bohemia"
+    ],
+    "story": "What the town plan adds",
+    "kind": "place"
+  },
+  {
+    "file": "family-tree-audit/documents/benesch/1839-kutna-hora-benes-czap-houses-LABELLED.jpg",
+    "caption": "Kutná Hora's old town on the 1839 imperial cadastre map, with the Beneš and Czap houses marked: 227, where Joseph Benesch was born in 1830, 182, 202, 244 and 245. Map: ČÚZK",
+    "people": [
+      "W@I500099@",
+      "W@I500751@",
+      "W@I500755@",
+      "W@I500816@"
+    ],
+    "place": [
+      49.948,
+      15.268,
+      "Kutná Hora, Bohemia"
+    ],
+    "story": "Three houses and three brothers",
+    "kind": "place"
+  },
+  {
+    "file": "family-tree-audit/documents/benesch/1839-patek-house-13-LABELLED.jpg",
+    "caption": "Pátek on the 1839 imperial cadastre map: no. 13, the small timber cottage where the Beneš children were born 1790–1803. Map: ČÚZK",
+    "people": [
+      "W@I500752@",
+      "W@I500753@",
+      "W@I500751@",
+      "W@I500817@"
+    ],
+    "place": [
+      50.157,
+      15.17,
+      "Pátek, near Poděbrady, Bohemia"
+    ],
+    "story": "The little sister who gave away a grandfather",
+    "kind": "place"
+  },
+  {
+    "file": "family-tree-audit/documents/benesch/1839-zamel-house-26-imperial-imprint-detail.jpg",
+    "caption": "Záměl on the 1839 imperial cadastre map: house 26 (centre left), Libor Schlesinger's mill, where Joseph Benesch and Julia Schlesinger married in 1855. Map: ČÚZK",
+    "people": [
+      "Libor Alois Wenzl Schlesinger",
+      "W@I500099@"
+    ],
+    "place": [
+      50.106,
+      16.235,
+      "Záměl, below Potštejn castle, Bohemia"
+    ],
+    "story": "The towns they came from",
+    "kind": "place",
+    "crop": [
+      0,
+      0,
+      82,
+      100
+    ]
   }
 ]

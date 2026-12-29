@@ -263,6 +263,21 @@ for x, f, home, lab in INLAW:
         for s in split(sp, x):
             if s['group'] == 'Stories': s['group'] = lab + ' family (in-law)'
             S.append(s)
+# a ## section with its own text becomes a story when stories.json has an entry for it with "h2": true
+_SIDE = {'W': 'White', 'K': 'Karman', 'B': 'Bradford', 'G': 'Gondak'}
+for s in S:
+    _c = STORY_CFG.get(s['title']) or STORY_CFG.get(f"{s['title']} ({_SIDE.get(s['side'], s['side'])})") or {}
+    if s['level'] == 2 and _c.get('h2'): s['level'] = 3
+# titles used more than once (e.g. "The towns behind these stories" on each branch) get the branch added,
+# so each has its own id and its own stories.json entry
+_cnt = {}
+for s in S:
+    if s['level'] == 3: _cnt[s['title']] = _cnt.get(s['title'], 0) + 1
+for s in S:
+    if s['level'] == 3 and _cnt[s['title']] > 1:
+        g = s['group'] if s['group'] and s['group'] != s['title'] else _SIDE.get(s['side'], s['side'])
+        g = re.sub(r' family \(in-law\)$', '', g.split(':')[0]).strip()
+        s['title'] = f"{s['title']} ({g})"
 anc = [i for i, p in raw.items() if p.get('ahn') and not p['living']]
 stories, problems = [], []
 DEADNAMES = sorted({full(p) for p in raw.values() if not p['living'] and len(full(p).split()) >= 3}, key=len, reverse=True)
@@ -282,6 +297,8 @@ for qt, qc in STORY_CFG.items():
 for n, s in enumerate(S):
     if s['level'] != 3 or s['title'] in PRIV['excluded_story_titles']: continue
     sid = 's' + re.sub(r'[^a-z0-9]+', '-', s['title'].lower())[:40].strip('-')
+    _base, _n = sid, 2
+    while any(x['id'] == sid for x in stories): sid = f'{_base}-{_n}'; _n += 1
     c = STORY_CFG.get(s['title'])
     text = s['title'] + ' ' + s['body']
     if c:
