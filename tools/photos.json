@@ -2278,5 +2278,945 @@
       82,
       100
     ]
+  },
+  {
+    "file": "family-tree-audit/documents/findagrave-leads-2026-11-30/ellis-william-1803-1878-headstone-find-a-grave-photo.png",
+    "caption": "William Ellis's headstone (1803–1878)",
+    "people": [
+      "W@I500258@"
+    ],
+    "story": "Robert Ellis: shot in the heel, wounded at Eutaw Springs, and still asking for his pension at 86",
+    "kind": "grave",
+    "crop": [
+      0.2,
+      40.0,
+      99.8,
+      61.1
+    ]
+  },
+  {
+    "file": "family-tree-audit/documents/findagrave-leads-2026-11-30/mcclenathan-john-1807-1878-headstone-amity-pa.png",
+    "caption": "John McClenathan's headstone, Amity Presbyterian Cemetery, Pennsylvania",
+    "people": [
+      "W@I500189@"
+    ],
+    "place": [
+      40.04,
+      -80.205,
+      "Amity Presbyterian Cemetery, Amwell Township, Washington County, Pennsylvania"
+    ],
+    "story": "The McClenathans and the Vandykes of Amity, Pennsylvania",
+    "kind": "grave",
+    "crop": [
+      10.3,
+      19.2,
+      89.7,
+      76.1
+    ]
+  },
+  {
+    "file": "family-tree-audit/documents/findagrave-leads-2026-11-30/whitener-keziah-landrum-1808-1866-headstone-auraria-ga.png",
+    "caption": "Keziah (Landrum) Whitener's headstone, Auraria, Georgia",
+    "people": [
+      "W@I500656@"
+    ],
+    "place": [
+      32.051,
+      -84.7991,
+      "Lumpkin, Dawson, Georgia, United States"
+    ],
+    "story": "The Wades: miners in the hills of the first American gold rush",
+    "kind": "grave",
+    "crop": [
+      2.5,
+      25.9,
+      97.5,
+      76.1
+    ]
+  },
+  {
+    "file": "family-tree-audit/documents/findagrave-leads-2026-11-30/landrum-samuel-micajah-1785-1834-headstone-yellow-creek-ga.png",
+    "caption": "Samuel Micajah Landrum's headstone, Yellow Creek, Georgia",
+    "people": [
+      "W@I500657@"
+    ],
+    "place": [
+      34.3182,
+      -83.8199,
+      "Murrayville, Hall County, Georgia, USA"
+    ],
+    "kind": "grave",
+    "crop": [
+      1.9,
+      19.2,
+      98.1,
+      76.1
+    ]
+  },
+  {
+    "file": "family-tree-audit/documents/findagrave-leads-2026-11-30/beard-landrum-patience-1792-headstone-pb.png",
+    "caption": "Patience (Beard) Landrum's headstone, with “P B” carved on the top",
+    "people": [
+      "W@I500658@"
+    ],
+    "place": [
+      34.5726,
+      -84.004,
+      "Frogtown, Lumpkin County, Georgia, USA"
+    ],
+    "kind": "grave",
+    "crop": [
+      2.5,
+      16.9,
+      97.5,
+      70.6
+    ]
+  },
+  {
+    "file": "family-tree-audit/documents/findagrave-leads-2026-11-30/robards-otho-singleton-1794-1857-headstone-lexington-ky.png",
+    "caption": "Otho Singleton Robards's headstone, Lexington, Kentucky",
+    "people": [
+      "W@I500105@"
+    ],
+    "place": [
+      38.0545,
+      -84.509,
+      "Lexington Cemetery, Lexington, Fayette, Kentucky, United States"
+    ],
+    "story": "William Robards Jr.: a Revolutionary sergeant",
+    "kind": "grave",
+    "crop": [
+      15.5,
+      19.2,
+      93.7,
+      76.1
+    ]
+  },
+  {
+    "file": "family-tree-audit/documents/findagrave-leads-2026-11-30/pitts-robards-cassandra-1802-1891-headstones-photo.png",
+    "caption": "Cassa (Pitts) Robards's and Otho Robards's headstones, Lexington, Kentucky",
+    "people": [
+      "W@I500106@",
+      "W@I500105@"
+    ],
+    "place": [
+      38.0545,
+      -84.509,
+      "Lexington Cemetery, Lexington, Fayette, Kentucky, United States"
+    ],
+    "story": "Cassandra \"Cassa\" Pitts (1802–1891): a young widow",
+    "kind": "grave",
+    "crop": [
+      0.2,
+      31.4,
+      99.8,
+      50.4
+    ]
+  },
+  {
+    "file": "family-tree-audit/documents/findagrave-leads-2026-11-30/roadcap-hoover-hannah-1819-1905-headstone-b.png",
+    "caption": "Hannah (Roadcap) Hoover's headstone, Trissels Mennonite Cemetery, Virginia",
+    "people": [
+      "W@I500664@"
+    ],
+    "place": [
+      38.6385,
+      -78.8125,
+      "Trissels Mennonite Church Cemetery, Broadway, Rockingham, Virginia, United States"
+    ],
+    "story": "The Ritchies and Fulks of Brock's Gap, Virginia",
+    "kind": "grave",
+    "crop": [
+      0.0,
+      28.0,
+      100.0,
+      85.0
+    ]
+  },
+  {
+    "file": "family-tree-audit/documents/findagrave-leads-2026-11-30/roadcap-hoover-hannah-1819-1905-portrait-photo.png",
+    "caption": "Hannah (Roadcap) Hoover (1819–1905)",
+    "people": [
+      "W@I500664@"
+    ],
+    "story": "The Ritchies and Fulks of Brock's Gap, Virginia",
+    "kind": "portrait",
+    "crop": [
+      3.0,
+      27.0,
+      97.0,
+      86.0
+    ]
+  },
+  {
+    "file": "family-tree-audit/documents/findagrave-leads-2026-11-30/benesch-joseph-1832-1915-headstone-roselawn-pueblo.png",
+    "caption": "Joseph Benesch's headstone, Roselawn Cemetery, Pueblo",
+    "people": [
+      "W@I500099@"
+    ],
+    "place": [
+      38.236,
+      -104.587,
+      "Roselawn Cemetery, Pueblo, Colorado, United States"
+    ],
+    "story": "Joseph Benesch (1830–1917) and Julia Schlesinger: four months on the plains",
+    "kind": "grave",
+    "crop": [
+      0.2,
+      30.9,
+      99.8,
+      64.4
+    ]
+  },
+  {
+    "file": "family-tree-audit/documents/findagrave-leads-2026-11-30/mcclenathan-elizabeth-1841-1922-headstone-manteca-ca.png",
+    "caption": "Elizabeth (Buckingham) McClenathan's headstone, Park View Cemetery, Manteca, California",
+    "people": [
+      "W@I500188@"
+    ],
+    "place": [
+      37.806,
+      -121.235,
+      "Park View Cemetery, Manteca, San Joaquin, California, United States"
+    ],
+    "story": "The Buckinghams: a colonel, a cloth factory, and a DAR line",
+    "kind": "grave",
+    "crop": [
+      0.2,
+      29.7,
+      99.8,
+      63.1
+    ]
+  },
+  {
+    "file": "family-tree-audit/documents/findagrave-leads-2026-11-30/schepflin-chas-1861-1908-headstone.png",
+    "caption": "Charles Schepflin's headstone (1861–1908), St. Louis",
+    "people": [
+      "W@I500080@"
+    ],
+    "place": [
+      38.5506,
+      -90.3332,
+      "Affton, St Louis, Missouri, USA"
+    ],
+    "story": "The Schoepflins of Bahlingen, in Baden's wine country",
+    "kind": "grave",
+    "crop": [
+      0.2,
+      30.9,
+      99.8,
+      63.1
+    ]
+  },
+  {
+    "file": "family-tree-audit/documents/findagrave-leads-2026-11-30/smith-charles-a-1862-1927-mary-c-1868-1953-headstone-evans-co.png",
+    "caption": "Charles A. and Mary C. Smith's headstone, Evans Cemetery, Colorado",
+    "people": [
+      "W@I500146@",
+      "W@I500180@"
+    ],
+    "place": [
+      40.371,
+      -104.7,
+      "Evans Cemetery, Evans, Weld, Colorado, United States"
+    ],
+    "story": "The Smiths of Varick",
+    "kind": "grave",
+    "crop": [
+      2.5,
+      19.2,
+      97.5,
+      76.1
+    ]
+  },
+  {
+    "file": "family-tree-audit/documents/findagrave-leads-2026-11-30/wade-headstone-born-june-1865-oak-hill-cartersville-ga.png",
+    "caption": "William M. Wade's headstone, Oak Hill Cemetery, Cartersville, Georgia",
+    "people": [
+      "W@I500630@"
+    ],
+    "place": [
+      34.1653,
+      -84.8023,
+      "Cartersville, Bartow, Georgia, USA"
+    ],
+    "story": "The Wades: miners in the hills of the first American gold rush",
+    "kind": "grave",
+    "crop": [
+      0.0,
+      18.0,
+      100.0,
+      77.0
+    ]
+  },
+  {
+    "file": "family-tree-audit/documents/findagrave-leads-2026-11-30/pope-ora-1879-1938-muriel-e-1893-1996-headstone.png",
+    "caption": "Ora Pope's headstone, shared with his wife Muriel",
+    "people": [
+      "W@I500053@"
+    ],
+    "place": [
+      39.7042,
+      -86.3994,
+      "Plainfield, Hendricks, Indiana, United States"
+    ],
+    "story": "Ora and Mary: a short marriage and a girl raised by her grandparents",
+    "kind": "grave",
+    "crop": [
+      0.2,
+      36.3,
+      99.8,
+      59.0
+    ]
+  },
+  {
+    "file": "family-tree-audit/documents/findagrave-leads-2026-11-30/chandler-laura-jane-1907-1956-headstone-mother.png",
+    "caption": "Laura Jane (Smith) Chandler's headstone, “Mother”, Evans Cemetery, Colorado",
+    "people": [
+      "W@I500052@"
+    ],
+    "place": [
+      40.371,
+      -104.7,
+      "Evans Cemetery, Greeley, Colorado, USA"
+    ],
+    "story": "Arthur Hoover: a bear hunt, a worn-out safety, and a man who took ten years off his age",
+    "kind": "grave",
+    "crop": [
+      0.2,
+      30.9,
+      99.8,
+      64.4
+    ]
+  },
+  {
+    "file": "family-tree-audit/documents/screenshots-2026-11-30/hoover-arthur-j-1880-1919-headstone-evans-cemetery-weld-co.png",
+    "caption": "Arthur J. Hoover's headstone (1880–1919), Evans Cemetery, Colorado",
+    "people": [
+      "W@I500082@"
+    ],
+    "place": [
+      40.371,
+      -104.7,
+      "Evans Cemetery, Evans, Weld County, Colorado"
+    ],
+    "story": "Arthur Hoover: a bear hunt, a worn-out safety, and a man who took ten years off his age",
+    "kind": "grave",
+    "crop": [
+      0.2,
+      30.9,
+      99.8,
+      64.4
+    ]
+  },
+  {
+    "file": "family-tree-audit/documents/findagrave-leads-2026-11-30/bodine-isaac-a-1752-1818-headstone-initials-mcmakin-cemetery-photo.png",
+    "caption": "Isaac Bodine's small headstone, with his initials dusted in flour to read them",
+    "people": [
+      "W@I500129@"
+    ],
+    "place": [
+      37.8047,
+      -85.4673,
+      "Chaplin, Nelson, Kentucky, United States"
+    ],
+    "story": "Isaac Bodine: a will that became a family drama",
+    "kind": "grave",
+    "crop": [
+      2.5,
+      17.0,
+      97.5,
+      72.3
+    ]
+  },
+  {
+    "file": "family-tree-audit/karman-side/docs/wempe-korpman-2026-11-24/wempe-sarah-l-1832-1901-headstone-find-a-grave.png",
+    "caption": "Sarah L. (Hamel) Wempe's headstone (1832–1901), Baltimore",
+    "people": [
+      "K@I500020@"
+    ],
+    "kind": "grave",
+    "crop": [
+      16.6,
+      24.0,
+      93.9,
+      60.8
+    ]
+  },
+  {
+    "file": "family-tree-audit/karman-side/docs/screenshots-2026-11-24/callahan-edith-b-raphun-1878-headstone-find-a-grave.png",
+    "caption": "Edith B. (Raphun) Callahan's headstone",
+    "people": [
+      "K@I500028@"
+    ],
+    "story": "Edward J. Callahan and Edith Raphun",
+    "kind": "grave",
+    "crop": [
+      0.0,
+      37.0,
+      100.0,
+      76.0
+    ]
+  },
+  {
+    "file": "family-tree-audit/documents/newton/1876-james-fowler-headstone-hightower-baptist.png",
+    "caption": "James Fowler's headstone (1797–1876), Hightower Baptist Church, Georgia",
+    "people": [
+      "W@I500795@"
+    ],
+    "kind": "grave",
+    "crop": [
+      0.0,
+      19.0,
+      100.0,
+      82.0
+    ]
+  },
+  {
+    "file": "family-tree-audit/documents/niemeier/findagrave-2026-12-16/1909-karoline-niemeier-henry-1839-1882-heart-headstone-new-bethlehem.png",
+    "caption": "The Niemeier heart-shaped headstone: Henry (1839–1882) and Karoline (1841–1909)",
+    "people": [
+      "W@I500821@",
+      "W@I500822@"
+    ],
+    "kind": "grave",
+    "crop": [
+      8.0,
+      32.0,
+      93.0,
+      85.0
+    ]
+  },
+  {
+    "file": "family-tree-audit/documents/findagrave-leads-2026-11-30/boyle-solomon-1694-1771-headstone-basking-ridge-nj.png",
+    "caption": "Solomon Boyle's headstone (1771), Basking Ridge, New Jersey",
+    "people": [
+      "W@I500369@"
+    ],
+    "place": [
+      40.4976,
+      -74.4885,
+      "Basking Ridge, Somerset, New Jersey, USA"
+    ],
+    "kind": "grave",
+    "crop": [
+      6.1,
+      27.7,
+      100.0,
+      70.7
+    ]
+  },
+  {
+    "file": "family-tree-audit/documents/findagrave-leads-2026-11-30/boyle-susannah-madelaine-pelletreau-1702-1761-headstone-basking-ridge-nj.png",
+    "caption": "Susannah (Pelletreau) Boyle's headstone (1761), Basking Ridge, New Jersey",
+    "people": [
+      "W@I500370@"
+    ],
+    "place": [
+      40.7066,
+      -74.5489,
+      "Basking Ridge Presbyterian Church Cemetery, Basking Ridge, Somerset County, New Jersey, United States"
+    ],
+    "kind": "grave",
+    "crop": [
+      0.0,
+      31.2,
+      100.0,
+      62.4
+    ]
+  },
+  {
+    "file": "family-tree-audit/documents/findagrave-leads-2026-11-30/lamb-hoover-elizabeth-headstone-david-abraham-hoover-find-a-grave-photo.png",
+    "caption": "Elizabeth (Lamb) Hoover's headstone, which also names her sons",
+    "people": [
+      "W@I500781@"
+    ],
+    "kind": "grave",
+    "crop": [
+      0.2,
+      36.8,
+      99.8,
+      58.4
+    ]
+  },
+  {
+    "file": "family-tree-audit/documents/screenshots-2026-11-26/boyd-joseph-sr-headstone-find-a-grave.png",
+    "caption": "Joseph Boyd's headstone",
+    "people": [
+      "K@I500060@"
+    ],
+    "story": "The Boyds",
+    "kind": "grave",
+    "crop": [
+      19,
+      35,
+      81,
+      66
+    ]
+  },
+  {
+    "file": "family-tree-audit/documents/everhart/daniel-everhart-portrait-cropped.jpg",
+    "caption": "Daniel Everhart (1805–1861), oil portrait",
+    "people": [
+      "W@I500109@"
+    ],
+    "story": "Uncle Daniel Everhart and \"the prettiest home in the county\"",
+    "kind": "portrait"
+  },
+  {
+    "file": "family-tree-audit/documents/everhart/eliza-bodine-portrait.png",
+    "caption": "Eliza (Bodine) Everhart (1811–1882)",
+    "people": [
+      "W@I500110@"
+    ],
+    "story": "Charles Bodine (1780–1819) and Elizabeth (Stone) Bodine: a Nelson County farm with two stills",
+    "kind": "portrait",
+    "crop": [
+      0.0,
+      27.0,
+      100.0,
+      55.0
+    ]
+  },
+  {
+    "file": "family-tree-audit/documents/bowen-moon/moon-house-sycamores-1760-map.jpg",
+    "caption": "The Moon log house at Fallsington under its old sycamore",
+    "people": [
+      "W@I500263@"
+    ],
+    "place": [
+      40.192,
+      -74.822,
+      "Fallsington, Bucks County, Pennsylvania"
+    ],
+    "story": "The Bowens and the Moons: from Penn's colony to the Virginia frontier",
+    "kind": "house"
+  },
+  {
+    "file": "family-tree-audit/documents/bowen-moon/moon-house-front-hearth.jpg",
+    "caption": "The great hearth inside the Moon house, Fallsington",
+    "people": [
+      "W@I500263@"
+    ],
+    "place": [
+      40.192,
+      -74.822,
+      "Fallsington, Bucks County, Pennsylvania"
+    ],
+    "story": "The Bowens and the Moons: from Penn's colony to the Virginia frontier",
+    "kind": "house"
+  },
+  {
+    "file": "family-tree-audit/documents/bowen-moon/moon-house-bedroom-corner-fireplace.jpg",
+    "caption": "A bedroom with a corner fireplace in the Moon house, Fallsington",
+    "people": [
+      "W@I500263@"
+    ],
+    "place": [
+      40.192,
+      -74.822,
+      "Fallsington, Bucks County, Pennsylvania"
+    ],
+    "story": "The Bowens and the Moons: from Penn's colony to the Virginia frontier",
+    "kind": "house"
+  },
+  {
+    "file": "family-tree-audit/documents/bowen-moon/moon-house-well-back.jpg",
+    "caption": "The well behind the Moon house, Fallsington",
+    "people": [
+      "W@I500263@"
+    ],
+    "place": [
+      40.192,
+      -74.822,
+      "Fallsington, Bucks County, Pennsylvania"
+    ],
+    "story": "The Bowens and the Moons: from Penn's colony to the Virginia frontier",
+    "kind": "house"
+  },
+  {
+    "file": "family-tree-audit/documents/findagrave-leads-2026-11-30/boyle-solomon-c1750-home-millington-nj-find-a-grave-photo.png",
+    "caption": "The house built about 1750 across from the Boyle mill at Millington, New Jersey",
+    "people": [
+      "W@I500369@"
+    ],
+    "place": [
+      40.673,
+      -74.519,
+      "Millington, New Jersey"
+    ],
+    "kind": "place",
+    "crop": [
+      0.2,
+      29.6,
+      98.3,
+      46.6
+    ]
+  },
+  {
+    "file": "family-tree-audit/documents/findagrave-leads-2026-11-30/coulson-little-brick-meetinghouse-find-a-grave-photo.png",
+    "caption": "The Little Brick Meeting House, the Quaker meeting of West Nottingham",
+    "people": [
+      "W@I500193@",
+      "W@I500224@"
+    ],
+    "place": [
+      39.716,
+      -76.069,
+      "West Nottingham Meeting, Calvert, Maryland"
+    ],
+    "story": "Tamar Allen's Quaker roots: the Bortons of Aynho, the Woolmans of Painswick, and a cousin who spoke against slavery",
+    "kind": "place",
+    "crop": [
+      0.2,
+      44.4,
+      99.7,
+      60.8
+    ]
+  },
+  {
+    "file": "family-tree-audit/documents/findagrave-leads-2026-11-30/friends-burying-ground-burlington-nj-find-a-grave-photo-4.png",
+    "caption": "Burlington Friends meeting house, New Jersey; the old Quaker burying ground lies behind it",
+    "people": [
+      "W@I500228@",
+      "W@I500229@"
+    ],
+    "place": [
+      40.078,
+      -74.858,
+      "Burlington, New Jersey"
+    ],
+    "story": "Tamar Allen's Quaker roots: the Bortons of Aynho, the Woolmans of Painswick, and a cousin who spoke against slavery",
+    "kind": "place",
+    "crop": [
+      0.0,
+      31.0,
+      100.0,
+      65.0
+    ]
+  },
+  {
+    "file": "family-tree-audit/documents/mcclenathan/lower-ten-mile-church-photos-catherine-vandyke.png",
+    "caption": "Lower Ten Mile Church and its cemetery, Amity, Pennsylvania",
+    "people": [
+      "W@I500190@",
+      "W@I500463@"
+    ],
+    "place": [
+      40.035,
+      -80.218,
+      "Lower Ten Mile Cemetery, Amity, Washington County, Pennsylvania"
+    ],
+    "story": "The McClenathans and the Vandykes of Amity, Pennsylvania",
+    "kind": "cemetery",
+    "crop": [
+      17.0,
+      12.0,
+      85.0,
+      71.0
+    ]
+  },
+  {
+    "file": "family-tree-audit/documents/polhemus/flatbush-dutch-reformed-church-drawing.png",
+    "caption": "Drawing of the first Dutch Reformed church at Breuckelen (Brooklyn), built 1666, where Johannes Polhemus preached",
+    "people": [
+      "W@I500379@"
+    ],
+    "place": [
+      40.65,
+      -73.958,
+      "Flatbush, Brooklyn, New York"
+    ],
+    "story": "Johannes Theodorus Polhemus: Dutch Brazil, pirates, and the first church in Flatbush",
+    "kind": "place",
+    "crop": [
+      0.2,
+      38.5,
+      94.2,
+      68.3
+    ]
+  },
+  {
+    "file": "family-tree-audit/documents/deveney/rochdale-registers/st-john-baptist-rochdale-church.png",
+    "caption": "St John the Baptist church, Rochdale, Lancashire",
+    "people": [
+      "K@I500035@"
+    ],
+    "place": [
+      53.616,
+      -2.155,
+      "Rochdale, Lancashire"
+    ],
+    "story": "Michael Deveney (died 1899)",
+    "kind": "place",
+    "crop": [
+      20.5,
+      66.5,
+      83.1,
+      86.2
+    ]
+  },
+  {
+    "file": "family-tree-audit/documents/bradford/findagrave-2026-12-15/bradford-morris-1829-find-a-grave-01.png",
+    "caption": "Morris Bradford's headstone, E.U.B. Cemetery, Pennsboro, West Virginia",
+    "people": [
+      "B@I500014@"
+    ],
+    "place": [
+      39.2851,
+      -80.9684,
+      "E.U.B. Cemetery, Pennsboro, Ritchie County, West Virginia, USA"
+    ],
+    "story": "Morris Bradford moves to Ritchie County",
+    "kind": "grave",
+    "crop": [
+      0.0,
+      32.4,
+      100.0,
+      66.1
+    ]
+  },
+  {
+    "file": "family-tree-audit/documents/bradford/findagrave-2026-12-15/collins-lafayette-b-1846-1933-find-a-grave-01.png",
+    "caption": "The Collins headstone of Lafayette B. and Esther Collins, Gnats Run Cemetery, Pennsboro",
+    "people": [
+      "B@I500016@"
+    ],
+    "place": [
+      39.2851,
+      -80.9684,
+      "Gnats Run Cemetery, Pennsboro, Ritchie County, West Virginia, USA"
+    ],
+    "story": "The Stazels from Saxony",
+    "kind": "grave",
+    "crop": [
+      0.0,
+      18.0,
+      100.0,
+      66.0
+    ]
+  },
+  {
+    "file": "family-tree-audit/documents/bradford/findagrave-2026-12-15/haymond-rives-tarleton-find-a-grave-01.png",
+    "caption": "Rives Tarleton Haymond's headstone, Mole Hill Cemetery, Ritchie County",
+    "people": [
+      "B@I500018@"
+    ],
+    "place": [
+      39.1775,
+      -81.063,
+      "Mole Hill Cemetery, Mountain, Ritchie County, West Virginia, USA"
+    ],
+    "story": "The Haymonds and the doctor's daughter",
+    "kind": "grave",
+    "crop": [
+      0.0,
+      19.1,
+      100.0,
+      79.4
+    ]
+  },
+  {
+    "file": "family-tree-audit/documents/bradford/findagrave-2026-12-15/bradford-whetzel-find-a-grave-01.png",
+    "caption": "Whetzel Bradford's grave marker (1880–1948), Mount Harmony Masonic Cemetery, Pennsboro",
+    "people": [
+      "B@I500006@"
+    ],
+    "place": [
+      39.285,
+      -80.968,
+      "Mount Harmony Masonic Cemetery, Pennsboro, West Virginia"
+    ],
+    "story": "Morris Bradford moves to Ritchie County",
+    "kind": "grave",
+    "crop": [
+      0.0,
+      36.6,
+      100.0,
+      61.9
+    ]
+  },
+  {
+    "file": "family-tree-audit/documents/bradford/findagrave-2026-12-15/bradford-mae-collins-find-a-grave-01.png",
+    "caption": "“Mae, wife of W. Bradford”, 1878–1931, Mount Harmony Masonic Cemetery, Pennsboro",
+    "people": [
+      "B@I500007@"
+    ],
+    "place": [
+      39.285,
+      -80.968,
+      "Mount Harmony Masonic Cemetery, Pennsboro, West Virginia"
+    ],
+    "story": "Morris Bradford moves to Ritchie County",
+    "kind": "grave",
+    "crop": [
+      0.0,
+      14.7,
+      100.0,
+      31.0
+    ]
+  },
+  {
+    "file": "family-tree-audit/documents/bradford/findagrave-2026-12-15/bradford-jennings-collins-find-a-grave-02.png",
+    "caption": "Jennings Collins and Elinor Haymond Bradford's headstone, Beechwood Cemetery, Centerville, West Virginia",
+    "people": [
+      "B@I500004@",
+      "B@I500005@"
+    ],
+    "place": [
+      39.47,
+      -80.8,
+      "Beechwood Cemetery, Centerville, Tyler County, West Virginia"
+    ],
+    "story": "The Haymonds and the doctor's daughter",
+    "kind": "grave",
+    "crop": [
+      0.0,
+      18.0,
+      100.0,
+      80.0
+    ]
+  },
+  {
+    "file": "family-tree-audit/documents/bradford/findagrave-2026-12-15/haymond-isaac-lester-find-a-grave-01.png",
+    "caption": "Isaac and Florence Haymond's headstone, Beechwood Cemetery, Centerville, West Virginia",
+    "people": [
+      "B@I500008@"
+    ],
+    "place": [
+      39.47,
+      -80.8,
+      "Beechwood Cemetery, Centerville, Tyler County, West Virginia"
+    ],
+    "story": "The Haymonds and the doctor's daughter",
+    "kind": "grave",
+    "crop": [
+      0.0,
+      41.3,
+      100.0,
+      54.3
+    ]
+  },
+  {
+    "file": "family-tree-audit/documents/bradford/findagrave-2026-12-15/vejvoda-frank-charles-find-a-grave-01.png",
+    "caption": "Frank and Bessie Vejvoda's headstone, Fairmount Memorial Park, Alliance, Ohio",
+    "people": [
+      "B@I500010@",
+      "B@I500011@"
+    ],
+    "place": [
+      40.9153,
+      -81.1059,
+      "Fairmount Memorial Park, Alliance, Stark County, Ohio, USA"
+    ],
+    "story": "The Koteras: a father goes first, the family follows",
+    "kind": "grave",
+    "crop": [
+      0.0,
+      42.6,
+      100.0,
+      55.9
+    ]
+  },
+  {
+    "file": "family-tree-audit/documents/bradford/findagrave-2026-12-15/vejvoda-karel-find-a-grave-01.png",
+    "caption": "Karel “Charles” Vejvoda (1874–1910)",
+    "people": [
+      "B@I500012@"
+    ],
+    "story": "The Vejvodas: a mother and three small children from Bohemia",
+    "kind": "portrait",
+    "crop": [
+      0.0,
+      12.0,
+      100.0,
+      78.0
+    ]
+  },
+  {
+    "file": "family-tree-audit/documents/bradford/findagrave-2026-12-15/vejvoda-karel-find-a-grave-02.png",
+    "caption": "Karel “Charles” Vejvoda's headstone",
+    "people": [
+      "B@I500012@"
+    ],
+    "story": "The Vejvodas: a mother and three small children from Bohemia",
+    "kind": "grave",
+    "crop": [
+      0.0,
+      33.0,
+      100.0,
+      66.0
+    ]
+  },
+  {
+    "file": "family-tree-audit/documents/vejvoda/julia-seifert-vejvoda-peceny-and-emil-peceny-photo.png",
+    "caption": "Julia Seifert with her second husband, Emil Peceny",
+    "people": [
+      "B@I500013@"
+    ],
+    "story": "The Vejvodas: a mother and three small children from Bohemia",
+    "kind": "portrait",
+    "crop": [
+      2.5,
+      30.8,
+      97.5,
+      71.8
+    ]
+  },
+  {
+    "file": "family-tree-audit/documents/vejvoda/julia-seifert-vejvoda-with-children-photo.png",
+    "caption": "Julia Seifert with her children: Mary and Anna behind, Bessie and Frank in front",
+    "people": [
+      "B@I500013@",
+      "B@I500010@"
+    ],
+    "story": "The Vejvodas: a mother and three small children from Bohemia",
+    "kind": "portrait",
+    "crop": [
+      3.0,
+      17.0,
+      97.0,
+      72.0
+    ]
+  },
+  {
+    "file": "family-tree-audit/documents/bradford/findagrave-2026-12-15/peceny-julia-seifert-find-a-grave-02.png",
+    "caption": "Julia (Seifert) Peceny's headstone, Greenwood Cemetery, Pultney Township, Ohio",
+    "people": [
+      "B@I500013@"
+    ],
+    "place": [
+      40.0156,
+      -80.9877,
+      "Greenwood Cemetery, Pultney Township, Belmont County, Ohio, USA"
+    ],
+    "story": "The Vejvodas: a mother and three small children from Bohemia",
+    "kind": "grave",
+    "crop": [
+      0.0,
+      36.5,
+      100.0,
+      63.3
+    ]
+  },
+  {
+    "file": "family-tree-audit/documents/gondak/findagrave-2026-12-15/agresti-saverio-find-a-grave-01.png",
+    "caption": "Saverio “Sam” Agresti's headstone, Saint Anthony's Cemetery, Hermitage, Pennsylvania",
+    "people": [
+      "G@I500016@"
+    ],
+    "place": [
+      41.233,
+      -80.449,
+      "Saint Anthony's Cemetery, Hermitage, Pennsylvania"
+    ],
+    "story": "The Salandrias and Agrestis: two Italian families in Farrell",
+    "kind": "grave",
+    "crop": [
+      0.0,
+      35.0,
+      100.0,
+      64.0
+    ]
   }
 ]
