@@ -1,0 +1,29 @@
+{
+  "labels": {
+    "Libor Schlesinger's headstone": "family-tree-audit/documents/1893-libor-schlesinger-headstone-front-riverside-denver.jpg",
+    "Libor Schlesinger": "family-tree-audit/documents/photos/benesch/libor-schlesinger-portrait.jpg",
+    "Anna (Rypka) Schlesinger": "family-tree-audit/documents/photos/benesch/anna-rypka-schlesinger-portrait.jpg",
+    "Joseph Benesch": "family-tree-audit/documents/photos/benesch/joseph-benesch-portrait.jpg",
+    "Julia (Schlesinger) Benesch": "family-tree-audit/documents/photos/benesch/julia-schlesinger-benesch-portrait.jpg",
+    "The Piñon schoolroom, about 1907": "family-tree-audit/documents/photos/benesch/old-pinon-school-class-about-1907.png",
+    "Clara (Benesch) White with two of her sons": "family-tree-audit/documents/photos/benesch/clara-benesch-white-with-two-sons.jpg",
+    "Theo Pope White, yearbook portrait": "family-tree-audit/documents/photos/white/theo-pope-white-yearbook.jpg",
+    "John McClenathan and his wife": "family-tree-audit/documents/photos/mcclenathan/john-mcclenathan-and-wife.jpg",
+    "The Moon log house in Fallsington": "family-tree-audit/documents/bowen-moon/moon-house-fallsington-photo.jpg",
+    "Carl York, photo-booth portrait": "marion-york-research/carl-york-harvey-wade-photo-booth-portrait.jpg",
+    "Mildred Hoover as a baby": "family-tree-audit/documents/photos/hoover/mildred-hoover-baby-cropped.jpg",
+    "Hiram Hoover family photo": "family-tree-audit/hoover-research/hiram-hoover-family-photo-findagrave.jpg",
+    "Robards family portrait, labeled Younger Pitts Robards": "family-tree-audit/documents/photos/robards/labeled-younger-pitts-robards-probably-george.jpg",
+    "Elizabeth Todd (Rogers) Pitts": "family-tree-audit/documents/photos/pitts/labeled-elizabeth-todd-rogers-pitts.png",
+    "Nancy (Everhart) Robards": "family-tree-audit/documents/photos/robards/nancy-everhart-robards.jpg",
+    "Oil portrait of Daniel Everhart": "family-tree-audit/documents/everhart/daniel-everhart-portrait-cropped.jpg",
+    "S/Sgt Robert J. Mueller Jr.": "family-tree-audit/documents/mueller/robert-j-mueller-jr-newspaper-photo.jpg"
+  },
+  "before": [
+    {
+      "story": "The Buckinghams: a colonel, a cloth factory, and a DAR line",
+      "text": "<strong>Jane's photograph.</strong>",
+      "file": "family-tree-audit/documents/buckingham/1870s-jane-dalrymple-buckingham-cdv-young-rogers-washington-pa-front.jpg"
+    }
+  ]
+}

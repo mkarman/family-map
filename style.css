@@ -269,3 +269,5 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,su
   #bottombar button{min-width:0}
   #bottombar button span{font-size:.64rem}
 }
+#drawer figure.inline{margin:12px 0 4px}
+#drawer figure.inline img{display:block;width:100%;max-height:360px;object-fit:contain;background:#f1ebe1;border-radius:8px;cursor:zoom-in}

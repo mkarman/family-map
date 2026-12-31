@@ -3218,5 +3218,23 @@
       100.0,
       64.0
     ]
+  },
+  {
+    "file": "family-tree-audit/hoover-research/hiram-hoover-family-photo-findagrave.jpg",
+    "caption": "A Hiram Hoover family photo posted on Find a Grave (the people in it are not identified in a record)",
+    "people": [
+      "W@I500661@"
+    ],
+    "story": "Arthur Hoover: a bear hunt, a worn-out safety, and a man who took ten years off his age",
+    "kind": "portrait"
+  },
+  {
+    "file": "family-tree-audit/documents/buckingham/1870s-jane-dalrymple-buckingham-cdv-back-grandmother-buckingham-note.jpg",
+    "caption": "The back of Jane Dalrymple Buckingham's card photograph, with the family's note “Grandmother Buckingham”",
+    "people": [
+      "Jane Dalrymple"
+    ],
+    "story": "The Buckinghams: a colonel, a cloth factory, and a DAR line",
+    "kind": "portrait"
   }
 ]

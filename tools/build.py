@@ -324,6 +324,7 @@ for n, s in enumerate(S):
     for p in living:
         if p['given'] and p['surname'] and len(p['given'].split()[0]) > 2 and re.search(re.escape(p['given'].split()[0]) + r'\W+(\w+\W+)?' + re.escape(p['surname'].split()[0]) + r'\b', plain):
             problems.append(f'living person "{full(p)}" named in story "{s["title"]}"')
+    ids = list(dict.fromkeys(ids))
     st = {'id': sid, 'title': s['title'], 'group': s['group'], 'side': s['side'], 'html': html, 'people': ids, 'places': places, 'photos': []}
     if c and c.get('quest'): st['quest'] = c['quest']
     also = sorted(set(c.get('also', []) if c else []) | {people[i]['side'] for i in ids} - {s['side']})
@@ -354,7 +355,7 @@ def crop_photo(im, box):
     while l < w * 0.3 and flat(col(l)): l += 1
     while r > w * 0.7 and flat(col(r)): r -= 1
     return im.crop((l, t, r + 1, b + 1))
-photos, used = [], set()
+photos, used, byfile = [], set(), {}
 for n, c in enumerate(PHOTO_CFG):
     f = os.path.join(PROJ, c['file']); used.add(os.path.normpath(f))
     if not os.path.exists(f): note(f'Photo missing: {c["file"]}'); continue
@@ -373,7 +374,7 @@ for n, c in enumerate(PHOTO_CFG):
     if c.get('symbols'): ph['symbols'] = c['symbols']
     st = next((s for s in stories if s['title'] == c.get('story')), None)
     if st: ph['story'] = st['id']; st['photos'].append(ph['id'])
-    photos.append(ph)
+    photos.append(ph); byfile[c['file']] = ph
 note(f'Photos: {len(photos)}')
 # ---------- pin photos: a grave/cemetery photo goes on the person's burial pin, a house/place photo on the nearest life-event pin ----------
 def _km(a, b):
@@ -416,6 +417,25 @@ if problems:
     sys.exit('Build stopped: fix the privacy problems above (privacy.json scrub/exclude), then run again.')
 data = {'people': people, 'stories': stories, 'photos': photos, 'roots': dict({'W': KRISTIN, 'K': MICHAEL}, **INROOT), 'families': {x: INLAB[x] for x in INROOT}}
 os.makedirs(os.path.join(OUT, 'data'), exist_ok=True)
+# ---------- inline pictures: show a photo where the story text mentions it ----------
+# tools/inline_images.json: "labels" maps the text of an "*Image: ...*" line to a photo file; "before" puts a photo
+# just before the paragraph that starts with the given text. Placeholders with no photo on the site are removed.
+INL = cfg('inline_images.json')
+def _fig(ph):
+    return f'<figure class="inline"><img src="{ph["src"]}" data-photo="{ph["id"]}" alt="{ph["caption"].replace(chr(34), "&quot;")}" loading="lazy"></figure>'
+for st in stories:
+    def _rep(m):
+        f = INL['labels'].get(m.group(1))
+        if f and f in byfile: return _fig(byfile[f])
+        note(f'  picture mentioned but not on the site (left out with its caption): "{m.group(1)}" in "{st["title"]}"'); return ''
+    # the photo, plus the italic caption paragraph right after it (dropped too when the photo isn't on the site)
+    st['html'] = re.sub(r'<p><em>Image: (.*?)</em></p>\n?(?=(<p><em>.*?</em></p>\n?)?)', lambda m: _rep(m) or '\x00', st['html'])
+    st['html'] = re.sub(r'\x00<p><em>.*?</em></p>\n?', '', st['html']).replace('\x00', '')
+    for b in INL['before']:
+        if b['story'] == st['title'] and b['file'] in byfile:
+            k = st['html'].find('<p>' + b['text'])
+            if k >= 0: st['html'] = st['html'][:k] + _fig(byfile[b['file']]) + st['html'][k:]
+            else: note(f'  inline picture anchor not found: "{b["text"]}" in "{st["title"]}"')
 json.dump(data, open(os.path.join(OUT, 'data/family.json'), 'w'), ensure_ascii=False, separators=(',', ':'))
 unm = [r for r in report if r.startswith('  unmapped')]
 note(f'Unmapped places (no pin): {len(set(unm))}. Add them to place_overrides.json if they matter.')
