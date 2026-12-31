@@ -3251,5 +3251,20 @@
     ],
     "story": "Jacob Pope: sixteen children, then three more",
     "kind": "portrait"
+  },
+  {
+    "file": "family-tree-audit/documents/photos/ritchie/phillip-ritchie-jr-portrait-fs-memory.png",
+    "caption": "Phillip Ritchie Jr. (1809–1880), from a photo another researcher shared on FamilySearch",
+    "people": [
+      "W@I500665@"
+    ],
+    "story": "The Ritchies and Fulks of Brock's Gap, Virginia",
+    "kind": "portrait",
+    "crop": [
+      9,
+      1,
+      92,
+      65
+    ]
   }
 ]
