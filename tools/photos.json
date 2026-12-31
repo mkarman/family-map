@@ -3236,5 +3236,20 @@
     ],
     "story": "The Buckinghams: a colonel, a cloth factory, and a DAR line",
     "kind": "portrait"
+  },
+  {
+    "file": "family-tree-audit/documents/photos/pope/unidentified-woman-cashner-sullivan-ind.jpg",
+    "caption": "A daughter of Thomas F. McClenathan and a sister of Mary (McClenathan) Pope Spence, as the family identifies her; by age possibly Jennie McClenathan (1865–1941). Cashner studio, Sullivan, Indiana",
+    "people": [
+      "W@I500187@",
+      "W@I500188@"
+    ],
+    "place": [
+      39.095,
+      -87.406,
+      "Sullivan, Indiana"
+    ],
+    "story": "Jacob Pope: sixteen children, then three more",
+    "kind": "portrait"
   }
 ]
