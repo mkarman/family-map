@@ -41,7 +41,7 @@
       ]
     ]
   },
-  "Joseph Benesch (1830–1917) and Julia Schlesinger: four months on the plains": {
+  "Joseph Benesch (1830–1917) and Julia Schlesinger: the miller’s son and the miller’s daughter": {
     "people": [
       "Joseph Benesch",
       "Julia Schlesinger",
@@ -54,24 +54,19 @@
         15.268
       ],
       [
+        "Záměl mill, house no. 26: Josef and Julie marry, 1855",
+        50.106,
+        16.235
+      ],
+      [
+        "Ústí nad Orlicí, Bohemia",
+        49.974,
+        16.394
+      ],
+      [
         "Cedar Rapids, Iowa",
         41.978,
         -91.666
-      ],
-      [
-        "Burt County, Nebraska",
-        41.85,
-        -96.33
-      ],
-      [
-        "Piñon, Fountain Creek, Colorado",
-        38.43,
-        -104.6
-      ],
-      [
-        "Pueblo, Colorado",
-        38.254,
-        -104.609
       ]
     ]
   },
@@ -147,10 +142,7 @@
       "W@I500248@",
       "W@I500249@",
       "W@I500278@",
-      "W@I500258@",
-      "W@I500257@",
-      "W@I500300@",
-      "W@I500301@"
+      "W@I500258@"
     ],
     "places": [
       [
@@ -174,17 +166,7 @@
         -84.0
       ],
       [
-        "Beaver Creek, Knox Co., TN: Stephen Robertson and Winnie Chitwood marry, 1800",
-        36.05,
-        -84.0
-      ],
-      [
-        "Needmore, Brown Co., IN: Robertson Cemetery",
-        39.15,
-        -86.3
-      ],
-      [
-        "Samaria Cemetery, Linton: Martha Robertson Ellis",
+        "Linton, Greene Co., Indiana: William Ellis's farm",
         39.03,
         -87.17
       ]
@@ -196,17 +178,12 @@
       "Irene Vandyke",
       "William McClenathan",
       "Mary Dearth Coulson",
-      "Samuel Allen Coulson",
       "W@I500054@",
       "W@I500187@",
       "W@I500189@",
       "W@I500190@",
       "W@I500191@",
       "W@I500192@",
-      "W@I500193@",
-      "W@I500194@",
-      "W@I500200@",
-      "W@I500225@",
       "W@I500242@"
     ],
     "places": [
@@ -1486,13 +1463,10 @@
       ]
     ]
   },
-  "From Pabst to Pope: a father's will in Kentucky and a son across the Ohio": {
+  "From Pabst to Pope: the Palatine Pabsts and Georg Bobst of Clark’s Creek": {
     "people": [
       "W@I500377@",
-      "W@I500378@",
-      "W@I500277@",
-      "W@I500295@",
-      "W@I500248@"
+      "W@I500378@"
     ],
     "places": [
       [
@@ -1501,19 +1475,9 @@
         7.55
       ],
       [
-        "Lincoln County, Kentucky: George Pope Sr.'s will, 1812",
-        37.53,
-        -84.66
-      ],
-      [
-        "Clark County, Indiana: Gasper Pope marries Rebecca, 1811",
-        38.47,
-        -85.71
-      ],
-      [
-        "Lawrence County, Indiana: Jacob born 1818; widow Rebecca, 1840",
-        38.84,
-        -86.48
+        "Clark’s Creek (now Catawba Co.), North Carolina: Georg Bobst’s 1765 grant",
+        35.66,
+        -81.21
       ]
     ]
   },
@@ -2646,19 +2610,9 @@
         15.268
       ],
       [
-        "Pátek, near Poděbrady, Bohemia",
-        50.157,
-        15.17
-      ],
-      [
         "Velké Opolany, Bohemia",
         50.13,
         15.217
-      ],
-      [
-        "Poděbrady, Bohemia",
-        50.142,
-        15.119
       ]
     ]
   },
@@ -3139,25 +3093,396 @@
       ]
     ]
   },
-  "The Heatons: a sister’s record, a runaway grandmother and a grave in a sheep pasture": {
+  "The Heatons: a sister’s record, melons in Illinois and a stone house on Ten Mile Creek": {
+    "people": [
+      "W@I500231@",
+      "W@I500261@",
+      "W@I500262@"
+    ],
+    "places": [
+      [
+        "Trumbull County, Ohio (Rachel Heaton Colver, 1861)",
+        41.3,
+        -80.77
+      ],
+      [
+        "Bureau County, Illinois: Rachel's 1862 visit",
+        41.4,
+        -89.53
+      ],
+      [
+        "Colver-Rogers Farmstead, the stone house near Jefferson, Greene Co., Pennsylvania",
+        39.94,
+        -80.06
+      ],
+      [
+        "Independence Cemetery, Washington Co., Pennsylvania: Rachel Colver's stone",
+        40.18,
+        -80.5
+      ]
+    ]
+  },
+  "Four months on the plains: the Benesch ranch at Piñon": {
+    "people": [
+      "Joseph Benesch",
+      "Julia Schlesinger",
+      "W@I500099@",
+      "W@I500100@",
+      "W@I500076@"
+    ],
+    "places": [
+      [
+        "Burt County, Nebraska",
+        41.85,
+        -96.33
+      ],
+      [
+        "Denver City: the wagon arrives, 17 December 1864",
+        39.739,
+        -104.99
+      ],
+      [
+        "Piñon, Fountain Creek, Colorado",
+        38.43,
+        -104.6
+      ],
+      [
+        "Pueblo, Colorado",
+        38.254,
+        -104.609
+      ]
+    ]
+  },
+  "From Pátek to Kutná Hora: a Protestant cottage and the cholera of 1832": {
+    "people": [
+      "W@I500751@",
+      "W@I500752@",
+      "W@I500753@"
+    ],
+    "places": [
+      [
+        "Pátek, near Poděbrady, Bohemia: cottage no. 13",
+        50.157,
+        15.17
+      ],
+      [
+        "Velké Opolany, Bohemia",
+        50.13,
+        15.217
+      ],
+      [
+        "Poděbrady, Bohemia",
+        50.142,
+        15.119
+      ],
+      [
+        "Kutná Hora, Bohemia: the 1832 cholera",
+        49.948,
+        15.268
+      ]
+    ]
+  },
+  "The carpenter’s granddaughter: Maria Czap of Kutná Hora": {
+    "people": [
+      "W@I500755@",
+      "W@I500816@",
+      "W@I500819@"
+    ],
+    "places": [
+      [
+        "Kutná Hora, Bohemia: house 257",
+        49.948,
+        15.268
+      ]
+    ]
+  },
+  "The old man of Pátek no. 13 and the wars he lived through": {
+    "people": [
+      "W@I500817@",
+      "W@I500752@"
+    ],
+    "places": [
+      [
+        "Pátek, near Poděbrady, Bohemia: cottage no. 13",
+        50.157,
+        15.17
+      ],
+      [
+        "Chotusice battlefield, 1742",
+        49.95,
+        15.4
+      ],
+      [
+        "Kolín battlefield, 1757",
+        50.03,
+        15.15
+      ]
+    ]
+  },
+  "George Pope’s will and a family in the Lincoln County court books": {
+    "people": [
+      "W@I500377@",
+      "W@I500378@",
+      "W@I500277@"
+    ],
+    "places": [
+      [
+        "Lincoln County, Kentucky: George Pope Sr.'s will, 1812",
+        37.53,
+        -84.66
+      ]
+    ]
+  },
+  "Casper Pope crosses the Ohio": {
+    "people": [
+      "W@I500277@",
+      "W@I500295@",
+      "W@I500248@"
+    ],
+    "places": [
+      [
+        "Clark County, Indiana: Gasper Pope marries Rebecca, 1811",
+        38.47,
+        -85.71
+      ],
+      [
+        "Lawrence County, Indiana: Jacob born 1818; widow Rebecca, 1840",
+        38.84,
+        -86.48
+      ]
+    ]
+  },
+  "Martha Robertson and the Tennessee frontier": {
+    "people": [
+      "W@I500257@",
+      "W@I500258@",
+      "W@I500300@",
+      "W@I500301@",
+      "W@I500302@",
+      "W@I500303@"
+    ],
+    "places": [
+      [
+        "Beaver Creek, Knox Co., TN: Stephen Robertson and Winnie Chitwood marry, 1800",
+        36.05,
+        -84.0
+      ],
+      [
+        "Chitwood Cemetery, Winfield, Scott Co., TN",
+        36.56,
+        -84.45
+      ],
+      [
+        "Needmore, Brown Co., IN: Robertson Cemetery",
+        39.15,
+        -86.3
+      ],
+      [
+        "Samaria Cemetery, Linton: Martha Robertson Ellis",
+        39.03,
+        -87.17
+      ]
+    ]
+  },
+  "Mary Fuqua and her father’s still": {
+    "people": [
+      "W@I500552@",
+      "W@I500553@"
+    ],
+    "places": [
+      [
+        "Bedford County, Virginia: Ralph Fuqua's will",
+        37.31,
+        -79.52
+      ],
+      [
+        "New London, Virginia",
+        37.27,
+        -79.29
+      ]
+    ]
+  },
+  "Priscilla Owen and the Owens of Surry and Henrico": {
+    "people": [
+      "W@I500554@",
+      "W@I500561@",
+      "W@I500563@"
+    ],
+    "places": [
+      [
+        "Surry County, Virginia",
+        37.12,
+        -76.88
+      ],
+      [
+        "Henrico County, Virginia",
+        37.55,
+        -77.4
+      ]
+    ]
+  },
+  "The Chitwoods: Matthias’s will and Richard’s deed": {
+    "people": [
+      "W@I500307@",
+      "W@I500304@",
+      "W@I500302@",
+      "W@I500301@"
+    ],
+    "places": [
+      [
+        "Southam Parish, Cumberland Co., Virginia: Matthias Cheatwood's will",
+        37.52,
+        -78.25
+      ],
+      [
+        "Rutherford County, North Carolina",
+        35.4,
+        -81.92
+      ]
+    ]
+  },
+  "The Coulsons and the Deaths: a family Bible and the Glasshouse": {
+    "people": [
+      "W@I500193@",
+      "W@I500194@",
+      "W@I500253@",
+      "W@I500254@",
+      "W@I500831@",
+      "W@I500192@"
+    ],
+    "places": [
+      [
+        "The Glasshouse tract, Cecil County, Maryland",
+        39.66,
+        -76.06
+      ],
+      [
+        "Luzerne Township, Fayette Co., Pennsylvania: the Dearth lands",
+        39.97,
+        -79.93
+      ]
+    ]
+  },
+  "The Coulsons of Nottingham: a Quaker joiner and Samuel’s Choice": {
+    "people": [
+      "W@I500242@",
+      "W@I500225@",
+      "W@I500200@",
+      "W@I500193@"
+    ],
+    "places": [
+      [
+        "West Nottingham, Cecil County, Maryland: the old Coulson burial ground",
+        39.72,
+        -76.05
+      ],
+      [
+        "“Samuel’s Choice” on Ten Mile Creek, Washington Co., Pennsylvania",
+        40.0,
+        -80.1
+      ]
+    ]
+  },
+  "Mary Bell and Bell’s Fort on Ruffs Creek": {
+    "people": [
+      "W@I500240@",
+      "W@I500250@",
+      "W@I500230@"
+    ],
+    "places": [
+      [
+        "Bell's Fort on Ruffs Creek, Greene Co., Pennsylvania",
+        39.92,
+        -80.15
+      ]
+    ]
+  },
+  "The Welsh Tract Buckinghams and Col. John’s will": {
+    "people": [
+      "W@I500431@",
+      "W@I500382@",
+      "W@I500239@",
+      "W@I500226@",
+      "W@I500227@"
+    ],
+    "places": [
+      [
+        "Welsh Tract Baptist Meeting, Delaware",
+        39.64,
+        -75.72
+      ],
+      [
+        "Amwell Township, Washington Co., Pennsylvania",
+        40.08,
+        -80.2
+      ],
+      [
+        "Amity, Washington County, Pennsylvania",
+        40.038,
+        -80.212
+      ]
+    ]
+  },
+  "The Dalrymples and the Boyles: fourteen children and two plantations": {
+    "people": [
+      "W@I500259@",
+      "W@I500260@",
+      "W@I500369@"
+    ],
+    "places": [
+      [
+        "Morris County, N.J.: Solomon Boyle, Jane Dalrymple's father (will 1769)",
+        40.797,
+        -74.481
+      ]
+    ]
+  },
+  "A Huguenot grandmother: the Pelletreaus, from Arces to New York": {
+    "people": [
+      "W@I500370@",
+      "W@I500371@"
+    ],
+    "places": [
+      [
+        "Arces, Saintonge, France",
+        45.55,
+        -0.85
+      ],
+      [
+        "Hanover Square, New York",
+        40.7045,
+        -74.0097
+      ]
+    ]
+  },
+  "Solomon Boyle of Long Hill and the Millington mills": {
+    "people": [
+      "W@I500369@",
+      "W@I500370@",
+      "W@I500260@"
+    ],
+    "places": [
+      [
+        "Millington and Long Hill, New Jersey (Solomon Boyle)",
+        40.673,
+        -74.523
+      ],
+      [
+        "Basking Ridge Presbyterian churchyard, New Jersey",
+        40.706,
+        -74.549
+      ]
+    ]
+  },
+  "Isaac Heaton (1731–1814): a runaway mother, a lively will and a grave in a sheep pasture": {
     "people": [
       "W@I500261@",
       "W@I500262@",
-      "W@I500231@",
       "W@I500264@",
       "W@I500265@",
       "W@I500383@",
-      "W@I500226@",
-      "W@I500230@",
-      "W@I500239@",
-      "W@I500431@",
-      "W@I500382@",
-      "W@I500240@",
-      "W@I500250@",
-      "W@I500227@",
-      "W@I500259@",
-      "W@I500260@",
-      "W@I500371@"
+      "W@I500231@",
+      "W@I500230@"
     ],
     "places": [
       [
@@ -3179,36 +3504,66 @@
         "Isaac Heaton's farm near Jefferson, Greene Co., Pennsylvania",
         39.93,
         -80.06
+      ]
+    ]
+  },
+  "Julie’s family in Ústí: two deaths on one page and the hardest year": {
+    "people": [
+      "Libor Alois Wenzl Schlesinger",
+      "W@I500139@",
+      "W@I500141@",
+      "W@I500100@"
+    ],
+    "places": [
+      [
+        "Ústí nad Orlicí, Bohemia: house 290",
+        49.974,
+        16.394
+      ]
+    ]
+  },
+  "Stephen Roberson’s parents: the Robersons of Knox County and Castle’s Woods": {
+    "people": [
+      "W@I500300@",
+      "W@I500552@"
+    ],
+    "places": [
+      [
+        "Grassy Creek, Knox Co., Tennessee: the Roberson farms",
+        36.05,
+        -83.95
       ],
       [
-        "Bell's Fort on Ruffs Creek, Greene Co., Pennsylvania",
-        39.92,
-        -80.15
+        "Bear Creek, now Oak Ridge, TN: Stephen's 1800 land",
+        36.01,
+        -84.27
       ],
       [
-        "Trumbull County, Ohio (Rachel Heaton Colver, 1861)",
-        41.3,
-        -80.77
+        "Poplar Cove on the Obed River, Overton Co., Tennessee (1808)",
+        36.2,
+        -84.9
       ],
       [
-        "Welsh Tract Baptist Meeting, Delaware",
-        39.64,
-        -75.72
+        "Sequatchie Valley near Pikeville, Tennessee: James Roberson buried about 1829",
+        35.6,
+        -85.19
       ],
       [
-        "Millington and Long Hill, New Jersey (Solomon Boyle)",
-        40.673,
-        -74.523
-      ],
+        "Castle’s Woods, Russell Co., Virginia",
+        36.88,
+        -82.29
+      ]
+    ]
+  },
+  "Gill Fuquett and Jane Eyre: a Frenchman in Henrico and the Malvern Hills": {
+    "people": [
+      "W@I500555@"
+    ],
+    "places": [
       [
-        "Basking Ridge Presbyterian churchyard, New Jersey",
-        40.706,
-        -74.549
-      ],
-      [
-        "Amwell Township, Washington Co., Pennsylvania",
-        40.08,
-        -80.2
+        "Malvern Hills, Henrico County, Virginia",
+        37.41,
+        -77.25
       ]
     ]
   }
