@@ -3118,5 +3118,98 @@
         -80.497
       ]
     ]
+  },
+  "A mother’s will, and the youngest daughter": {
+    "people": [
+      "W@I500229@",
+      "W@I500228@",
+      "W@I500224@",
+      "W@I500223@"
+    ],
+    "places": [
+      [
+        "Burlington, New Jersey (Elizabeth Woolman's will, 1718)",
+        40.071,
+        -74.865
+      ],
+      [
+        "West Nottingham, Chester Co., Pennsylvania",
+        39.735,
+        -76.03
+      ]
+    ]
+  },
+  "The Heatons: a sister’s record, a runaway grandmother and a grave in a sheep pasture": {
+    "people": [
+      "W@I500261@",
+      "W@I500262@",
+      "W@I500231@",
+      "W@I500264@",
+      "W@I500265@",
+      "W@I500383@",
+      "W@I500226@",
+      "W@I500230@",
+      "W@I500239@",
+      "W@I500431@",
+      "W@I500382@",
+      "W@I500240@",
+      "W@I500250@",
+      "W@I500227@",
+      "W@I500259@",
+      "W@I500260@",
+      "W@I500371@"
+    ],
+    "places": [
+      [
+        "Hebron, Connecticut (Isaac Heaton born 1731)",
+        41.658,
+        -72.366
+      ],
+      [
+        "Black River (Chester), New Jersey",
+        40.784,
+        -74.697
+      ],
+      [
+        "Mill Creek, Frederick Co., Virginia",
+        39.19,
+        -78.16
+      ],
+      [
+        "Isaac Heaton's farm near Jefferson, Greene Co., Pennsylvania",
+        39.93,
+        -80.06
+      ],
+      [
+        "Bell's Fort on Ruffs Creek, Greene Co., Pennsylvania",
+        39.92,
+        -80.15
+      ],
+      [
+        "Trumbull County, Ohio (Rachel Heaton Colver, 1861)",
+        41.3,
+        -80.77
+      ],
+      [
+        "Welsh Tract Baptist Meeting, Delaware",
+        39.64,
+        -75.72
+      ],
+      [
+        "Millington and Long Hill, New Jersey (Solomon Boyle)",
+        40.673,
+        -74.523
+      ],
+      [
+        "Basking Ridge Presbyterian churchyard, New Jersey",
+        40.706,
+        -74.549
+      ],
+      [
+        "Amwell Township, Washington Co., Pennsylvania",
+        40.08,
+        -80.2
+      ]
+    ]
   }
 }

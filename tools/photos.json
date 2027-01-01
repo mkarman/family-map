@@ -3266,5 +3266,169 @@
       92,
       65
     ]
+  },
+  {
+    "file": "family-tree-audit/documents/death/familysearch-tree-2026-12-30/glass-house-tract-patent-list-entry-ragan-1988-crop.jpg",
+    "caption": "The Glass House tract, no. 32 in Nathan M. Ragan's 1988 Patent List for the 7th District of Cecil County: 500 acres, patented to Richard Gray in 1678",
+    "people": [
+      "W@I500831@"
+    ],
+    "place": [
+      39.66,
+      -76.1,
+      "Susquehanna Hundred, Cecil Co., Maryland"
+    ],
+    "story": "The McClenathans and the Vandykes of Amity, Pennsylvania",
+    "kind": "record"
+  },
+  {
+    "file": "family-tree-audit/documents/death/1752-glasshouse-lease-cecil-liber-7-ff513-516/death-onorah-james-sophia-john-hannah-1752-glasshouse-lease-to-griffee-cecil-liber7-p513-516-part-02.jpg",
+    "caption": "The opening of the 1752 Glasshouse lease: Onorah Death, widow of Randell, with James and Sophia Death and John and Hannah Death, to Richard Griffee. Cecil County Land Records, Liber 7, p. 513",
+    "people": [
+      "W@I500831@",
+      "W@I500253@",
+      "W@I500254@"
+    ],
+    "place": [
+      39.66,
+      -76.1,
+      "Susquehanna Hundred, Cecil Co., Maryland"
+    ],
+    "story": "The McClenathans and the Vandykes of Amity, Pennsylvania",
+    "kind": "record"
+  },
+  {
+    "file": "family-tree-audit/documents/death/1752-glasshouse-lease-cecil-liber-7-ff513-516/death-onorah-james-sophia-john-hannah-1752-glasshouse-lease-to-griffee-cecil-liber7-p513-516-part-06.jpg",
+    "caption": "The marks of Onorah, James, Sophia, John and Hannah Death at the end of the 1752 lease. James's mark is a capital D",
+    "people": [
+      "W@I500253@",
+      "W@I500254@"
+    ],
+    "place": [
+      39.66,
+      -76.1,
+      "Susquehanna Hundred, Cecil Co., Maryland"
+    ],
+    "story": "The McClenathans and the Vandykes of Amity, Pennsylvania",
+    "kind": "record"
+  },
+  {
+    "file": "family-tree-audit/documents/death/ellis-1882-history-of-fayette-co-luzerne-twp/ellis-1882-p638-luzerne-twp-three-dearth-brothers-james-william-part-01.jpg",
+    "caption": "“Three brothers named Dearth came in before 1780”: Franklin Ellis, History of Fayette County, Pennsylvania (1882), p. 638",
+    "people": [
+      "W@I500253@"
+    ],
+    "place": [
+      39.98,
+      -79.93,
+      "Luzerne Township, Fayette Co., Pennsylvania"
+    ],
+    "story": "The McClenathans and the Vandykes of Amity, Pennsylvania",
+    "kind": "document",
+    "crop": [
+      0,
+      0,
+      100,
+      93
+    ]
+  },
+  {
+    "file": "family-tree-audit/documents/coulson/1793-samuels-choice-survey-ten-mile-washington-co-pa-warrant-c157/1793-09-20-samuels-choice-survey-drawing-copied-survey-book-R-p25.png",
+    "caption": "The 1793 survey of “Samuel's Choice,” Samuel Coulson's 376¾ acres on Ten Mile Creek. Pennsylvania State Archives, Copied Survey Book R, p. 25",
+    "people": [
+      "W@I500193@"
+    ],
+    "place": [
+      40.03,
+      -80.2,
+      "Ten Mile Creek near Amity, Washington Co., Pennsylvania"
+    ],
+    "story": "The McClenathans and the Vandykes of Amity, Pennsylvania",
+    "kind": "place"
+  },
+  {
+    "file": "family-tree-audit/documents/boyle/long-hill-boyle-houses-and-mill/boyle-hudspeth-benson-house-millington-nj-c1750-solomon-boyle-acreage-wikimedia-commons.jpg",
+    "caption": "The Boyle–Hudspeth-Benson House in Millington, New Jersey, built about 1750 on Solomon Boyle's land and still standing (photo: Wikimedia Commons)",
+    "people": [
+      "W@I500260@"
+    ],
+    "place": [
+      40.673,
+      -74.523,
+      "Millington, New Jersey"
+    ],
+    "story": "The Heatons: a sister’s record, a runaway grandmother and a grave in a sheep pasture",
+    "kind": "house"
+  },
+  {
+    "file": "family-tree-audit/documents/death/familysearch-tree-2026-12-30/luzerne-twp-fayette-co-pa-warrantee-map-dearth-crawford-roberts-land-fs-memory-b.png",
+    "caption": "Warrantee map of Luzerne Township, Fayette County, showing the Dearth lands on the Monongahela after the family came over from Maryland (shared on FamilySearch)",
+    "people": [
+      "W@I500253@"
+    ],
+    "place": [
+      39.98,
+      -79.93,
+      "Luzerne Township, Fayette Co., Pennsylvania"
+    ],
+    "story": "The McClenathans and the Vandykes of Amity, Pennsylvania",
+    "kind": "place",
+    "crop": [
+      0,
+      0,
+      100,
+      74
+    ]
+  },
+  {
+    "file": "family-tree-audit/documents/buckingham/story-images/map-washington-twp-greene-co-pa-1917-connected-draft-of-warrants-nathaniel-bell-fs-memory-lzrn-whp.png",
+    "caption": "1917 connected draft of the original land warrants in Washington Township, Greene County, where Nathaniel Bell held land near Bell's Fort on Ruffs Creek (shared on FamilySearch)",
+    "people": [
+      "W@I500250@",
+      "W@I500240@"
+    ],
+    "place": [
+      39.92,
+      -80.15,
+      "Washington Township, Greene Co., Pennsylvania"
+    ],
+    "story": "The Heatons: a sister’s record, a runaway grandmother and a grave in a sheep pasture",
+    "kind": "place"
+  },
+  {
+    "file": "family-tree-audit/documents/heaton/familysearch-LZ2H-YH3-2026-12-31/1861-rachel-heaton-colver-family-record-p2-hannah-born-1778-move-to-greene-1785.png",
+    "caption": "Rachel (Heaton) Colver's 1861 family record, page 2: Hannah born 3 April 1778, and the family's move from Mill Creek, Virginia, to Pennsylvania in 1785",
+    "people": [
+      "W@I500231@",
+      "W@I500261@",
+      "W@I500262@"
+    ],
+    "place": [
+      39.93,
+      -80.06,
+      "near Jefferson, Greene Co., Pennsylvania"
+    ],
+    "story": "The Heatons: a sister’s record, a runaway grandmother and a grave in a sheep pasture",
+    "kind": "document"
+  },
+  {
+    "file": "family-tree-audit/documents/heaton/familysearch-LZ2H-YH3-2026-12-31/1814-06-13-isaac-heaton-obituary-washington-reporter.png",
+    "caption": "Isaac Heaton's death notice, Washington Reporter, 13 June 1814: “the lawyers and physicians, together, had never cost him 10 dollars”",
+    "people": [
+      "W@I500261@"
+    ],
+    "place": [
+      39.93,
+      -80.06,
+      "near Jefferson, Greene Co., Pennsylvania"
+    ],
+    "story": "The Heatons: a sister’s record, a runaway grandmother and a grave in a sheep pasture",
+    "kind": "document",
+    "crop": [
+      0,
+      3,
+      100,
+      100
+    ]
   }
 ]

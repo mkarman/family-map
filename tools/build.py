@@ -135,6 +135,8 @@ for _ in range(6):
         elif sp: est[i] = sp[0]
 for i, p in raw.items():
     dead = any(e['tag'] in ('DEAT', 'BURI', 'PROB') for e in p['events'])
+    # known_dead (private privacy.json): undated colonial-era people the tree leaves without any dates
+    if (p['given'] + ' ' + p['surname']).strip() in PRIV.get('known_dead', []): dead = True
     p['living'] = (not dead) and (est.get(i) is None or est[i] >= PRIV['living_if_born_after'])
 def ahn(root, tag):
     q = [(root, 1)]
